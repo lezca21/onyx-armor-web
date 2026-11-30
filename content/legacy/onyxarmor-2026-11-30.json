@@ -1,0 +1,3149 @@
+{
+  "origin": "https://onyxarmor.com",
+  "retrievedAt": "2026-11-30",
+  "products": [
+    {
+      "slug": "k9",
+      "name": "K9",
+      "url": "https://onyxarmor.com/product/k9/",
+      "shortDescription": "",
+      "description": "Designed with durability, comfort and mobility in mind, the K-9 Vest will offer years of dependable service, just like the officer it was made for. It fully lined with Level IIIA ballistic panels that are stab and slash resistant, features a robust crowd control handle, two heavy D-Rings, and removable ID patches. Each vest is custom made to the dimensions of your K9",
+      "categories": [
+        "k9"
+      ],
+      "tags": [
+        "k9"
+      ],
+      "images": []
+    },
+    {
+      "slug": "atlas",
+      "name": "Atlas",
+      "url": "https://onyxarmor.com/product/atlas/",
+      "shortDescription": "",
+      "description": "The ATLAS Tactical Vest is a fully scalable, mission-adaptive armor system engineered for the most extreme and dangerous operational environments. Designed to evolve with the mission, ATLAS delivers uncompromising protection while maintaining a balanced profile for mobility, endurance, and control. Built to serve as an all-in-one tactical platform, the ATLAS Vest integrates protection, load-bearing capability, and adjustability into a single streamlined system. Its fully adjustable design ensures a secure, ergonomic fit across a wide range of body types, allowing operators to remain focused and effective under pressure. The ATLAS Tactical Vest is available for all Onyx Armor NIJ 0101.06 certified ballistic systems, providing confidence in proven, standards-compliant protection. Dedicated front and rear plate pockets accommodate 10” x 12” hard armor plates, enabling rapid configuration for elevated threat environments. The scalable design allows operators to tailor their level of protection without compromising comfort or performance. When the mission demands maximum protection, adaptability, and reliability, the ATLAS Tactical Vest delivers everything you need—integrated into one purpose-built system.",
+      "categories": [
+        "carriers",
+        "tactical"
+      ],
+      "tags": [
+        "body-armor",
+        "plate-carrier",
+        "tactical"
+      ],
+      "images": []
+    },
+    {
+      "slug": "roc",
+      "name": "Roc",
+      "url": "https://onyxarmor.com/product/roc/",
+      "shortDescription": "",
+      "description": "The ROC Plate Carrier is a lightweight, minimalist tactical body armor vest engineered for maximum mobility, reduced weight, and superior packability. Designed for operators who demand speed and efficiency, the ROC delivers essential protection without unnecessary bulk—making it ideal for dynamic environments and extended wear.",
+      "categories": [
+        "carriers",
+        "tactical"
+      ],
+      "tags": [
+        "tactical"
+      ],
+      "images": []
+    },
+    {
+      "slug": "thunderbird",
+      "name": "Thunderbird",
+      "url": "https://onyxarmor.com/product/thunderbird/",
+      "shortDescription": "",
+      "description": "A low-profile, mission-driven design reduces bulk while maintaining full combat capability. Integrated MOLLE webbing provides maximum modularity, allowing operators to configure pouch placement and loadouts precisely to mission requirements.",
+      "categories": [
+        "plate-carriers",
+        "tactical"
+      ],
+      "tags": [
+        "body-armor",
+        "plate-carrier",
+        "tactical"
+      ],
+      "images": []
+    },
+    {
+      "slug": "atlas-ppc",
+      "name": "Atlas PPC",
+      "url": "https://onyxarmor.com/product/atlas-ppc/",
+      "shortDescription": "",
+      "description": "The ATLAS PPC Plate Carrier is a lightweight, minimalist tactical body armor vest engineered for maximum mobility, reduced weight, and superior packability. Designed for operators who demand speed and efficiency, the ATLAS PPC delivers essential protection without unnecessary bulk—making it ideal for dynamic environments and extended wear. A streamlined cummerbund system features a patented integrated attachment platform, allowing mission-critical pouches to be mounted securely while maintaining a low-profile silhouette. Rapid-release buckles provide a secure, repeatable fit and enable quick donning and doffing when seconds matter.",
+      "categories": [
+        "plate-carriers",
+        "tactical"
+      ],
+      "tags": [
+        "body-armor",
+        "plate-carrier",
+        "tactical"
+      ],
+      "images": []
+    },
+    {
+      "slug": "ballistics",
+      "name": "Ballistics",
+      "url": "https://onyxarmor.com/product/ballistics/",
+      "shortDescription": "",
+      "description": "The design team at Onyx Armor is dedicated to creating solutions to equip every mission at the lowest price. Our NIJ 0101.06 certified models can be found on the national institute of justice compliance list. Contact a local rep for additional information. SPIKE Level 1, 2, 3 PRO AIR Level IIIA PRO AIR Level IIIA Female PRO AIR Level II PAX Level II ARGUS Level IIIA",
+      "categories": [],
+      "tags": [
+        "ballistics",
+        "nij-certified",
+        "soft-armor"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-1.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-1.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-3.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-4.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "ffr",
+      "name": "FFR",
+      "url": "https://onyxarmor.com/product/ffr/",
+      "shortDescription": "",
+      "description": "The Onyx FFR DEFENDER vest is designed to protect Fire Department personnel and First Responders during the most critical of circumstances. The “one size ﬁts most” ensures that a vest will always be available to ﬁt the individual regardless of size. Front and Back plate pockets will accommodate optional level III or IV plates for added protection.",
+      "categories": [
+        "fire-ems"
+      ],
+      "tags": [
+        "carrier",
+        "ems",
+        "fire",
+        "tactical"
+      ],
+      "images": []
+    },
+    {
+      "slug": "orion",
+      "name": "Orion",
+      "url": "https://onyxarmor.com/product/orion/",
+      "shortDescription": "",
+      "description": "The ORION external carrier is a clean front design that includes high visibility front and back ID patches for quick identification.",
+      "categories": [
+        "external",
+        "le-carriers"
+      ],
+      "tags": [
+        "accesories",
+        "body-armor",
+        "overt",
+        "side-opening",
+        "soft-armor"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/orion-main.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/orion-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/orion-main.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "aethon",
+      "name": "Aethon",
+      "url": "https://onyxarmor.com/product/aethon/",
+      "shortDescription": "",
+      "description": "Onyx armor’s discreet executive vest is designed to provide maximum protection, while remaining comfortable and concealable.Worn as an undershirt, this innovative side closure design will disappear under a suit or button-down shirt. Manufactured to be a daily wear you can count on for high profile outings or a day on the move.",
+      "categories": [
+        "concealable",
+        "le-carriers"
+      ],
+      "tags": [
+        "body-armor",
+        "concealable",
+        "covert",
+        "soft-armor",
+        "t-shirt"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/aethon-main.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/aehon-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/aethon-3.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/aethon-main.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "apollo",
+      "name": "Apollo",
+      "url": "https://onyxarmor.com/product/apollo/",
+      "shortDescription": "",
+      "description": "Onyx armor’s Apollo vest is designed to provide maximum protection, while remaining comfortable and concealable. Worn as a concealable “under the uniform” vest, this low profile design is both affordable and easily donned and doffed. Manufactured to be a daily wear you can count on for high profile outings or a day on the move.",
+      "categories": [
+        "concealable",
+        "le-carriers"
+      ],
+      "tags": [
+        "body-armor",
+        "concealable",
+        "covert",
+        "soft-armor"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-main.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-3.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-4.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-5.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-main.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "firebird",
+      "name": "Firebird",
+      "url": "https://onyxarmor.com/product/firebird/",
+      "shortDescription": "",
+      "description": "Onyx armor’s Firebird vest is designed to provide maximum protection, while remaining comfortable and concealable. Worn as a concealable “under the uniform” vest, this low profile design is both affordable and easily donned and doffed. Manufactured to be a daily wear you can count on for high profile outings or a day on the move.",
+      "categories": [
+        "concealable",
+        "le-carriers"
+      ],
+      "tags": [
+        "body-armor",
+        "concealable",
+        "covert",
+        "soft-armor"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/firebird-main.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/firebird-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/firebird-3.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/firebird-main.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "ems",
+      "name": "EMS",
+      "url": "https://onyxarmor.com/product/ems/",
+      "shortDescription": "",
+      "description": "Onyx Armor’s FIRE & EMS system is designed to protect fire department personnel and first responders during the most critical circumstances. The “one size ﬁts most” design makes for a comfortable and easy to use solution. Front and back plate pockets will accommodate optional level III or IV plates for added protection.",
+      "categories": [
+        "fire-ems"
+      ],
+      "tags": [
+        "carrier",
+        "ems",
+        "fire",
+        "tactical"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-main.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-1.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-4.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-5.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-6.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-main.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "patrol",
+      "name": "Patrol",
+      "url": "https://onyxarmor.com/product/patrol/",
+      "shortDescription": "",
+      "description": "Front Opening Uniform The PATROL was designed to be the ideal tool for a law enforcement officer’s everyday use. The versatile uniform style overt carrier can be customized to meet any department’s needs. The front opening, jacket style zippered system allows for a quick donning and doffing of the vest. Visit onyxarmor.com/patrol for all customizable options including slick, molle, half-molle and laser cut configurations.",
+      "categories": [
+        "external",
+        "le-carriers"
+      ],
+      "tags": [
+        "body-armor",
+        "front-opening",
+        "overt",
+        "soft-armor",
+        "uniform"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-1.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-1.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-3.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-4.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-5.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-6.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "eagle",
+      "name": "Eagle",
+      "url": "https://onyxarmor.com/product/eagle/",
+      "shortDescription": "– NA FEATURES",
+      "description": "Side Opening Uniform The EAGLE was designed to be the ideal tool for a law enforcement officer’s everyday use. The versatile uniform style overt carrier can be customized to meet any department’s needs. The side opening feature allows for a quick donning and doffing of the vest. Visit onyxarmor.com/patrol for all customizable options including slick, molle, half-molle and laser cut configurations.",
+      "categories": [
+        "external",
+        "le-carriers"
+      ],
+      "tags": [
+        "body-armor",
+        "overt",
+        "side-opening",
+        "soft-armor",
+        "uniform"
+      ],
+      "images": [
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-Main.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-5.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-Main.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-2.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-3.jpg"
+        },
+        {
+          "src": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-4.jpg"
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "slug": "accessories",
+      "name": "Accessories",
+      "count": 0
+    },
+    {
+      "slug": "carriers",
+      "name": "Carriers",
+      "parent": "tactical",
+      "count": 2
+    },
+    {
+      "slug": "concealable",
+      "name": "Concealable",
+      "parent": "le-carriers",
+      "count": 3
+    },
+    {
+      "slug": "external",
+      "name": "External",
+      "parent": "le-carriers",
+      "count": 3
+    },
+    {
+      "slug": "fire-ems",
+      "name": "Fire / EMS",
+      "count": 2
+    },
+    {
+      "slug": "k9",
+      "name": "K9",
+      "parent": "le-carriers",
+      "count": 1
+    },
+    {
+      "slug": "le-carriers",
+      "name": "LE Carriers",
+      "count": 7
+    },
+    {
+      "slug": "plate-carriers",
+      "name": "Plate Carriers",
+      "parent": "tactical",
+      "count": 2
+    },
+    {
+      "slug": "tactical",
+      "name": "Tactical",
+      "count": 4
+    },
+    {
+      "slug": "uncategorized",
+      "name": "Uncategorized",
+      "count": 1
+    }
+  ],
+  "pages": [
+    {
+      "slug": "products",
+      "url": "https://onyxarmor.com/products/",
+      "title": "Products"
+    },
+    {
+      "slug": "opt-out-preferences",
+      "url": "https://onyxarmor.com/opt-out-preferences/",
+      "title": "Opt-out preferences"
+    },
+    {
+      "slug": "terms-and-conditions",
+      "url": "https://onyxarmor.com/terms-and-conditions/",
+      "title": "Terms and Conditions"
+    },
+    {
+      "slug": "shop",
+      "url": "https://onyxarmor.com/shop/",
+      "title": "Shoppe"
+    },
+    {
+      "slug": "warranty",
+      "url": "https://onyxarmor.com/warranty/",
+      "title": "Warranty"
+    },
+    {
+      "slug": "resources",
+      "url": "https://onyxarmor.com/resources/",
+      "title": "Resources"
+    },
+    {
+      "slug": "about-us",
+      "url": "https://onyxarmor.com/about-us/",
+      "title": "About Us"
+    },
+    {
+      "slug": "home",
+      "url": "https://onyxarmor.com/",
+      "title": "Home"
+    },
+    {
+      "slug": "privacy-policy",
+      "url": "https://onyxarmor.com/privacy-policy/",
+      "title": "Privacy Policy"
+    }
+  ],
+  "media": [
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Thunderbirdd.pdf",
+      "mime": "application/pdf",
+      "bytes": 952553,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/k9-Carrier.pdf",
+      "mime": "application/pdf",
+      "bytes": 1742133,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/FFR-defender.pdf",
+      "mime": "application/pdf",
+      "bytes": 1586950,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/ATLAS.pdf",
+      "mime": "application/pdf",
+      "bytes": 6489841,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/ATLAS-ppc.pdf",
+      "mime": "application/pdf",
+      "bytes": 1124549,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-4.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 37815,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-3.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 38957,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 28424,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/ballistics-1.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 21090,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Ballistics-Chart-scaled.png",
+      "mime": "image/png",
+      "width": 2560,
+      "height": 1656,
+      "bytes": 244071,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-main.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 41784,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-6.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 28860,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-5.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 26014,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-4.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 42702,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 34060,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ems-1.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 38745,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/aethon-main.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 17024,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/aethon-3.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 12399,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/aehon-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 15976,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/firebird-main.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 26858,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/firebird-3.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 25602,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/firebird-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 20628,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-main.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 24633,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-5.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 21331,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-4.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 21123,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-3.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 22191,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/apollo-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 24094,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/orion-main.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 33924,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/orion-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 30713,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-6.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 27028,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-5.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 31728,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-4.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 24687,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-3.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 29368,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 25465,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol-1.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 29809,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-4.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 28830,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-3.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 25864,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-2.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 26658,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-Main.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 25169,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Eagle-5.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 27127,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Patrol-Carrier.pdf",
+      "mime": "application/pdf",
+      "bytes": 3612718,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Orion.pdf",
+      "mime": "application/pdf",
+      "bytes": 1450498,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Firebird.pdf",
+      "mime": "application/pdf",
+      "bytes": 4375951,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/EMS-link.pdf",
+      "mime": "application/pdf",
+      "bytes": 1600824,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/SPIKE-Level-1-2-3-.pdf",
+      "mime": "application/pdf",
+      "bytes": 1537374,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/PRO-AIR-Level-IIIA.pdf",
+      "mime": "application/pdf",
+      "bytes": 1197694,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/PRO-AIR-Level-IIIA-Female.pdf",
+      "mime": "application/pdf",
+      "bytes": 1613854,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/PRO-AIR-Level-II.pdf",
+      "mime": "application/pdf",
+      "bytes": 1289865,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/PAX-Level-II.pdf",
+      "mime": "application/pdf",
+      "bytes": 1197958,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/ARGUS-Level-IIIA.pdf",
+      "mime": "application/pdf",
+      "bytes": 1572889,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Apollo-.pdf",
+      "mime": "application/pdf",
+      "bytes": 1228744,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Aethon-.pdf",
+      "mime": "application/pdf",
+      "bytes": 928736,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2026/01/Eagle-.pdf",
+      "mime": "application/pdf",
+      "bytes": 4431494,
+      "uploaded": "2026-01-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2025/11/Instagram_Fill.svg",
+      "mime": "image/svg+xml",
+      "width": 27,
+      "height": 26,
+      "uploaded": "2025-11-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_3114_2025-09-12-21-27-53_51153542.png",
+      "mime": "image/png",
+      "uploaded": "2025-09-12"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Onyx-Armor-Tech-for-Life.mp4",
+      "mime": "video/mp4",
+      "width": 640,
+      "height": 360,
+      "bytes": 1960484,
+      "uploaded": "2024-01-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/01-Onyx-Armor-Manifesto_Web_25sec.mp4",
+      "mime": "video/mp4",
+      "width": 960,
+      "height": 540,
+      "bytes": 5891663,
+      "uploaded": "2024-01-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/cropped-cropped-Onyx_armor_logo_concept1.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "bytes": 19485,
+      "uploaded": "2024-01-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/cropped-Onyx_armor_logo_concept1.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 499,
+      "bytes": 12262,
+      "uploaded": "2024-01-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Onyx_armor_logo_concept1.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 10208,
+      "uploaded": "2024-01-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/techforlife_final.png",
+      "mime": "image/png",
+      "width": 400,
+      "height": 105,
+      "bytes": 17156,
+      "uploaded": "2024-01-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/brood2.png",
+      "mime": "image/png",
+      "width": 600,
+      "height": 200,
+      "bytes": 9088,
+      "uploaded": "2024-01-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/barr.png",
+      "mime": "image/png",
+      "width": 600,
+      "height": 200,
+      "bytes": 8219,
+      "uploaded": "2024-01-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Logo-NASPO.jpeg",
+      "mime": "image/jpeg",
+      "width": 474,
+      "height": 136,
+      "bytes": 10628,
+      "uploaded": "2024-01-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Logo-GSA.jpeg",
+      "mime": "image/jpeg",
+      "width": 2111,
+      "height": 844,
+      "bytes": 64879,
+      "uploaded": "2024-01-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/whoweare4.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 533,
+      "bytes": 96316,
+      "uploaded": "2024-01-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/K9-3.jpg",
+      "mime": "image/jpeg",
+      "width": 300,
+      "height": 300,
+      "bytes": 24799,
+      "uploaded": "2024-01-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/K9-2.jpg",
+      "mime": "image/jpeg",
+      "width": 300,
+      "height": 300,
+      "bytes": 25860,
+      "uploaded": "2024-01-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/K9-1.jpg",
+      "mime": "image/jpeg",
+      "width": 300,
+      "height": 300,
+      "bytes": 28345,
+      "uploaded": "2024-01-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Patrol-Concorde.jpg",
+      "mime": "image/jpeg",
+      "width": 300,
+      "height": 300,
+      "bytes": 15619,
+      "uploaded": "2024-01-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/patrol_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 152101,
+      "uploaded": "2024-01-20"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Instagram.svg",
+      "mime": "image/svg+xml",
+      "width": 21,
+      "height": 21,
+      "uploaded": "2024-01-19"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Logo.png",
+      "mime": "image/png",
+      "width": 128,
+      "height": 19,
+      "bytes": 1823,
+      "uploaded": "2024-01-19"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_3370_2024-01-19-05-53-57_2ea93efe.png",
+      "mime": "image/png",
+      "uploaded": "2024-01-19"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/whoweare2.jpg",
+      "mime": "image/jpeg",
+      "width": 533,
+      "height": 800,
+      "bytes": 58224,
+      "uploaded": "2024-01-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/whoweare.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 533,
+      "bytes": 96679,
+      "uploaded": "2024-01-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/utility_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 119590,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/utility_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 105672,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/speed_plates.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 115010,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/speed_plates_4.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 138748,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/speed_plates_3.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 75510,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/speed_plates_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 142856,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/speed_plates_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 74607,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/speed_plates.png",
+      "mime": "image/png",
+      "width": 800,
+      "height": 800,
+      "bytes": 375457,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/hard_armor_plate_4.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 79805,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/hard_armor_plate_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 48262,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/hard_armor_plate_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 102649,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/hard_armor_plate_3.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 70210,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/single-handgun-magazine-pouch.png",
+      "mime": "image/png",
+      "width": 800,
+      "height": 800,
+      "bytes": 665964,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/handgun_double_mag_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 130379,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/handgun_double_mag_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 122343,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/accessory_pouch-1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 94890,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/double_cuff_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 132027,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/double_cuff_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 127503,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/double_cuff_pouch.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 151168,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/accessory_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 93044,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/accessory_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 98257,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/accessory_pouch.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 117731,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/OnyxK9_2.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 144487,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/dogintocar.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 113642,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/OnyxK9.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 136045,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ballistic07.gif",
+      "mime": "image/gif",
+      "width": 595,
+      "height": 298,
+      "bytes": 17538,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/ballistic06.gif",
+      "mime": "image/gif",
+      "width": 595,
+      "height": 298,
+      "bytes": 21586,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Ballisticts.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 118869,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/FFR_Vest00005_1.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 263862,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/FFR_Vest00004_1.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 222130,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/FFR_Vest00003_1.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 227147,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/FFR_Vest00001_1.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 253077,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Thunderbird_Vest00004_1.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 190581,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Thunderbird_Vest00003_2.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 192958,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/woocommerce-placeholder.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 102644,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/range_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 67262,
+      "uploaded": "2024-01-15"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Elementor-post-screenshot_17_2024-01-14-20-02-44_3dc58455.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 110,
+      "bytes": 7191,
+      "uploaded": "2024-01-14"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Onyx_armor_logo_concept1_white.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 10037,
+      "uploaded": "2024-01-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_1135_2024-01-07-23-15-06_1d6c3ded.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 40,
+      "bytes": 1034,
+      "uploaded": "2024-01-07"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_1104_2024-01-07-22-49-10_307303ac.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 100,
+      "bytes": 2434,
+      "uploaded": "2024-01-07"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_1079_2024-01-05-05-27-25_1f621abf.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 122,
+      "bytes": 25428,
+      "uploaded": "2024-01-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/placeholder-2-1.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 800,
+      "bytes": 5443,
+      "uploaded": "2024-01-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2024/01/Phone.svg",
+      "mime": "image/svg+xml",
+      "width": 14,
+      "height": 15,
+      "uploaded": "2024-01-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_1062_2024-01-05-05-07-08_43fe79d7.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 81,
+      "bytes": 6018,
+      "uploaded": "2024-01-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/militar2_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 181229,
+      "uploaded": "2023-09-03"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/stripes3.png",
+      "mime": "image/png",
+      "width": 93,
+      "height": 801,
+      "bytes": 1367,
+      "uploaded": "2023-09-03"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/stripes.jpg",
+      "mime": "image/jpeg",
+      "width": 213,
+      "height": 800,
+      "bytes": 16625,
+      "uploaded": "2023-09-03"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/expertise.jpg",
+      "mime": "image/jpeg",
+      "width": 247,
+      "height": 187,
+      "bytes": 9318,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/facilities.jpg",
+      "mime": "image/jpeg",
+      "width": 257,
+      "height": 186,
+      "bytes": 14048,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/ScottyWylie.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 188256,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_495_2023-09-02-14-35-49_6ff1d9b5.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 400,
+      "bytes": 23061,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/militar_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 368517,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/law2_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 229362,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/law_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 343253,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/K9_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 348568,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/fire_1200x800-1.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 362750,
+      "uploaded": "2023-09-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/law2_400x600.jpg",
+      "mime": "image/jpeg",
+      "width": 400,
+      "height": 600,
+      "bytes": 67974,
+      "uploaded": "2023-09-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/onyx-armor_law-enforcement_Por-Juan-Felipe-Rubio-@rubio_buitrago_efeunodos-fotografia_JF76632-scaled.jpg",
+      "mime": "image/jpeg",
+      "width": 1707,
+      "height": 2560,
+      "bytes": 502206,
+      "uploaded": "2023-09-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/K9_400x600.jpg",
+      "mime": "image/jpeg",
+      "width": 400,
+      "height": 600,
+      "bytes": 101611,
+      "uploaded": "2023-09-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/fire_400x600.jpg",
+      "mime": "image/jpeg",
+      "width": 400,
+      "height": 600,
+      "bytes": 59035,
+      "uploaded": "2023-09-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/militar_400x600.jpg",
+      "mime": "image/jpeg",
+      "width": 400,
+      "height": 600,
+      "bytes": 85709,
+      "uploaded": "2023-09-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/law_400x600.jpg",
+      "mime": "image/jpeg",
+      "width": 400,
+      "height": 600,
+      "bytes": 54247,
+      "uploaded": "2023-09-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/09/fire_1200x800.jpg",
+      "mime": "image/jpeg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 362750,
+      "uploaded": "2023-09-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/icon1.svg",
+      "mime": "image/svg+xml",
+      "width": 84,
+      "height": 474,
+      "uploaded": "2023-08-31"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/bullet1.svg",
+      "mime": "image/svg+xml",
+      "width": 78,
+      "height": 439,
+      "uploaded": "2023-08-31"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/OnyxHero3_blue.svg",
+      "mime": "image/svg+xml",
+      "width": 1200,
+      "height": 800,
+      "uploaded": "2023-08-31"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_446_2023-08-31-18-00-20_3aebd1e2.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 24,
+      "bytes": 3242,
+      "uploaded": "2023-08-31"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_110_2023-08-29-03-39-24_261a5c7c.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 76,
+      "bytes": 8875,
+      "uploaded": "2023-08-29"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/Logo-TechforLife-draft.png",
+      "mime": "image/png",
+      "width": 843,
+      "height": 216,
+      "bytes": 37952,
+      "uploaded": "2023-08-19"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/head2.jpg",
+      "mime": "image/jpeg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 630270,
+      "uploaded": "2023-08-18"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/law2.png",
+      "mime": "image/png",
+      "width": 400,
+      "height": 600,
+      "bytes": 55737,
+      "uploaded": "2023-08-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/Onyx_armor_logo_concept1-ai.svg",
+      "mime": "image/svg+xml",
+      "width": 1200,
+      "height": 1347,
+      "uploaded": "2023-08-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/OnyxHero2-svg.svg",
+      "mime": "image/svg+xml",
+      "width": 1200,
+      "height": 800,
+      "uploaded": "2023-08-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/New-Project.png",
+      "mime": "image/png",
+      "width": 1537,
+      "height": 366,
+      "bytes": 17597,
+      "uploaded": "2023-08-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/01-Onyx-Armor-Manifesto_Web_25sec-1.mp4",
+      "mime": "video/mp4",
+      "width": 960,
+      "height": 540,
+      "bytes": 5891663,
+      "uploaded": "2023-08-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/elementor/screenshots/Elementor-post-screenshot_155_2023-08-13-22-31-05_1e4f7b26.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 400,
+      "bytes": 15315,
+      "uploaded": "2023-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/01-Onyx-Armor-Manifesto_Web_25sec.mp4",
+      "mime": "video/mp4",
+      "width": 960,
+      "height": 540,
+      "bytes": 5891663,
+      "uploaded": "2023-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/New-Project-1.svg",
+      "mime": "image/svg+xml",
+      "width": 1537,
+      "height": 366,
+      "uploaded": "2023-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/New-Project.svg",
+      "mime": "image/svg+xml",
+      "width": 1537,
+      "height": 366,
+      "uploaded": "2023-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/Onyx_armor_logo_concept_trans_RED_BLACK_500x500.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 3616,
+      "uploaded": "2023-08-12"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/techforlife.png",
+      "mime": "image/png",
+      "width": 800,
+      "height": 91,
+      "bytes": 771,
+      "uploaded": "2023-08-12"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/istockphoto-1207836662-640_adpp_is.mp4",
+      "mime": "video/mp4",
+      "width": 640,
+      "height": 360,
+      "bytes": 2532688,
+      "uploaded": "2023-08-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/istockphoto-473394819-640_adpp_is.mp4",
+      "mime": "video/mp4",
+      "width": 640,
+      "height": 360,
+      "bytes": 224827,
+      "uploaded": "2023-08-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/08/6f0698ae-dd9e-420f-a515-69631ee99b11.jpg",
+      "mime": "image/jpeg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 147431,
+      "uploaded": "2023-08-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/07/MadeinUsa_2.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 14203,
+      "uploaded": "2023-07-09"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/07/onyxtest6.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 800,
+      "bytes": 756717,
+      "uploaded": "2023-07-09"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2023/07/Onyx_armor_logo_concept1_black_500x500.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 5488,
+      "uploaded": "2023-07-09"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/flashlight-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 421409,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/utility-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 350836,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/speed-plates.pdf",
+      "mime": "application/pdf",
+      "bytes": 384307,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/Single-HandGun-Magazine-Pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 468060,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/hard-armor-plate.pdf",
+      "mime": "application/pdf",
+      "bytes": 304407,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/handgun-doble-mag.pdf",
+      "mime": "application/pdf",
+      "bytes": 715179,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/HandGun-Mag-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 481165,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/flashlight-pouch_compressed.pdf",
+      "mime": "application/pdf",
+      "bytes": 421409,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/double-handgun-magazine-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 704216,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/double-cuff.pdf",
+      "mime": "application/pdf",
+      "bytes": 571628,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/Balistic.pdf",
+      "mime": "application/pdf",
+      "bytes": 520160,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/athena.pdf",
+      "mime": "application/pdf",
+      "bytes": 311315,
+      "uploaded": "2022-11-22"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/accesory-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 403327,
+      "uploaded": "2022-11-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/PRO-AIR-FLYER-FEMALE_V2.pdf",
+      "mime": "application/pdf",
+      "bytes": 466652,
+      "uploaded": "2022-11-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/11/PRO-AIR-FLYER-MALE_V2.pdf",
+      "mime": "application/pdf",
+      "bytes": 319220,
+      "uploaded": "2022-11-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/icontec-2022-m.png",
+      "mime": "image/png",
+      "width": 196,
+      "height": 204,
+      "bytes": 10099,
+      "alt": "IQNET",
+      "uploaded": "2022-11-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/icontec-2022.png",
+      "mime": "image/png",
+      "width": 220,
+      "height": 150,
+      "bytes": 13461,
+      "alt": "icontec",
+      "uploaded": "2022-11-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/utility-download.png",
+      "mime": "image/png",
+      "width": 110,
+      "height": 152,
+      "bytes": 13948,
+      "uploaded": "2022-10-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/single-handgun-download.png",
+      "mime": "image/png",
+      "width": 110,
+      "height": 152,
+      "bytes": 13383,
+      "uploaded": "2022-10-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/pouch-download.png",
+      "mime": "image/png",
+      "width": 110,
+      "height": 152,
+      "bytes": 14375,
+      "uploaded": "2022-10-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/flashlight-download.png",
+      "mime": "image/png",
+      "width": 110,
+      "height": 152,
+      "bytes": 11687,
+      "uploaded": "2022-10-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/download-handgun-download.png",
+      "mime": "image/png",
+      "width": 110,
+      "height": 152,
+      "bytes": 15197,
+      "uploaded": "2022-10-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/double-cuff-download.png",
+      "mime": "image/png",
+      "width": 110,
+      "height": 152,
+      "bytes": 15543,
+      "uploaded": "2022-10-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/Patrol-Eagle-UD-Pleats.pdf",
+      "mime": "application/pdf",
+      "bytes": 143312,
+      "uploaded": "2022-10-03"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/Patrol-SJ.pdf",
+      "mime": "application/pdf",
+      "bytes": 135582,
+      "uploaded": "2022-10-03"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/Patrol-Eagle-USP.pdf",
+      "mime": "application/pdf",
+      "bytes": 130673,
+      "uploaded": "2022-10-03"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/10/Patrol-Eagle-SC.pdf",
+      "mime": "application/pdf",
+      "bytes": 64368,
+      "uploaded": "2022-10-03"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Patrol-Eagle-2T.pdf",
+      "mime": "application/pdf",
+      "bytes": 98211,
+      "uploaded": "2022-09-29"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Patrol-Eagle.pdf",
+      "mime": "application/pdf",
+      "bytes": 89039,
+      "uploaded": "2022-09-29"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Patrol-Molle-Flap.pdf",
+      "mime": "application/pdf",
+      "bytes": 81309,
+      "uploaded": "2022-09-29"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Athena.pdf",
+      "mime": "application/pdf",
+      "bytes": 49053,
+      "uploaded": "2022-09-29"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Aethon.pdf",
+      "mime": "application/pdf",
+      "bytes": 46565,
+      "uploaded": "2022-09-29"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Patrol.pdf",
+      "mime": "application/pdf",
+      "bytes": 2071851,
+      "uploaded": "2022-09-29"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Inventario-vest-1.pdf",
+      "mime": "application/pdf",
+      "bytes": 1307686,
+      "uploaded": "2022-09-28"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/athena-female-concealable-carrier.jpg",
+      "mime": "image/jpeg",
+      "width": 750,
+      "height": 750,
+      "bytes": 70769,
+      "alt": "Athena Female Concealable Carrier",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/utility_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 119590,
+      "alt": "Utility Pouch",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/utility_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 105672,
+      "alt": "Utility Pouch",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/utility-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 353552,
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/athena.pdf",
+      "mime": "application/pdf",
+      "bytes": 314013,
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/speed_plates.png",
+      "mime": "image/png",
+      "width": 800,
+      "height": 800,
+      "bytes": 375457,
+      "alt": "Speed Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/speed_plates.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 115010,
+      "alt": "Speed Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/speed_plates_4.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 138748,
+      "alt": "Speed Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/speed_plates_3.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 75510,
+      "alt": "Speed Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/speed_plates_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 142856,
+      "alt": "Speed Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/speed_plates_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 74607,
+      "alt": "Speed Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/speed-plates.pdf",
+      "mime": "application/pdf",
+      "bytes": 387008,
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/hard_armor_plate_4.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 79805,
+      "alt": "Hard Armor Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/hard_armor_plate_3.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 70210,
+      "alt": "Hard Armor Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/hard_armor_plate_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 102649,
+      "alt": "Hard Armor Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/hard_armor_plate_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 48262,
+      "alt": "Hard Armor Plate",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Single-HandGun-Magazine-Pouch-.pdf",
+      "mime": "application/pdf",
+      "bytes": 470661,
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/hard-armor-plate.pdf",
+      "mime": "application/pdf",
+      "bytes": 307067,
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/Single-HandGun-Magazine-Pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 10864170,
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/single-handgun-magazine-pouch.png",
+      "mime": "image/png",
+      "width": 800,
+      "height": 800,
+      "bytes": 665964,
+      "alt": "Single HandGun Magazine pouch",
+      "uploaded": "2022-09-27"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/handgun_double_mag_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 130379,
+      "alt": "Double HandGun Magazine Pouch",
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/handgun_double_mag_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 122343,
+      "alt": "Double HandGun Magazine Pouch",
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/double-handgun-magazine-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 706801,
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/accessory_pouch-1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 94890,
+      "alt": "FlashLight Pouch",
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/flashlight-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 423988,
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/double_cuff_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 132027,
+      "alt": "Double Cuff Pouch",
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/double_cuff_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 127503,
+      "alt": "Double Cuff Pouch",
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/double_cuff_pouch.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 151168,
+      "alt": "Double Cuff Pouch",
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/double-cuff.pdf",
+      "mime": "application/pdf",
+      "bytes": 574207,
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/accessory_pouch.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 117731,
+      "alt": "Accessory pouch",
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/accessory_pouch_1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 98257,
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/accessory_pouch_2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 93044,
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/accessoty_puch_new.png",
+      "mime": "image/png",
+      "width": 698,
+      "height": 884,
+      "bytes": 695807,
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/accesory-pouch.pdf",
+      "mime": "application/pdf",
+      "bytes": 405914,
+      "uploaded": "2022-09-23"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/men2.png",
+      "mime": "image/png",
+      "width": 300,
+      "height": 300,
+      "bytes": 77756,
+      "uploaded": "2022-09-19"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/woman.png",
+      "mime": "image/png",
+      "width": 300,
+      "height": 300,
+      "bytes": 118357,
+      "uploaded": "2022-09-19"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/PRO-AIR-FLYER-MALE.pdf",
+      "mime": "application/pdf",
+      "bytes": 286016,
+      "uploaded": "2022-09-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/PRO-AIR-FLYER-FEMALE-1.pdf",
+      "mime": "application/pdf",
+      "bytes": 469382,
+      "uploaded": "2022-09-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/09/PRO-AIR-FLYER-FEMALE.pdf",
+      "mime": "application/pdf",
+      "bytes": 469382,
+      "uploaded": "2022-09-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/background-black-1.jpg",
+      "mime": "image/jpeg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 92701,
+      "uploaded": "2022-08-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/background-black.jpg",
+      "mime": "image/jpeg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 92701,
+      "uploaded": "2022-08-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/velcro-w.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 7676,
+      "alt": "Velcro",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/tejin-w.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 6132,
+      "alt": "Tejin",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/dyneema-w-1.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 5415,
+      "alt": "Dyneema",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/dyneema-w.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 5415,
+      "alt": "Dyneema",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/dupont-w-1.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 6529,
+      "alt": "Dupont",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/dupont-w.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 6529,
+      "alt": "Dupont",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/brookwood-w-1.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 11977,
+      "alt": "Brookwood",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/brookwood-w.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 11977,
+      "alt": "Brookwood",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/barrday-w-1.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 7224,
+      "alt": "Barrday",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/barrday-w.png",
+      "mime": "image/png",
+      "width": 312,
+      "height": 180,
+      "bytes": 7224,
+      "alt": "Barrday",
+      "uploaded": "2022-08-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/incontec-certificates-1.png",
+      "mime": "image/png",
+      "width": 196,
+      "height": 204,
+      "bytes": 11070,
+      "alt": "incontec certificates",
+      "uploaded": "2022-08-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/incontec-certificates.png",
+      "mime": "image/png",
+      "width": 196,
+      "height": 204,
+      "bytes": 11070,
+      "alt": "incontec certificates",
+      "uploaded": "2022-08-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/incontec-1.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 11109,
+      "alt": "incontec",
+      "uploaded": "2022-08-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/incontec.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 11109,
+      "alt": "incontec",
+      "uploaded": "2022-08-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/background-mobile-v2.jpg",
+      "mime": "image/jpeg",
+      "width": 498,
+      "height": 342,
+      "bytes": 43865,
+      "uploaded": "2022-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/background-mobile.jpg",
+      "mime": "image/jpeg",
+      "width": 438,
+      "height": 450,
+      "bytes": 49554,
+      "uploaded": "2022-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/08/tech-for-life-brand.png",
+      "mime": "image/png",
+      "width": 404,
+      "height": 42,
+      "bytes": 3131,
+      "alt": "Tech for life",
+      "uploaded": "2022-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/06/onyx-armor-uniform-patrol-flyer-1.pdf",
+      "mime": "application/pdf",
+      "bytes": 12847041,
+      "uploaded": "2022-06-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2022/06/onyx-armor-uniform-patrol-flyer.pdf",
+      "mime": "application/pdf",
+      "bytes": 12847041,
+      "uploaded": "2022-06-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/icontec-cobrand-1.png",
+      "mime": "image/png",
+      "width": 352,
+      "height": 250,
+      "bytes": 22473,
+      "alt": "icontec",
+      "uploaded": "2022-03-14"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/icontec-cobrand.png",
+      "mime": "image/png",
+      "width": 352,
+      "height": 250,
+      "bytes": 22473,
+      "alt": "icontec",
+      "uploaded": "2022-03-14"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/icontec-cod-1.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 3253,
+      "alt": "icontec",
+      "uploaded": "2022-03-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/icontec-cod.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 3253,
+      "alt": "icontec",
+      "uploaded": "2022-03-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/bannera11_base_100x100.png",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "bytes": 2097,
+      "uploaded": "2021-09-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/bannera11_base_100x100.png",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "bytes": 2097,
+      "uploaded": "2021-09-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/bannera19-1.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 22535,
+      "uploaded": "2021-09-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/bannera19.jpg",
+      "mime": "image/jpeg",
+      "width": 500,
+      "height": 500,
+      "bytes": 22535,
+      "uploaded": "2021-09-08"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/OnyxK9_2-1.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 144487,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/OnyxK9_2.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 144487,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/dogintocar-1.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 113642,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/dogintocar.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 113642,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/OnyxK9.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 136045,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/ballistic07.gif",
+      "mime": "image/gif",
+      "width": 595,
+      "height": 298,
+      "bytes": 17538,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/ballistic06.gif",
+      "mime": "image/gif",
+      "width": 595,
+      "height": 298,
+      "bytes": 21586,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/ballistic05.gif",
+      "mime": "image/gif",
+      "width": 311,
+      "height": 161,
+      "bytes": 8692,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/ballistic04.gif",
+      "mime": "image/gif",
+      "width": 302,
+      "height": 161,
+      "bytes": 7028,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/ballistic03.gif",
+      "mime": "image/gif",
+      "width": 600,
+      "height": 161,
+      "bytes": 13151,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/Ballisticts.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 118869,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/ballistic01.jpg",
+      "mime": "image/jpeg",
+      "width": 1300,
+      "height": 851,
+      "bytes": 201162,
+      "uploaded": "2021-09-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/brookwood-1.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 9842,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/brookwood.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 9842,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/teijin2-1.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 4584,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/teijin2.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 4584,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/velcro-1.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 7107,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/09/velcro.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 7107,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/NIJ-1.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 33956,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/NIJ.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 33956,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/HUBZone.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 11885,
+      "uploaded": "2021-09-04"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male8.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 78385,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male7.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 86376,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male6.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 98043,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male5.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 102496,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male4.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 74835,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male3.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 92971,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male2.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 91797,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/OA_male1.jpg",
+      "mime": "image/jpeg",
+      "width": 800,
+      "height": 800,
+      "bytes": 74757,
+      "uploaded": "2021-08-13"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/ScottyWylie.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 188256,
+      "uploaded": "2021-08-07"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/2019-REFIT-FORM.pdf",
+      "mime": "application/pdf",
+      "bytes": 900706,
+      "uploaded": "2021-08-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/2021-Onyx-Armor-Warranty-5.1.21.pdf",
+      "mime": "application/pdf",
+      "bytes": 166960,
+      "uploaded": "2021-08-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/Onyx-Armor-Sizing-Instructions-2.23.20.pdf",
+      "mime": "application/pdf",
+      "bytes": 561678,
+      "uploaded": "2021-08-06"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/PRO-AIR-FLYER-FEMALE-STRUCTURED-II-AND-IIIA-11.10.20.pdf",
+      "mime": "application/pdf",
+      "bytes": 1129150,
+      "uploaded": "2021-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/PRO-AIR-MALE-FLYER-11.12.20.pdf",
+      "mime": "application/pdf",
+      "bytes": 1162247,
+      "uploaded": "2021-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/FFR-Defender-Flyer.pdf",
+      "mime": "application/pdf",
+      "bytes": 1743559,
+      "uploaded": "2021-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/ONYX-ARMOR-2019-Second-Edition-catalog-1.pdf",
+      "mime": "application/pdf",
+      "bytes": 12210276,
+      "uploaded": "2021-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/08/ONYX-ARMOR-2019-Second-Edition-catalog.pdf",
+      "mime": "application/pdf",
+      "bytes": 12210276,
+      "uploaded": "2021-08-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/THUNDERBIRD-1.pdf",
+      "mime": "application/pdf",
+      "bytes": 3540957,
+      "uploaded": "2021-07-25"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/THUNDERBIRD.pdf",
+      "mime": "application/pdf",
+      "bytes": 3540957,
+      "uploaded": "2021-07-25"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/SPIRIT.pdf",
+      "mime": "application/pdf",
+      "bytes": 3069405,
+      "uploaded": "2021-07-25"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/ROC.pdf",
+      "mime": "application/pdf",
+      "bytes": 3200731,
+      "uploaded": "2021-07-25"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/barrday1.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 5673,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/icontec1.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 6465,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/dyneema1.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 3541,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/dupont1.png",
+      "mime": "image/png",
+      "width": 250,
+      "height": 250,
+      "bytes": 2518,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/6.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 750,
+      "bytes": 215479,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/5.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 277479,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/4.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 426922,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/3.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 563,
+      "bytes": 277097,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/2.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 714,
+      "bytes": 264538,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/07/1.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 667,
+      "bytes": 302392,
+      "uploaded": "2021-07-05"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/Patrol1.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 98700,
+      "uploaded": "2021-06-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/ONYX_ARMOR-1.pdf",
+      "mime": "application/pdf",
+      "bytes": 7383994,
+      "uploaded": "2021-06-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/ONYX_ARMOR.pdf",
+      "mime": "application/pdf",
+      "bytes": 7383994,
+      "uploaded": "2021-06-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/pdf-download-icon.png",
+      "mime": "image/png",
+      "width": 101,
+      "height": 101,
+      "bytes": 7937,
+      "uploaded": "2021-06-11"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/plate02.jpg",
+      "mime": "image/jpeg",
+      "width": 700,
+      "height": 700,
+      "bytes": 94297,
+      "uploaded": "2021-06-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/k901.jpg",
+      "mime": "image/jpeg",
+      "width": 700,
+      "height": 700,
+      "bytes": 65718,
+      "uploaded": "2021-06-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/tacticalBW3.jpg",
+      "mime": "image/jpeg",
+      "width": 700,
+      "height": 700,
+      "bytes": 88505,
+      "uploaded": "2021-06-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/external01.jpg",
+      "mime": "image/jpeg",
+      "width": 700,
+      "height": 700,
+      "bytes": 55379,
+      "uploaded": "2021-06-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/06/concealable01.jpg",
+      "mime": "image/jpeg",
+      "width": 700,
+      "height": 700,
+      "bytes": 68257,
+      "uploaded": "2021-06-10"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/MadeinUsa_3.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 13927,
+      "uploaded": "2021-05-30"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/05/Onyx_Hero1.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 824,
+      "bytes": 488701,
+      "uploaded": "2021-05-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/05/onyxtest6.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 800,
+      "bytes": 756717,
+      "uploaded": "2021-05-02"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/05/onyxtest4b.png",
+      "mime": "image/png",
+      "width": 1250,
+      "height": 800,
+      "bytes": 810293,
+      "uploaded": "2021-05-01"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/bannera19_white_transparente-1.png",
+      "mime": "image/png",
+      "width": 2515,
+      "height": 1424,
+      "bytes": 52361,
+      "uploaded": "2021-04-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/images.png",
+      "mime": "image/png",
+      "width": 263,
+      "height": 191,
+      "bytes": 3360,
+      "uploaded": "2021-04-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/1399193-middle.png",
+      "mime": "image/png",
+      "width": 900,
+      "height": 670,
+      "bytes": 16993,
+      "uploaded": "2021-04-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/577157_facebook-logo-png-transparent-transparent-background-facebook-black.jpg",
+      "mime": "image/jpeg",
+      "width": 880,
+      "height": 880,
+      "bytes": 95422,
+      "uploaded": "2021-04-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/430-4307087_cisco-logo-png-transparent-cisco-logo-white-clipart.jpg",
+      "mime": "image/jpeg",
+      "width": 840,
+      "height": 483,
+      "bytes": 51512,
+      "uploaded": "2021-04-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/executive.png",
+      "mime": "image/png",
+      "width": 400,
+      "height": 600,
+      "bytes": 43318,
+      "uploaded": "2021-04-24"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/APOLLO.pdf",
+      "mime": "application/pdf",
+      "bytes": 1509130,
+      "uploaded": "2021-04-21"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/Onyx_armor_logo_concept_FINAL_500x500-1.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 11955,
+      "uploaded": "2021-04-18"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/hex2.jpg",
+      "mime": "image/jpeg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 132684,
+      "uploaded": "2021-04-18"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/Onyx_armor_logo_concept1_trans_100x100.png",
+      "mime": "image/png",
+      "width": 100,
+      "height": 100,
+      "bytes": 515,
+      "uploaded": "2021-04-18"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/Tactical-Vests-1.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 342,
+      "bytes": 159131,
+      "alt": "Tactical-Vests",
+      "uploaded": "2021-04-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/PatrolM26_Trans_600x750.jpg",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 750,
+      "bytes": 94971,
+      "uploaded": "2021-04-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/Onyx_armor_logo_concept_trans_RED_BLACK_500x500.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 3616,
+      "uploaded": "2021-04-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/Onyx_armor_logo_concept1_trans_500x500.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 2794,
+      "uploaded": "2021-04-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/hex1.jpg",
+      "mime": "image/jpeg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 47795,
+      "uploaded": "2021-04-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/productimg_international_02_400x400_BN.jpg",
+      "mime": "image/jpeg",
+      "width": 400,
+      "height": 400,
+      "bytes": 57471,
+      "uploaded": "2021-04-17"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/Onyx_armor_logo_concept_trans_RED_WHITE_500x500.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 500,
+      "bytes": 3729,
+      "uploaded": "2021-04-16"
+    },
+    {
+      "url": "https://onyxarmor.com/wp-content/uploads/2021/04/woocommerce-placeholder.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 102644,
+      "uploaded": "2021-04-16"
+    }
+  ]
+}
