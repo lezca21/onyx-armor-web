@@ -1,0 +1,475 @@
+{
+  "origin": "https://onyxarmor.com/wp-content/uploads/",
+  "images": [
+    {
+      "id": "hero/officer-carrier",
+      "src": "2023/09/onyx-armor_law-enforcement_Por-Juan-Felipe-Rubio-@rubio_buitrago_efeunodos-fotografia_JF76632.jpg",
+      "credit": "Photo: Juan Felipe Rubio",
+      "alt": "Police officer in uniform wearing a black external body armor carrier with a badge, standing in an office"
+    },
+    {
+      "id": "professions/patrol",
+      "src": "2024/01/patrol_1200x800.jpg",
+      "alt": "Sheriff deputy wearing an external carrier, standing beside a regional response team vehicle"
+    },
+    {
+      "id": "professions/law-deputy",
+      "src": "2023/09/law_1200x800.jpg",
+      "alt": "Sheriff deputy leaning on an armored county response vehicle"
+    },
+    {
+      "id": "professions/law-vehicle",
+      "src": "2023/09/law2_1200x800.jpg",
+      "alt": "Body armor carriers stored inside an armored response vehicle"
+    },
+    {
+      "id": "professions/tactical",
+      "src": "2023/09/militar2_1200x800.jpg",
+      "alt": "Tactical officer in a plate carrier holding a rifle in front of a sheriff armored vehicle"
+    },
+    {
+      "id": "professions/tactical-field",
+      "src": "2023/09/militar_1200x800.jpg",
+      "alt": "Officer in camouflage and helmet lying prone in the woods, aiming a rifle"
+    },
+    {
+      "id": "professions/fire-ems",
+      "src": "2023/09/fire_1200x800-1.jpg",
+      "alt": "Firefighter in turnout gear checking equipment on a red fire engine"
+    },
+    {
+      "id": "professions/k9",
+      "src": "2023/09/K9_1200x800.jpg",
+      "alt": "Police K9 handler kneeling beside a dog wearing a protective vest in front of a patrol car"
+    },
+    {
+      "id": "editorial/model-01",
+      "src": "2021/08/OA_male1.jpg",
+      "alt": "Officer aiming a handgun while wearing a concealable vest over a black shirt, studio portrait"
+    },
+    {
+      "id": "editorial/model-02",
+      "src": "2021/08/OA_male2.jpg",
+      "alt": "Back view of an officer wearing a concealable vest, reaching for a holstered handgun"
+    },
+    {
+      "id": "editorial/model-03",
+      "src": "2021/08/OA_male3.jpg",
+      "alt": "Officer holding a rifle while wearing a tactical plate carrier, studio portrait"
+    },
+    {
+      "id": "editorial/model-04",
+      "src": "2021/08/OA_male4.jpg",
+      "alt": "Officer in glasses adjusting the straps of a concealable vest worn over a white shirt"
+    },
+    {
+      "id": "editorial/model-05",
+      "src": "2021/08/OA_male5.jpg",
+      "alt": "Back view of an officer wearing an external carrier with a SHERIFF identification panel"
+    },
+    {
+      "id": "editorial/model-06",
+      "src": "2021/08/OA_male6.jpg",
+      "alt": "Officer pulling a dark shirt on over a concealable vest"
+    },
+    {
+      "id": "editorial/model-07",
+      "src": "2021/08/OA_male7.jpg",
+      "alt": "Officer buttoning a dress shirt over a concealed vest"
+    },
+    {
+      "id": "editorial/model-08",
+      "src": "2021/08/OA_male8.jpg",
+      "alt": "Side view of an officer adjusting the side straps of a concealable vest"
+    },
+    {
+      "id": "products/patrol/01",
+      "src": "2024/01/patrol-1.jpg",
+      "alt": "Patrol carrier in black, front view with zipper, MOLLE rows and a round badge holder"
+    },
+    {
+      "id": "products/patrol/02",
+      "src": "2024/01/patrol-2.jpg",
+      "alt": "Patrol carrier in navy, back view with a SHERIFF identification panel"
+    },
+    {
+      "id": "products/patrol/03",
+      "src": "2024/01/patrol-3.jpg",
+      "alt": "Patrol carrier in grey, front view with metal zipper, MOLLE rows and badge holder"
+    },
+    {
+      "id": "products/patrol/04",
+      "src": "2024/01/patrol-4.jpg",
+      "alt": "Patrol carrier in grey, back view with MOLLE rows and a velcro identification area"
+    },
+    {
+      "id": "products/patrol/05",
+      "src": "2024/01/patrol-5.jpg",
+      "alt": "Patrol carrier in green, front three-quarter view with zipper and MOLLE rows"
+    },
+    {
+      "id": "products/patrol/06",
+      "src": "2024/01/patrol-6.jpg",
+      "alt": "Patrol carrier in grey, side view showing the adjustable cummerbund"
+    },
+    {
+      "id": "products/patrol/studio",
+      "src": "2021/06/Patrol1.jpg",
+      "alt": "Patrol carrier in black, three-quarter view on a white background"
+    },
+    {
+      "id": "products/eagle/01",
+      "src": "2024/01/Eagle-Main.jpg",
+      "alt": "Eagle uniform-style carrier in navy with shirt pockets, button front and star badge"
+    },
+    {
+      "id": "products/eagle/02",
+      "src": "2024/01/Eagle-2.jpg",
+      "alt": "Eagle carrier in navy, side view showing the side-opening closure"
+    },
+    {
+      "id": "products/eagle/03",
+      "src": "2024/01/Eagle-3.jpg",
+      "alt": "Eagle carrier in navy, three-quarter view of the side closure"
+    },
+    {
+      "id": "products/eagle/04",
+      "src": "2024/01/Eagle-4.jpg",
+      "alt": "Eagle uniform-style carrier in silver tan with shirt pockets and button front"
+    },
+    {
+      "id": "products/eagle/05",
+      "src": "2024/01/Eagle-5.jpg",
+      "alt": "Eagle carrier in navy, back three-quarter view"
+    },
+    {
+      "id": "products/orion/01",
+      "src": "2024/01/orion-main.jpg",
+      "alt": "Orion external carrier in black, front view with ID patch area and utility pouches"
+    },
+    {
+      "id": "products/orion/02",
+      "src": "2024/01/orion-2.jpg",
+      "alt": "Orion external carrier in black, back view with ID patch area and side closure"
+    },
+    {
+      "id": "products/apollo/01",
+      "src": "2024/01/apollo-main.jpg",
+      "alt": "Apollo concealable vest in black, front three-quarter view with hook-and-loop side straps"
+    },
+    {
+      "id": "products/apollo/02",
+      "src": "2024/01/apollo-2.jpg",
+      "alt": "Apollo concealable vest in black, front view"
+    },
+    {
+      "id": "products/apollo/03",
+      "src": "2024/01/apollo-3.jpg",
+      "alt": "Apollo concealable vest in black, side view showing the strap system"
+    },
+    {
+      "id": "products/apollo/04",
+      "src": "2024/01/apollo-4.jpg",
+      "alt": "Apollo concealable vest in black, side view from the right"
+    },
+    {
+      "id": "products/apollo/05",
+      "src": "2024/01/apollo-5.jpg",
+      "alt": "Apollo concealable vest in black, back view"
+    },
+    {
+      "id": "products/firebird/01",
+      "src": "2024/01/firebird-main.jpg",
+      "alt": "Firebird concealable vest in black, front view with shoulder and side straps"
+    },
+    {
+      "id": "products/firebird/02",
+      "src": "2024/01/firebird-2.jpg",
+      "alt": "Firebird concealable vest in black, three-quarter view"
+    },
+    {
+      "id": "products/firebird/03",
+      "src": "2024/01/firebird-3.jpg",
+      "alt": "Firebird concealable vest in black, back view"
+    },
+    {
+      "id": "products/aethon/01",
+      "src": "2024/01/aethon-main.jpg",
+      "alt": "Aethon undershirt-style vest in grey, front three-quarter view"
+    },
+    {
+      "id": "products/aethon/02",
+      "src": "2024/01/aehon-2.jpg",
+      "alt": "Aethon undershirt-style vest in grey, back view"
+    },
+    {
+      "id": "products/aethon/03",
+      "src": "2024/01/aethon-3.jpg",
+      "alt": "Aethon undershirt-style vest in white, three-quarter view"
+    },
+    {
+      "id": "products/ems/01",
+      "src": "2024/01/ems-main.jpg",
+      "alt": "EMS system in red with FIRE identification panel, MOLLE rows and a front utility pouch"
+    },
+    {
+      "id": "products/ems/02",
+      "src": "2024/01/ems-1.jpg",
+      "alt": "EMS system in red with FIRE panel, three-quarter view with side pouches"
+    },
+    {
+      "id": "products/ems/03",
+      "src": "2024/01/ems-2.jpg",
+      "alt": "EMS system in red with FIRE panel and front utility pouch, front view"
+    },
+    {
+      "id": "products/ems/04",
+      "src": "2024/01/ems-4.jpg",
+      "alt": "EMS system in red with FIRE panel, side view showing the pouches"
+    },
+    {
+      "id": "products/ems/05",
+      "src": "2024/01/ems-5.jpg",
+      "alt": "EMS system in navy with EMS identification panel, front view"
+    },
+    {
+      "id": "products/ems/06",
+      "src": "2024/01/ems-6.jpg",
+      "alt": "EMS system in navy with EMS panel and utility pouches, three-quarter view"
+    },
+    {
+      "id": "products/ballistics/01",
+      "src": "2026/01/ballistics-1.jpg",
+      "alt": "Three ballistic panels side by side, front panel with its compliance label"
+    },
+    {
+      "id": "products/ballistics/02",
+      "src": "2026/01/ballistics-2.jpg",
+      "alt": "Ballistic panel after testing, showing stopped rounds next to its label"
+    },
+    {
+      "id": "products/ballistics/03",
+      "src": "2026/01/ballistics-3.jpg",
+      "alt": "Technician placing a ballistic panel on a clay backing block for testing"
+    },
+    {
+      "id": "products/ballistics/04",
+      "src": "2026/01/ballistics-4.jpg",
+      "alt": "Stack of aramid ballistic panel layers"
+    },
+    {
+      "id": "products/thunderbird/01",
+      "src": "2024/01/Thunderbird_Vest00003_2.jpg",
+      "alt": "Thunderbird plate carrier in coyote on a mannequin, front view with MOLLE webbing"
+    },
+    {
+      "id": "products/thunderbird/02",
+      "src": "2024/01/Thunderbird_Vest00004_1.jpg",
+      "alt": "Thunderbird plate carrier in coyote on a mannequin, back view"
+    },
+    {
+      "id": "products/ffr/01",
+      "src": "2024/01/FFR_Vest00001_1.jpg",
+      "alt": "FFR Defender vest in coyote with reflective tape, front view"
+    },
+    {
+      "id": "products/ffr/02",
+      "src": "2024/01/FFR_Vest00003_1.jpg",
+      "alt": "FFR Defender vest in coyote with reflective tape, three-quarter view"
+    },
+    {
+      "id": "products/ffr/03",
+      "src": "2024/01/FFR_Vest00004_1.jpg",
+      "alt": "FFR Defender vest in coyote, side view showing the adjustable closure"
+    },
+    {
+      "id": "products/ffr/04",
+      "src": "2024/01/FFR_Vest00005_1.jpg",
+      "alt": "FFR Defender vest in coyote, back three-quarter view with drag handle"
+    },
+    {
+      "id": "products/k9/01",
+      "src": "2024/01/OnyxK9.jpg",
+      "alt": "Police dog wearing a black K9 vest with a SHERIFF patch, studio photo"
+    },
+    {
+      "id": "products/k9/02",
+      "src": "2024/01/OnyxK9_2.jpg",
+      "alt": "Police dog wearing a coyote K9 vest with a POLICE patch, studio photo"
+    },
+    {
+      "id": "products/k9/03",
+      "src": "2024/01/dogintocar.jpg",
+      "alt": "Police dog in a black SHERIFF K9 vest leaping toward a car door"
+    },
+    {
+      "id": "factory/01",
+      "src": "2021/07/1.jpg",
+      "alt": "Stacks of finished body armor carriers in the Onyx Armor factory"
+    },
+    {
+      "id": "factory/02",
+      "src": "2021/07/2.jpg",
+      "alt": "Finished carriers with labels on a factory table"
+    },
+    {
+      "id": "factory/03",
+      "src": "2021/07/3.jpg",
+      "alt": "Stacks of ballistic panels on a production table"
+    },
+    {
+      "id": "factory/04",
+      "src": "2021/07/4.jpg",
+      "alt": "Automated cutting tables on the factory floor"
+    },
+    {
+      "id": "factory/05",
+      "src": "2021/07/5.jpg",
+      "alt": "Automated fabric cutter in the Onyx Armor factory"
+    },
+    {
+      "id": "factory/06",
+      "src": "2021/07/6.jpg",
+      "alt": "Onyx Armor emblem sign on the factory building"
+    },
+    {
+      "id": "factory/team-01",
+      "src": "2024/01/whoweare.jpg",
+      "alt": "Onyx Armor team member standing on the factory floor in front of a US flag"
+    },
+    {
+      "id": "factory/team-02",
+      "src": "2024/01/whoweare2.jpg",
+      "alt": "Seamstress measuring fabric at a cutting table"
+    },
+    {
+      "id": "factory/team-03",
+      "src": "2024/01/whoweare4.jpg",
+      "alt": "Automated cutter cutting ballistic material with a US flag in the background"
+    },
+    {
+      "id": "certifications/nij",
+      "src": "2021/04/NIJ-1.png",
+      "alt": "National Institute of Justice seal: certified to ballistic standard 0101.06"
+    },
+    {
+      "id": "certifications/made-in-usa",
+      "src": "2023/07/MadeinUsa_2.png",
+      "alt": "Made in USA shield"
+    },
+    {
+      "id": "certifications/icontec-iso-9001",
+      "src": "2021/04/icontec-2022.png",
+      "alt": "Icontec ISO 9001 and IQNet certified management system seals, certificate SC-CER673353"
+    },
+    {
+      "id": "certifications/naspo",
+      "src": "2024/01/Logo-NASPO.jpeg",
+      "alt": "NASPO ValuePoint logo"
+    },
+    {
+      "id": "textures/hex",
+      "src": "2021/04/hex2.jpg",
+      "alt": "",
+      "decorative": true
+    }
+  ],
+  "files": [
+    {
+      "id": "brand/onyx-emblem.svg",
+      "src": "2023/08/Onyx_armor_logo_concept1-ai.svg"
+    },
+    {
+      "id": "brand/onyx-logo-white.png",
+      "src": "2021/04/Onyx_armor_logo_concept_trans_RED_WHITE_500x500.png"
+    },
+    {
+      "id": "media/onyx-manifesto.mp4",
+      "src": "2024/01/01-Onyx-Armor-Manifesto_Web_25sec.mp4"
+    },
+    {
+      "id": "downloads/patrol-datasheet.pdf",
+      "src": "2026/01/Patrol-Carrier.pdf"
+    },
+    {
+      "id": "downloads/eagle-datasheet.pdf",
+      "src": "2026/01/Eagle-.pdf"
+    },
+    {
+      "id": "downloads/orion-datasheet.pdf",
+      "src": "2026/01/Orion.pdf"
+    },
+    {
+      "id": "downloads/apollo-datasheet.pdf",
+      "src": "2026/01/Apollo-.pdf"
+    },
+    {
+      "id": "downloads/firebird-datasheet.pdf",
+      "src": "2026/01/Firebird.pdf"
+    },
+    {
+      "id": "downloads/aethon-datasheet.pdf",
+      "src": "2026/01/Aethon-.pdf"
+    },
+    {
+      "id": "downloads/ems-datasheet.pdf",
+      "src": "2026/01/EMS-link.pdf"
+    },
+    {
+      "id": "downloads/ffr-datasheet.pdf",
+      "src": "2026/01/FFR-defender.pdf"
+    },
+    {
+      "id": "downloads/k9-datasheet.pdf",
+      "src": "2026/01/k9-Carrier.pdf"
+    },
+    {
+      "id": "downloads/atlas-datasheet.pdf",
+      "src": "2026/01/ATLAS.pdf"
+    },
+    {
+      "id": "downloads/atlas-ppc-datasheet.pdf",
+      "src": "2026/01/ATLAS-ppc.pdf"
+    },
+    {
+      "id": "downloads/thunderbird-datasheet.pdf",
+      "src": "2026/01/Thunderbirdd.pdf"
+    },
+    {
+      "id": "downloads/spike-datasheet.pdf",
+      "src": "2026/01/SPIKE-Level-1-2-3-.pdf"
+    },
+    {
+      "id": "downloads/pro-air-iiia-datasheet.pdf",
+      "src": "2026/01/PRO-AIR-Level-IIIA.pdf"
+    },
+    {
+      "id": "downloads/pro-air-iiia-female-datasheet.pdf",
+      "src": "2026/01/PRO-AIR-Level-IIIA-Female.pdf"
+    },
+    {
+      "id": "downloads/pro-air-ii-datasheet.pdf",
+      "src": "2026/01/PRO-AIR-Level-II.pdf"
+    },
+    {
+      "id": "downloads/pax-ii-datasheet.pdf",
+      "src": "2026/01/PAX-Level-II.pdf"
+    },
+    {
+      "id": "downloads/argus-iiia-datasheet.pdf",
+      "src": "2026/01/ARGUS-Level-IIIA.pdf"
+    },
+    {
+      "id": "downloads/sizing-instructions.pdf",
+      "src": "2021/08/Onyx-Armor-Sizing-Instructions-2.23.20.pdf"
+    },
+    {
+      "id": "downloads/warranty.pdf",
+      "src": "2021/08/2021-Onyx-Armor-Warranty-5.1.21.pdf"
+    },
+    {
+      "id": "downloads/refit-form.pdf",
+      "src": "2021/08/2019-REFIT-FORM.pdf"
+    }
+  ]
+}

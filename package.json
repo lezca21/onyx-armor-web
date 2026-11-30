@@ -20,7 +20,8 @@
     "test:e2e": "playwright test",
     "check": "npm run typecheck && npm run lint && npm run test",
     "prepare": "husky",
-    "import:legacy": "node --no-warnings scripts/import-legacy.ts"
+    "import:legacy": "node --no-warnings scripts/import-legacy.ts",
+    "import:assets": "node --no-warnings scripts/import-assets.ts"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -51,6 +52,7 @@
     "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.7",
     "serve": "^14.2.8",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
     "typescript": "~6.0.3",
     "vitest": "^5.1.2"
