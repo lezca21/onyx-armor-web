@@ -1,0 +1,12 @@
+Copyright (c) 2026. All rights reserved.
+
+This repository contains a design proposal for the Onyx Armor website.
+The source code is published for viewing only. No license is granted to
+copy, modify, distribute or use it, in whole or in part, without prior
+written permission from the copyright holder.
+
+The Onyx Armor name, logos, photographs, product data and documents are
+the property of Onyx Armor and are used here only to present this proposal.
+
+Third-party components keep their own licenses (see each package and the
+skills under .claude/skills, e.g. the GSAP skills, MIT, (c) GreenSock).

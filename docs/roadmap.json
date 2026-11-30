@@ -1,0 +1,473 @@
+{
+  "labels": [
+    { "name": "feature", "color": "0e1116", "description": "A feature (milestone) of the roadmap" },
+    { "name": "task", "color": "5b6470", "description": "A task inside a feature" },
+    {
+      "name": "approved",
+      "color": "1a7f37",
+      "description": "Passed CI, code review and play test"
+    },
+    {
+      "name": "blocked",
+      "color": "cc2027",
+      "description": "Waiting on something outside the task"
+    },
+    { "name": "needs-content", "color": "d4a72c", "description": "Needs data or assets from Onyx" },
+    { "name": "ui", "color": "8250df", "description": "Has a user interface: requires a play test" }
+  ],
+  "milestones": [
+    {
+      "key": "F0",
+      "title": "F0 · Foundations & workflow",
+      "description": "Repo, tooling, tests, CI, GitHub Pages deploy.",
+      "tasks": [
+        {
+          "key": "T0.1",
+          "title": "Set up environment (Node 24, GitHub CLI)",
+          "body": "Node 24 LTS via fnm, GitHub CLI authenticated.\n\n**Done when:** `node -v` is 24 and `gh auth status` is OK."
+        },
+        {
+          "key": "T0.2",
+          "title": "Bootstrap repository, license, docs and roadmap",
+          "body": "Initial commit: .gitignore, .gitattributes, proprietary LICENSE, CLAUDE.md, decision log, roadmap and the idempotent GitHub bootstrap script (labels, milestones, issues).\n\n**Done when:** the public repo exists with labels, milestones and issues."
+        },
+        {
+          "key": "T0.3",
+          "title": "Install GSAP skills, WebGL skill and three.js MCP",
+          "body": "Copy the 7 relevant official GSAP skills, add a project WebGL skill and the threejsresources MCP server.\n\n**Done when:** skills load in Claude Code and the MCP answers a test query."
+        },
+        {
+          "key": "T0.4",
+          "title": "Scaffold Next.js 16 static export with quality tooling",
+          "body": "Next.js 16 + TS 6.0 strict + Tailwind 4, static export with env basePath, folder structure, ESLint 9 with layer rules, Prettier, Husky, lint-staged, commitlint.\n\n**Done when:** `npm run build` exports to `out/` and a bad commit message is rejected."
+        },
+        {
+          "key": "T0.5",
+          "title": "Set up unit, E2E, accessibility and content-hygiene tests",
+          "body": "Vitest + Testing Library with coverage gates; Playwright projects (desktop, mobile touch, WebKit iPhone, reduced motion) on the static export; axe; banned-words test.\n\n**Done when:** `npm run check` and `npm run test:e2e` pass."
+        },
+        {
+          "key": "T0.6",
+          "title": "Add CI, Lighthouse CI, visual regression and GitHub templates",
+          "body": "GitHub Actions (lint, types, unit, build, E2E), Lighthouse CI on key pages, visual workflow, weekly Firefox, Dependabot, PR/issue templates, README, branch protection.\n\n**Done when:** a PR shows all checks green."
+        },
+        {
+          "key": "T0.7",
+          "title": "Deploy to GitHub Pages on every merge to main",
+          "body": "Pages workflow with basePath, `.nojekyll`, `noindex` and the proposal notice.\n\n**Done when:** the Pages URL opens on a phone."
+        }
+      ]
+    },
+    {
+      "key": "F1",
+      "title": "F1 · Real content & graphic assets",
+      "description": "Onyx data and assets imported from the current site, typed and validated.",
+      "tasks": [
+        {
+          "key": "T1.1",
+          "title": "Model the domain (carriers, panels, NIJ claims)",
+          "body": "Zod schemas for Carrier, BallisticPanel, Profession, ProductLine, Certification, Company, Warranty, Localized<T>, and the NijClaim union.\n\n**Done when:** unit tests cover every rule at 100%."
+        },
+        {
+          "key": "T1.2",
+          "title": "Import a snapshot of the legacy site content",
+          "body": "Script reading the WordPress REST API into a dated JSON snapshot + redirect map of every legacy URL.\n\n**Done when:** the snapshot and `docs/redirect-map.md` are committed."
+        },
+        {
+          "key": "T1.3",
+          "title": "Import and optimize graphic assets",
+          "body": "Download selected images/PDFs with a manifest (URL, checksum, license note), generate AVIF/WebP widths with descriptive names and alt text.\n\n**Done when:** `/dev/assets` shows every asset with its alt text."
+        },
+        {
+          "key": "T1.4",
+          "title": "Write the product catalog content",
+          "body": "One commit per line: LE external, LE concealable, tactical, fire/EMS, K9, ballistic panels. Products marked as placeholders on the legacy site stay drafts.\n\n**Done when:** content passes build-time validation."
+        },
+        {
+          "key": "T1.5",
+          "title": "Verify ballistic panels against the NIJ CPL",
+          "body": "Check each panel model on the public NIJ Compliant Products List and record URL and date.\n\n**Done when:** only verified panels are published."
+        },
+        {
+          "key": "T1.6",
+          "title": "Add company, certification and warranty data",
+          "body": "Contact, address, socials, certifications with documents, warranty terms, facts with sources.\n\n**Done when:** every fact has a source."
+        },
+        {
+          "key": "T1.7",
+          "title": "Write the content checklist and asset review page",
+          "body": "`docs/content-checklist.md` (what each page needs) and the dev-only `/dev/assets` page, excluded from the export.\n\n**Done when:** the checklist covers every page in the sitemap."
+        }
+      ]
+    },
+    {
+      "key": "F2",
+      "title": "F2 · Design system",
+      "description": "Brand tokens, primitives and domain components.",
+      "tasks": [
+        {
+          "key": "T2.0",
+          "title": "Present two style tiles for sign-off",
+          "body": "\"Editorial\" and \"Technical premium\" directions with the Onyx emblem and brand red reserved for the quote action.\n\n**Done when:** one direction is chosen."
+        },
+        {
+          "key": "T2.1",
+          "title": "Define design tokens",
+          "body": "Color, type (2 families, body ≥ 16px), spacing, radii, shadows and motion tokens shared with GSAP.\n\n**Done when:** AA contrast is verified for every text/background pair."
+        },
+        {
+          "key": "T2.2",
+          "title": "Build UI primitives",
+          "body": "Button (rolling text hover), Link, Container, Section, Heading, Text, Dialog and Accordion on Radix.\n\n**Done when:** each primitive has tests and no axe violations."
+        },
+        {
+          "key": "T2.3",
+          "title": "Build domain components",
+          "body": "NijBadge (verified only), ProductCard, SpecTable, TrustStrip, FormField, Testimonial (renders nothing without real data).\n\n**Done when:** each component has tests and no axe violations."
+        },
+        {
+          "key": "T2.4",
+          "title": "Add the /dev/ui catalog with visual snapshots",
+          "body": "Every component and state on one dev-only page with visual regression snapshots.\n\n**Done when:** snapshots are committed for desktop and mobile."
+        }
+      ]
+    },
+    {
+      "key": "F3",
+      "title": "F3 · Navigable skeleton",
+      "description": "Global structure, motion engine, quote list and a minimal end-to-end path.",
+      "tasks": [
+        {
+          "key": "T3.1",
+          "title": "Set up static i18n routing",
+          "body": "next-intl with `/en/` default and `/es/` prepared but hidden; typed navigation; key-parity test.\n\n**Done when:** every route is generated per locale."
+        },
+        {
+          "key": "T3.2",
+          "title": "Build the motion engine",
+          "body": "Single GSAP registration, MotionProvider with Lenis, reveal/stagger/parallax presets, reduced-motion handling and `?motion=reduce`.\n\n**Done when:** reduced motion disables Lenis and animations."
+        },
+        {
+          "key": "T3.3",
+          "title": "Build the persistent quote list store",
+          "body": "Zustand persist with skipHydration, versioning and Zod validation on load; product and configured-carrier items; no personal data stored.\n\n**Done when:** unit tests cover add/edit/remove/migrate."
+        },
+        {
+          "key": "T3.4",
+          "title": "Build the header, numbered index and mobile menu",
+          "body": "Fixed header (emblem, search, phone, Request a quote with counter), OTTO-style numbered index on desktop, full-screen menu on mobile.\n\n**Done when:** fully keyboard accessible."
+        },
+        {
+          "key": "T3.5",
+          "title": "Build the footer, breadcrumbs, skip link and 404",
+          "body": "Footer with contact, socials, certifications and the proposal notice; breadcrumbs; skip to content; static 404.\n\n**Done when:** axe passes on every template."
+        },
+        {
+          "key": "T3.6",
+          "title": "Ship the minimal end-to-end path",
+          "body": "Profession grid → basic product page → quote list → demo form. Add the 3-click test and the link crawler to CI.\n\n**Done when:** the 3-click E2E passes."
+        },
+        {
+          "key": "T3.7",
+          "title": "Add page transitions with View Transitions",
+          "body": "Progressive enhancement that keeps Ctrl+click, prefetch and focus intact.\n\n**Done when:** transitions are skipped under reduced motion."
+        }
+      ]
+    },
+    {
+      "key": "F4",
+      "title": "F4 · Flashlight hero",
+      "description": "The OTTO-style hero: the vest revealed by a light that follows the pointer.",
+      "tasks": [
+        {
+          "key": "T4.1",
+          "title": "Build the static hero",
+          "body": "High-resolution photo, emblem + wordmark, descriptive headline, Find your vest + Request a quote. The photo is the LCP.\n\n**Done when:** LCP ≤ 2.5s in Lighthouse CI."
+        },
+        {
+          "key": "T4.2",
+          "title": "Build the CSS flashlight renderer",
+          "body": "Darkened base + lit circular layer moved with transforms and quickTo; pure `chooseSpotlightTier()`; touch follows the finger or drifts.\n\n**Done when:** 60fps on desktop and works on touch."
+        },
+        {
+          "key": "T4.3",
+          "title": "Build the WebGL flashlight renderer",
+          "body": "three.js shader on a quad with falloff, grain and vignette; lazy loaded; pauses off-screen; falls back to CSS on context loss.\n\n**Done when:** three.js is absent from the initial load."
+        },
+        {
+          "key": "T4.4",
+          "title": "Polish and sign off the hero",
+          "body": "Performance, reduced motion and mobile polish; client sign-off on the Pages URL.\n\n**Done when:** approved by the client."
+        }
+      ]
+    },
+    {
+      "key": "F5",
+      "title": "F5 · Product page",
+      "description": "The most important page: evaluate, compare and justify the purchase.",
+      "tasks": [
+        {
+          "key": "T5.1",
+          "title": "Build the split sticky layout and vest stage",
+          "body": "Shared SplitStickyLayout (CSS sticky) and PhotoVestStage: the vest stays on one side on desktop.\n\n**Done when:** sticky works with Lenis on and off."
+        },
+        {
+          "key": "T5.2",
+          "title": "Build the product gallery with zoom",
+          "body": "No repeated photos; images shown at their real resolution.\n\n**Done when:** gallery is keyboard and touch accessible."
+        },
+        {
+          "key": "T5.3",
+          "title": "Build the protection block and spec table",
+          "body": "Panels: standard, level, model, NIJ test ID, CPL link, female version. Carriers: compatible panels.\n\n**Done when:** only verified claims render."
+        },
+        {
+          "key": "T5.4",
+          "title": "Build product actions",
+          "body": "Add to quote (size/color optional), Download datasheet (PDF), Talk to an advisor; sticky quote button on mobile.\n\n**Done when:** home → added to quote takes ≤ 3 clicks."
+        },
+        {
+          "key": "T5.5",
+          "title": "Add warranty, FAQ, related products and structured data",
+          "body": "Warranty, sales policy, compatible products, FAQ, metadata and Product JSON-LD without invented prices or reviews.\n\n**Done when:** JSON-LD validates."
+        }
+      ]
+    },
+    {
+      "key": "F6",
+      "title": "F6 · Quote & contact (demo)",
+      "description": "Quote list review, form, demo submission and contact page.",
+      "tasks": [
+        {
+          "key": "T6.1",
+          "title": "Build the quote drawer and review page",
+          "body": "Header summary drawer and a review page to edit size, color and quantity.\n\n**Done when:** edits persist across reloads."
+        },
+        {
+          "key": "T6.2",
+          "title": "Build the quote form",
+          "body": "Name, title, agency, country/state, email, phone, officers, deadline, BVP/NASPO; volume variant; visible labels and inline errors.\n\n**Done when:** every validation path is tested."
+        },
+        {
+          "key": "T6.3",
+          "title": "Add the QuoteSubmitter port and demo adapter",
+          "body": "Validates and sends nothing, clearly stating it is a demo.\n\n**Done when:** no network request is made on submit."
+        },
+        {
+          "key": "T6.4",
+          "title": "Build the confirmation with downloadable summary",
+          "body": "Confirmation, printable/downloadable summary and quote origin attribution.\n\n**Done when:** the full flow passes E2E."
+        },
+        {
+          "key": "T6.5",
+          "title": "Build the contact page",
+          "body": "Contacts by customer type, static map, demo form.\n\n**Done when:** axe passes."
+        }
+      ]
+    },
+    {
+      "key": "F7",
+      "title": "F7 · Catalog by profession & search",
+      "description": "Profession pages with filters, guidance and global search.",
+      "tasks": [
+        {
+          "key": "T7.1",
+          "title": "Build profession pages",
+          "body": "Editorial header and intro per profession, plus ballistic panels section.\n\n**Done when:** only professions with published products are listed."
+        },
+        {
+          "key": "T7.2",
+          "title": "Implement pure filter logic with URL state",
+          "body": "Filter and count functions with unit tests; state in the URL.\n\n**Done when:** 100% coverage on filter logic."
+        },
+        {
+          "key": "T7.3",
+          "title": "Build desktop filters with counts",
+          "body": "Level, type, female version, color.\n\n**Done when:** keyboard accessible."
+        },
+        {
+          "key": "T7.4",
+          "title": "Build the mobile filter sheet",
+          "body": "Bottom sheet with \"Show N results\".\n\n**Done when:** works at 375px with touch."
+        },
+        {
+          "key": "T7.5",
+          "title": "Add \"What level do I need?\" and FAQ",
+          "body": "Guidance per profession and threat.\n\n**Done when:** content reviewed against sources."
+        },
+        {
+          "key": "T7.6",
+          "title": "Build global search",
+          "body": "Fuse.js over products, professions and pages; Ctrl+K.\n\n**Done when:** E2E finds a product by model number."
+        }
+      ]
+    },
+    {
+      "key": "F8",
+      "title": "F8 · NIJ standards",
+      "description": "The clearest explanation of the NIJ 0101.06 → 0101.07 transition.",
+      "tasks": [
+        {
+          "key": "T8.1",
+          "title": "Build the reusable NIJ equivalence table",
+          "body": "II→HG1, IIIA→HG2, III→RF1, IV→RF3.\n\n**Done when:** readable on mobile."
+        },
+        {
+          "key": "T8.2",
+          "title": "Build the NIJ standards page",
+          "body": "What changed, why 0101.06 certification does not transfer, how to verify on the CPL, Onyx panels by standard.\n\n**Done when:** every claim links to a source."
+        }
+      ]
+    },
+    {
+      "key": "F9",
+      "title": "F9 · Home page sections",
+      "description": "The rest of the home (max 10 blocks, benchmark order).",
+      "tasks": [
+        {
+          "key": "T9.1",
+          "title": "Build the trust strip",
+          "body": "NIJ, ISO 9001:2015, Made in USA, NASPO, each linked to its document.\n\n**Done when:** every logo has a link and alt text."
+        },
+        {
+          "key": "T9.2",
+          "title": "Build the scroll-revealed manifesto",
+          "body": "Word-by-word reveal with inline icons (SplitText + ScrollTrigger).\n\n**Done when:** fully readable under reduced motion."
+        },
+        {
+          "key": "T9.3",
+          "title": "Build editorial profession blocks",
+          "body": "Full-bleed campaign-style blocks per profession.\n\n**Done when:** each block links to its profession page."
+        },
+        {
+          "key": "T9.4",
+          "title": "Build the vest-on-one-side story",
+          "body": "Sticky vest while steps scroll: protection → fit → materials → made to measure (live color + configurator link).\n\n**Done when:** works with and without motion."
+        },
+        {
+          "key": "T9.5",
+          "title": "Build featured products",
+          "body": "Cards with NIJ badge and one-click add to quote.\n\n**Done when:** add to quote works from the home."
+        },
+        {
+          "key": "T9.6",
+          "title": "Build the NIJ 0101.07 home block",
+          "body": "Reuses the equivalence table.\n\n**Done when:** links to the NIJ page."
+        },
+        {
+          "key": "T9.7",
+          "title": "Build the Miami factory block and testimonials slot",
+          "body": "Factory photos and video (YouTube loads on click); testimonials render only with real data.\n\n**Done when:** no third-party request before interaction."
+        },
+        {
+          "key": "T9.8",
+          "title": "Build the closing block",
+          "body": "Funding (BVP, NASPO), quote and contact.\n\n**Done when:** the link crawler passes."
+        },
+        {
+          "key": "T9.9",
+          "title": "Optional preloader",
+          "body": "≤ 0.8s, never hides the LCP image, skipped under reduced motion.\n\n**Done when:** Lighthouse scores do not drop."
+        }
+      ]
+    },
+    {
+      "key": "F10",
+      "title": "F10 · Configurator integration",
+      "description": "Hand-off from the separate 3D configurator app into the quote list.",
+      "tasks": [
+        {
+          "key": "T10.1",
+          "title": "Accept configured carriers at /quote/import",
+          "body": "Validate the configurator order payload with Zod and add it as a configured-carrier item.\n\n**Done when:** invalid payloads are rejected with a clear message."
+        },
+        {
+          "key": "T10.2",
+          "title": "Link the configurator across the site",
+          "body": "Home, Patrol/Eagle product pages and menu.\n\n**Done when:** the link crawler passes."
+        },
+        {
+          "key": "T10.3",
+          "title": "E2E: configure → quote → demo submit",
+          "body": "Uses a fixture payload.\n\n**Done when:** passes in CI."
+        }
+      ]
+    },
+    {
+      "key": "F11",
+      "title": "F11 · Trust & support",
+      "description": "About, agencies, dealers, support and legal pages.",
+      "tasks": [
+        {
+          "key": "T11.1",
+          "title": "Build About & factory",
+          "body": "History, facility, production, quality; only confirmed figures.\n\n**Done when:** every figure has a source."
+        },
+        {
+          "key": "T11.2",
+          "title": "Build For agencies (funding & contracts)",
+          "body": "BVP, NASPO and contacts.\n\n**Done when:** content reviewed."
+        },
+        {
+          "key": "T11.3",
+          "title": "Build Dealers and Become a dealer",
+          "body": "Demo form; map waits for the dealer list.\n\n**Done when:** axe passes."
+        },
+        {
+          "key": "T11.4",
+          "title": "Build Support (sizing, warranty, registration, downloads)",
+          "body": "Sizing guide, warranty, register your vest (demo form), downloads with current documents.\n\n**Done when:** every download link works."
+        },
+        {
+          "key": "T11.5",
+          "title": "Add privacy, terms and accessibility statement",
+          "body": "Legal pages and an accessibility statement.\n\n**Done when:** linked from the footer."
+        }
+      ]
+    },
+    {
+      "key": "F12",
+      "title": "F12 · Spanish version",
+      "description": "Complete Spanish site with localized URLs.",
+      "tasks": [
+        {
+          "key": "T12.1",
+          "title": "Translate UI messages and content to Spanish",
+          "body": "Professional copy for every page and product.\n\n**Done when:** key-parity test passes with no missing strings."
+        },
+        {
+          "key": "T12.2",
+          "title": "Add localized URLs and the language switcher",
+          "body": "Spanish slugs and a visible EN/ES switcher.\n\n**Done when:** every page has its counterpart."
+        },
+        {
+          "key": "T12.3",
+          "title": "Add the Latin America block",
+          "body": "Icontec and contact options, if confirmed.\n\n**Done when:** content confirmed."
+        }
+      ]
+    },
+    {
+      "key": "F13",
+      "title": "F13 · Proposal release",
+      "description": "Final audits, documentation and release.",
+      "tasks": [
+        {
+          "key": "T13.1",
+          "title": "Finalize metadata, JSON-LD, sitemap and OG images",
+          "body": "Ready for production while the proposal stays noindex.\n\n**Done when:** every page has unique metadata."
+        },
+        {
+          "key": "T13.2",
+          "title": "Run final accessibility and performance audits",
+          "body": "WCAG 2.1 AA and Lighthouse on every route; link crawler with no pending pages.\n\n**Done when:** all audits pass."
+        },
+        {
+          "key": "T13.3",
+          "title": "Write final docs and release v1.0.0-proposal",
+          "body": "README, ARCHITECTURE, content guide, production hand-off.\n\n**Done when:** release published."
+        }
+      ]
+    }
+  ]
+}

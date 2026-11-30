@@ -1,0 +1,40 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# builds
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# testing & reports
+/coverage
+/playwright-report/
+/test-results/
+/blob-report/
+/.lighthouseci/
+/review-screens/
+
+# env (secrets never committed; the example file is)
+.env*
+!.env.example
+
+# internal, never published (benchmark, audits, client notes)
+/docs/internal/
+/referencias/
+
+# raw downloaded assets (archived as a GitHub Release asset instead)
+/assets-source/
+
+# local tooling
+.claude/settings.local.json
+.claude/launch.json
+.vercel
+.DS_Store
+Thumbs.db
+*.pem
+npm-debug.log*
