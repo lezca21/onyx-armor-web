@@ -14,7 +14,7 @@ export function makePanel(overrides: Partial<BallisticPanel> = {}): BallisticPan
     images: [],
     colors: [],
     sources: source,
-    fit: 'unisex',
+    fit: 'neutral',
     sizes: [],
     nij: {
       status: 'verified',
