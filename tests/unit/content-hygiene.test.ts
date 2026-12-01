@@ -10,7 +10,8 @@ const ROOTS = ['src', 'messages', 'content'];
 const SKIP_DIRS = new Set(['legacy', 'node_modules']);
 const EXTENSIONS = /\.(tsx?|json|md|mdx)$/;
 
-const BANNED: Array<{ pattern: RegExp; reason: string }> = [
+/** `only` limits a rule to some file types (e.g. JSX braces are code, not template leftovers). */
+const BANNED: Array<{ pattern: RegExp; reason: string; only?: RegExp }> = [
   { pattern: /bullet-?proof/i, reason: 'Use the NIJ level and standard, never "bulletproof".' },
   {
     pattern: /placeholder\s+(text|product|image)|\bPlaceholder\b(?!=)/,
@@ -18,7 +19,11 @@ const BANNED: Array<{ pattern: RegExp; reason: string }> = [
   },
   { pattern: /lorem ipsum/i, reason: 'Filler text.' },
   { pattern: /click here/i, reason: 'Links must say where they go.' },
-  { pattern: /(?<!\$)\{(title|vendor_count|name)\}/, reason: 'Unfilled template variable.' },
+  {
+    pattern: /\{(title|vendor_count|name)\}/,
+    reason: 'Unfilled template variable.',
+    only: /\.(json|md|mdx)$/,
+  },
 ];
 
 function listFiles(dir: string): string[] {
@@ -42,9 +47,11 @@ describe('content hygiene', () => {
     expect(files.length).toBeGreaterThan(0);
   });
 
-  for (const { pattern, reason } of BANNED) {
+  for (const { pattern, reason, only } of BANNED) {
     it(`contains no ${pattern}`, () => {
-      const hits = files.filter((file) => pattern.test(readFileSync(file, 'utf8')));
+      const hits = files
+        .filter((file) => !only || only.test(file))
+        .filter((file) => pattern.test(readFileSync(file, 'utf8')));
       expect(hits.map((f) => `${relative('.', f)} — ${reason}`)).toEqual([]);
     });
   }
