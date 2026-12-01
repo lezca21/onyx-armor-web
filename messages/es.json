@@ -1,0 +1,16 @@
+{
+  "Meta": {
+    "title": "Onyx Armor — Propuesta de diseño",
+    "description": "Propuesta de diseño para el sitio web de Onyx Armor. No es el sitio oficial de Onyx Armor."
+  },
+  "Home": {
+    "eyebrow": "Propuesta de diseño",
+    "title": "Onyx Armor",
+    "body": "La propuesta del nuevo sitio está en construcción. Esta página no es el sitio oficial de Onyx Armor."
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "body": "La página que buscas no existe o cambió de dirección.",
+    "home": "Ir a la página de inicio"
+  }
+}

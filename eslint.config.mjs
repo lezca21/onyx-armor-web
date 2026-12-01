@@ -74,6 +74,12 @@ export default defineConfig([
     files: ['src/i18n/**', 'scripts/**', 'tests/**', '*.config.*'],
     rules: { 'no-restricted-imports': 'off' },
   },
+  {
+    // Component tests render plain anchors on purpose (no router in jsdom); dev pages link to
+    // static files outside the locale routes.
+    files: ['**/*.test.tsx', 'src/app/dev/**', 'src/app/page.tsx', 'src/app/not-found.tsx'],
+    rules: { '@next/next/no-html-link-for-pages': 'off' },
+  },
   globalIgnores([
     '.next/**',
     'out/**',

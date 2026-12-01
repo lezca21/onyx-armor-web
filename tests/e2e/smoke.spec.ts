@@ -2,6 +2,12 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 test.describe('smoke', () => {
+  test('the root redirects to the English home', async ({ page }) => {
+    await page.goto('/');
+    await page.waitForURL('**/en/');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  });
+
   test('home renders, is not indexable and logs no errors', async ({ page }) => {
     const errors: string[] = [];
     page.on('console', (msg) => {
@@ -9,10 +15,24 @@ test.describe('smoke', () => {
     });
     page.on('pageerror', (err) => errors.push(err.message));
 
-    await page.goto('/');
+    await page.goto('/en/');
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
     expect(errors).toEqual([]);
+  });
+
+  test('Spanish is not published yet', async ({ page }) => {
+    const response = await page.goto('/es/');
+    expect(response?.status()).toBe(404);
+  });
+
+  test('unknown paths show the 404 page with a way home', async ({ page }) => {
+    await page.goto('/en/does-not-exist/');
+    await expect(page.getByRole('heading', { name: 'Page not found' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Go to the home page' })).toHaveAttribute(
+      'href',
+      '/en/',
+    );
   });
 
   test('dev-only review pages do not ship in the export', async ({ page }) => {
@@ -21,7 +41,7 @@ test.describe('smoke', () => {
   });
 
   test('home has no WCAG 2.1 AA violations', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/en/');
     const results = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
       .analyze();
