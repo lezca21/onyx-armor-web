@@ -69,6 +69,18 @@
   }
 }
 
+/* Lenis smooth scroll (lenis.css essentials). */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
 @utility display {
   font-family: var(--font-display);
   font-weight: 600;
