@@ -44,5 +44,44 @@
   "A11y": {
     "skip": "Skip to content",
     "breadcrumb": "Breadcrumb"
+  },
+  "Catalog": {
+    "products": "{count, plural, one {# product} other {# products}}",
+    "viewProduct": "View {name}",
+    "carrier": "Carrier",
+    "panel": "Ballistic panel",
+    "accepts": "Accepts Onyx panels certified to NIJ 0101.06: {levels}"
+  },
+  "Product": {
+    "features": "Features",
+    "materials": "Materials",
+    "colors": "Colors",
+    "protection": "Protection",
+    "compatible": "Compatible Onyx panels",
+    "datasheet": "Download datasheet (PDF)",
+    "catalogNumber": "Catalog number",
+    "model": "NIJ model",
+    "weight": "Weight by size (lb)",
+    "areal": "Areal density (lb/ft²)",
+    "sizes": "Sizes",
+    "fit": "Fit",
+    "fitValue": "{fit, select, male {Male} female {Female} neutral {Neutral} other {—}}"
+  },
+  "Quote": {
+    "add": "Add to quote",
+    "added": "Added to your quote list",
+    "title": "Your quote list",
+    "empty": "Your quote list is empty. Browse the products and add the models your agency needs.",
+    "browse": "Browse products",
+    "quantity": "Quantity",
+    "remove": "Remove {name}",
+    "demoTitle": "Request your quote",
+    "demoNotice": "Design proposal: this form is a demo and sends no data.",
+    "name": "Full name",
+    "agency": "Agency",
+    "email": "Work email",
+    "submit": "Send request (demo)",
+    "done": "Demo request ready",
+    "doneBody": "In the live site this request would go to the Onyx sales team. Nothing was sent."
   }
 }

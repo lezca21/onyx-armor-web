@@ -5,7 +5,14 @@ import { cn } from '@/lib/cn';
 export function BrandMark({ className }: { className?: string }) {
   return (
     <span className={cn('inline-flex items-center gap-2.5', className)}>
-      <Image src="/brand/onyx-emblem.svg" alt="" width={28} height={32} priority unoptimized />
+      <Image
+        src="/brand/onyx-emblem.svg"
+        alt=""
+        width={28}
+        height={32}
+        loading="eager"
+        unoptimized
+      />
       <span className="display text-2xl leading-none tracking-wide">Onyx Armor</span>
     </span>
   );

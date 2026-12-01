@@ -44,5 +44,44 @@
   "A11y": {
     "skip": "Saltar al contenido",
     "breadcrumb": "Ruta de navegación"
+  },
+  "Catalog": {
+    "products": "{count, plural, one {# producto} other {# productos}}",
+    "viewProduct": "Ver {name}",
+    "carrier": "Portador",
+    "panel": "Panel balístico",
+    "accepts": "Acepta paneles Onyx certificados NIJ 0101.06: {levels}"
+  },
+  "Product": {
+    "features": "Características",
+    "materials": "Materiales",
+    "colors": "Colores",
+    "protection": "Protección",
+    "compatible": "Paneles Onyx compatibles",
+    "datasheet": "Descargar ficha técnica (PDF)",
+    "catalogNumber": "Número de catálogo",
+    "model": "Modelo NIJ",
+    "weight": "Peso por talla (lb)",
+    "areal": "Densidad (lb/ft²)",
+    "sizes": "Tallas",
+    "fit": "Corte",
+    "fitValue": "{fit, select, male {Masculino} female {Femenino} neutral {Neutro} other {—}}"
+  },
+  "Quote": {
+    "add": "Agregar a cotización",
+    "added": "Agregado a tu lista de cotización",
+    "title": "Tu lista de cotización",
+    "empty": "Tu lista de cotización está vacía. Revisa los productos y agrega los modelos que necesita tu agencia.",
+    "browse": "Ver productos",
+    "quantity": "Cantidad",
+    "remove": "Quitar {name}",
+    "demoTitle": "Solicita tu cotización",
+    "demoNotice": "Propuesta de diseño: este formulario es una demostración y no envía datos.",
+    "name": "Nombre completo",
+    "agency": "Agencia",
+    "email": "Email de trabajo",
+    "submit": "Enviar solicitud (demo)",
+    "done": "Solicitud de demostración lista",
+    "doneBody": "En el sitio real esta solicitud llegaría al equipo de ventas de Onyx. No se envió nada."
   }
 }

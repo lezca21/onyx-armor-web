@@ -56,11 +56,7 @@ export async function SiteFooter() {
               </a>
             </li>
             <li>
-              <Link
-                href="/quote/"
-                prefetch={false}
-                className="text-accent-text inline-flex min-h-11 items-center"
-              >
+              <Link href="/quote/" className="text-accent-text inline-flex min-h-11 items-center">
                 {t('quote')}
               </Link>
             </li>
@@ -72,11 +68,7 @@ export async function SiteFooter() {
           <ol className="space-y-2">
             {professions.map((p) => (
               <li key={p.slug}>
-                <Link
-                  href={`/${p.slug}/`}
-                  prefetch={false}
-                  className="inline-flex min-h-11 items-baseline gap-2"
-                >
+                <Link href={`/${p.slug}/`} className="inline-flex min-h-11 items-baseline gap-2">
                   <span className="text-ink-300 font-mono text-xs">{p.index}</span>
                   {p.label}
                 </Link>

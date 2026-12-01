@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
   output: 'export',
   trailingSlash: true,
   basePath,
+  experimental: {
+    // Inline the (small) Tailwind CSS: no render-blocking stylesheet request before first paint.
+    inlineCss: true,
+  },
   images: {
     loader: 'custom',
     loaderFile: './src/lib/image-loader.ts',

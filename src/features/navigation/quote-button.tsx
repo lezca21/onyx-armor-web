@@ -14,12 +14,7 @@ export function QuoteButton({ className }: { className?: string }) {
   const t = useTranslations('Nav');
   const count = useQuoteStore(selectTotalUnits);
   return (
-    // prefetch is re-enabled when the quote page ships (T3.6).
-    <Link
-      href="/quote/"
-      prefetch={false}
-      className={cn(buttonVariants({ variant: 'primary' }), className)}
-    >
+    <Link href="/quote/" className={cn(buttonVariants({ variant: 'primary' }), className)}>
       {t('quote')}
       <span
         className="bg-ink-50 text-ink-950 grid min-w-6 place-items-center rounded-full px-1.5 text-xs font-bold tabular-nums"
