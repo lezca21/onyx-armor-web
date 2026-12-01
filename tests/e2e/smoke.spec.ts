@@ -15,6 +15,11 @@ test.describe('smoke', () => {
     expect(errors).toEqual([]);
   });
 
+  test('dev-only review pages do not ship in the export', async ({ page }) => {
+    await page.goto('/dev/assets/');
+    await expect(page.getByRole('heading', { name: 'Imported assets' })).toHaveCount(0);
+  });
+
   test('home has no WCAG 2.1 AA violations', async ({ page }) => {
     await page.goto('/');
     const results = await new AxeBuilder({ page })
