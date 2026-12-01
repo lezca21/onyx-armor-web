@@ -35,7 +35,7 @@ export async function ProfessionHero({
   return (
     <section
       aria-labelledby="profession-title"
-      className="relative isolate flex min-h-[78svh] flex-col justify-end overflow-hidden bg-black lg:min-h-[92svh]"
+      className="relative isolate min-h-[78svh] overflow-hidden bg-black lg:min-h-[92svh]"
     >
       <Image
         src={photo.src}
@@ -50,7 +50,9 @@ export async function ProfessionHero({
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-gradient-to-t from-black via-black/30 to-black/50"
       />
-      <div className="space-y-5 px-5 pt-24 pb-8 sm:px-8 lg:px-12 lg:pb-12">
+      {/* Anchored from a fixed top offset, not from the bottom: when body text reflows as the
+          web font arrives, nothing above it moves (CLS). */}
+      <div className="space-y-5 px-5 pt-[34svh] pb-8 sm:px-8 lg:px-12 lg:pt-[44svh] lg:pb-12">
         <Breadcrumbs
           label={ta('breadcrumb')}
           items={[{ label: 'Onyx Armor', href: '/' }, { label: tp(profession) }]}
