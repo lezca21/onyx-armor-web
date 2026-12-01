@@ -1,0 +1,12 @@
+.next
+out
+coverage
+node_modules
+package-lock.json
+public
+docs/internal
+.claude/skills/gsap-*
+content/legacy
+playwright-report
+test-results
+.lighthouseci
