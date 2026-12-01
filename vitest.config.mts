@@ -21,6 +21,7 @@ export default defineConfig({
         'src/infrastructure/container.ts',
         // Async server sections of the home page: covered by Playwright (tests/e2e/home.spec.ts).
         'src/features/home/{hero,manifesto,professions-editorial,vest-stage,numbers,verify-nij,featured,factory,closing}.tsx',
+        'src/features/product/product-detail.tsx',
         '**/webgl/**',
         '**/*.test.*',
         'src/**/*.d.ts',

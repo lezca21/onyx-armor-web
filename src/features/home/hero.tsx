@@ -49,7 +49,7 @@ export async function Hero({ locale }: { locale: Locale }) {
       {/* Vonder: the brand as a giant wordmark (decorative; the logo link is in the header). */}
       <p
         aria-hidden="true"
-        className="display text-ink-50 pointer-events-none mt-16 px-3 text-center text-[17.5vw] leading-[0.82] tracking-[-0.02em] select-none"
+        className="display text-ink-50 pointer-events-none mt-16 px-3 text-center text-[17.5vw] leading-[0.82] tracking-[-0.02em] whitespace-nowrap select-none"
       >
         Onyx Armor
       </p>

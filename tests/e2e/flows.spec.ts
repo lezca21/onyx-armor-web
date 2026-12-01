@@ -45,7 +45,8 @@ test.describe('core journey', () => {
 
   test('the quote list survives a reload and the demo form sends nothing', async ({ page }) => {
     await page.goto('/en/products/patrol/');
-    await page.getByRole('button', { name: 'Add to quote' }).click();
+    // The first one is the main action next to the product name.
+    await page.getByRole('button', { name: 'Add to quote' }).first().click();
     await page.goto('/en/quote/');
     await page.reload();
     await expect(page.getByText('Patrol', { exact: true })).toBeVisible();
@@ -62,7 +63,7 @@ test.describe('core journey', () => {
 
   test('panel pages show their verified NIJ listing', async ({ page }) => {
     await page.goto('/en/products/pro-air-iiia/');
-    const badge = page.getByRole('link', { name: /PL-IIIA-01/ });
+    const badge = page.getByRole('link', { name: /PL-IIIA-01/ }).first();
     await expect(badge).toContainText('IIIA · NIJ 0101.06');
     await expect(badge).toHaveAttribute('href', 'https://cjttec.org/cpl-ballistic-armor-06/');
   });
