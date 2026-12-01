@@ -36,14 +36,9 @@ export function TrustStrip({ items, className }: { items: TrustItem[]; className
         return (
           <li key={item.id} className="flex flex-col items-start">
             {item.href ? (
-              <a
-                href={item.href}
-                target="_blank"
-                rel="noreferrer"
-                className="group block"
-                aria-label={`${item.name}: ${item.detail} (opens in a new tab)`}
-              >
+              <a href={item.href} target="_blank" rel="noreferrer" className="group block">
                 {body}
+                <span className="sr-only"> (opens in a new tab)</span>
               </a>
             ) : (
               body

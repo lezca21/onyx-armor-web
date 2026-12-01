@@ -89,7 +89,9 @@ describe('TrustStrip', () => {
         ]}
       />,
     );
-    expect(screen.getByRole('link', { name: /NIJ 0101.06: Listed panels/ })).toBeInTheDocument();
+    expect(
+      screen.getByRole('link', { name: /NIJ 0101.06.*Listed panels.*opens in a new tab/ }),
+    ).toBeInTheDocument();
     expect(screen.getAllByRole('link')).toHaveLength(1);
     expect(screen.getByText('Made in USA')).toBeInTheDocument();
   });

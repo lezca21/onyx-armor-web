@@ -27,10 +27,12 @@ export function NijBadge({
           : 'border-ink-950 text-ink-950',
         className,
       )}
-      aria-label={`${nijLabel(claim)}, model ${claim.model}: view the NIJ listing (opens in a new tab)`}
     >
       <ShieldCheck aria-hidden="true" className="size-3.5" />
       {nijLabel(claim)}
+      <span className="sr-only">
+        , model {claim.model}: view the NIJ listing (opens in a new tab)
+      </span>
     </a>
   );
 }
