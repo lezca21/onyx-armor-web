@@ -83,5 +83,12 @@
     "submit": "Send request (demo)",
     "done": "Demo request ready",
     "doneBody": "In the live site this request would go to the Onyx sales team. Nothing was sent."
+  },
+  "Hero": {
+    "eyebrow": "NIJ 0101.06 certified panels · Made in Miami",
+    "title": "Body armor with NIJ-certified panels, custom-built in Miami.",
+    "body": "Carriers and ballistic panels for patrol, concealable and fire / EMS duty — cut and sewn in our own factory, every panel verified on the NIJ Compliant Products List.",
+    "find": "Find your vest",
+    "quote": "Request a quote"
   }
 }
