@@ -1,0 +1,24 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      dev-dependencies:
+        dependency-type: development
+        update-types: [minor, patch]
+      production-dependencies:
+        dependency-type: production
+        update-types: [minor, patch]
+    ignore:
+      # Held back until their peers allow them (docs/decisions.md D4).
+      - dependency-name: typescript
+        versions: ['>=6.1.0']
+      - dependency-name: eslint
+        versions: ['>=10.0.0']
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
