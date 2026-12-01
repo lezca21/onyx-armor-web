@@ -20,12 +20,13 @@ const NO_FRAMEWORK_IN_DOMAIN = {
 };
 
 const MOTION_ONLY_VIA_LIB = {
-  group: ['gsap', 'gsap/*', '@gsap/react', 'lenis', 'lenis/*'],
+  // Anchored: bare package imports only ("@/lib/motion/gsap" is the allowed entry point).
+  regex: '^(gsap|@gsap/react|lenis)(/.*)?$',
   message: 'Import GSAP and Lenis only through @/lib/motion (single registration point).',
 };
 
 const THREE_ONLY_IN_WEBGL = {
-  group: ['three', 'three/*'],
+  regex: '^three(/.*)?$',
   message: 'three.js may only be imported inside a **/webgl/** folder and loaded lazily.',
 };
 

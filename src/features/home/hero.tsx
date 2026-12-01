@@ -6,6 +6,10 @@ import { image } from '@/content/images';
 import type { Locale } from '@/domain/localized';
 import { pick } from '@/domain/localized';
 import { Link } from '@/i18n/navigation';
+import { SpotlightIsland } from './spotlight/spotlight-island';
+
+const PHOTO_SIZES = '(min-width: 1024px) 45vw, 100vw';
+const PHOTO_POSITION = '50% 22%';
 
 /**
  * Home hero (T4.1): states in five seconds what Onyx sells, for whom and with what
@@ -55,8 +59,12 @@ export async function Hero({ locale }: { locale: Locale }) {
           fill
           loading="eager"
           fetchPriority="high"
-          sizes="(min-width: 1024px) 45vw, 100vw"
-          className="object-cover object-[50%_22%]"
+          sizes={PHOTO_SIZES}
+          className="object-cover"
+          style={{ objectPosition: PHOTO_POSITION }}
+        />
+        <SpotlightIsland
+          image={{ src: photo.src, sizes: PHOTO_SIZES, objectPosition: PHOTO_POSITION }}
         />
         {/* Blend the photo into the onyx stage. */}
         <div

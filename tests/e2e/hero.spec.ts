@@ -23,4 +23,14 @@ test.describe('home hero', () => {
     await expect(photo).toHaveAttribute('fetchpriority', 'high');
     await expect(photo).not.toHaveAttribute('loading', 'lazy');
   });
+
+  test('the flashlight follows the device: CSS by override, static under reduced motion', async ({
+    page,
+  }) => {
+    await page.goto('/en/?spotlight=css&motion=full');
+    await expect(page.locator('[data-spotlight]')).toHaveAttribute('data-spotlight', 'css');
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/en/');
+    await expect(page.locator('[data-spotlight]')).toHaveAttribute('data-spotlight', 'none');
+  });
 });
