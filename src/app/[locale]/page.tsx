@@ -8,7 +8,11 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const t = await getTranslations('Home');
 
   return (
-    <main className="flex min-h-dvh flex-col items-center justify-center p-8 text-center">
+    <main
+      id="main"
+      tabIndex={-1}
+      className="flex min-h-dvh flex-col items-center justify-center p-8 text-center"
+    >
       <Reveal preset="stagger" className="flex flex-col items-center gap-5">
         <Eyebrow>{t('eyebrow')}</Eyebrow>
         <Heading level={1} size="xl">

@@ -29,5 +29,20 @@
     "concealable": "Oculto",
     "tactical": "Táctico",
     "k9": "K9"
+  },
+  "Footer": {
+    "notice": "Propuesta de diseño — no es el sitio oficial de Onyx Armor. Los formularios de este sitio son demostraciones y no envían datos.",
+    "address": "Dirección",
+    "contact": "Contacto",
+    "certifications": "Certificaciones",
+    "follow": "Sigue a Onyx Armor",
+    "professions": "Productos por profesión",
+    "quote": "Solicitar cotización",
+    "rights": "© {year} Onyx Armor. Todos los derechos reservados.",
+    "madeIn": "Diseñado y fabricado en Miami, Florida."
+  },
+  "A11y": {
+    "skip": "Saltar al contenido",
+    "breadcrumb": "Ruta de navegación"
   }
 }
