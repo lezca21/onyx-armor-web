@@ -1,3 +1,4 @@
+import { PageTransition, productImageTransitionName } from '@/lib/motion/page-transition';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
@@ -48,55 +49,58 @@ export default async function ProfessionPage({ params }: { params: Params }) {
   ]);
 
   return (
-    <main id="main" tabIndex={-1} className="pt-16">
-      <Section space="md">
-        <Container className="space-y-6">
-          <Breadcrumbs
-            label={ta('breadcrumb')}
-            items={[{ label: 'Onyx Armor', href: '/' }, { label: tp(profession) }]}
-            renderLink={(href, children) => <Link href={href}>{children}</Link>}
-          />
-          <Eyebrow>{t('products', { count: products.length })}</Eyebrow>
-          <Heading level={1} size="xl">
-            {tp(profession)}
-          </Heading>
-        </Container>
-      </Section>
-      <Section tone="light" space="md">
-        <Container>
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {products.map((product, index) => {
-              const levels =
-                product.kind === 'carrier'
-                  ? distinctLevels(acceptedPanelClaims(product, all), '0101.06')
-                  : [];
-              return (
-                <li key={product.slug}>
-                  <ProductCard
-                    product={toSummary(product)}
-                    locale={locale as Locale}
-                    eyebrow={product.kind === 'panel' ? t('panel') : t('carrier')}
-                    badge={
-                      levels.length > 0 ? (
-                        <p className="text-ink-600 text-xs font-semibold">
-                          {t('accepts', { levels: levels.join(', ') })}
-                        </p>
-                      ) : undefined
-                    }
-                    link={(children, className) => (
-                      <Link href={`/products/${product.slug}/`} className={className}>
-                        {children}
-                      </Link>
-                    )}
-                    imagePriority={index < 3}
-                    action={<AddToQuoteButton slug={product.slug} name={product.name} />}
-                  />
-                </li>
-              );
-            })}
-          </ul>
-        </Container>
-      </Section>
-    </main>
+    <PageTransition>
+      <main id="main" tabIndex={-1} className="pt-16">
+        <Section space="md">
+          <Container className="space-y-6">
+            <Breadcrumbs
+              label={ta('breadcrumb')}
+              items={[{ label: 'Onyx Armor', href: '/' }, { label: tp(profession) }]}
+              renderLink={(href, children) => <Link href={href}>{children}</Link>}
+            />
+            <Eyebrow>{t('products', { count: products.length })}</Eyebrow>
+            <Heading level={1} size="xl">
+              {tp(profession)}
+            </Heading>
+          </Container>
+        </Section>
+        <Section tone="light" space="md">
+          <Container>
+            <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {products.map((product, index) => {
+                const levels =
+                  product.kind === 'carrier'
+                    ? distinctLevels(acceptedPanelClaims(product, all), '0101.06')
+                    : [];
+                return (
+                  <li key={product.slug}>
+                    <ProductCard
+                      product={toSummary(product)}
+                      locale={locale as Locale}
+                      eyebrow={product.kind === 'panel' ? t('panel') : t('carrier')}
+                      badge={
+                        levels.length > 0 ? (
+                          <p className="text-ink-600 text-xs font-semibold">
+                            {t('accepts', { levels: levels.join(', ') })}
+                          </p>
+                        ) : undefined
+                      }
+                      link={(children, className) => (
+                        <Link href={`/products/${product.slug}/`} className={className}>
+                          {children}
+                        </Link>
+                      )}
+                      imagePriority={index < 3}
+                      imageTransitionName={productImageTransitionName(product.slug)}
+                      action={<AddToQuoteButton slug={product.slug} name={product.name} />}
+                    />
+                  </li>
+                );
+              })}
+            </ul>
+          </Container>
+        </Section>
+      </main>
+    </PageTransition>
   );
 }

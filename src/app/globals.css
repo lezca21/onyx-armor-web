@@ -95,3 +95,52 @@ html.lenis body {
   letter-spacing: 0.3em;
   text-transform: uppercase;
 }
+
+/* ── View transitions (T3.7) ─────────────────────────────────────────────── */
+
+/* Clicks pass through to the live page while a transition runs. */
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-old(.page-exit) {
+  animation: 180ms var(--ease-in-out-quad) both vt-fade-out;
+}
+
+::view-transition-new(.page-enter) {
+  animation: 420ms var(--ease-out-quart) 120ms both vt-rise-in;
+}
+
+/* The header is the spatial anchor: it never animates. */
+::view-transition-group(site-header) {
+  animation: none;
+  z-index: 100;
+}
+::view-transition-old(site-header) {
+  display: none;
+}
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes vt-rise-in {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+}

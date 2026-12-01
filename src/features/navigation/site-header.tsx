@@ -20,7 +20,10 @@ export async function SiteHeader() {
   const phone = { display: company.phone.display, href: telHref(company) };
 
   return (
-    <header className="bg-ink-950/80 border-ink-700/60 fixed inset-x-0 top-0 z-30 border-b backdrop-blur-md">
+    <header
+      style={{ viewTransitionName: 'site-header' }}
+      className="bg-ink-950/80 border-ink-700/60 fixed inset-x-0 top-0 z-30 border-b backdrop-blur-md"
+    >
       <div className="mx-auto flex h-16 max-w-[1440px] items-center gap-6 px-5 sm:px-8 lg:px-12">
         <Link href="/" aria-label={t('home')} className="shrink-0">
           <BrandMark />

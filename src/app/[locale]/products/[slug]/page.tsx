@@ -1,3 +1,5 @@
+import { ViewTransition } from 'react';
+import { PageTransition, productImageTransitionName } from '@/lib/motion/page-transition';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
@@ -57,74 +59,82 @@ export default async function ProductPage({ params }: { params: Params }) {
   const hero = product.images[0];
 
   return (
-    <main id="main" tabIndex={-1} className="pt-16">
-      <Section space="md">
-        <Container className="grid gap-10 lg:grid-cols-2">
-          <div className="bg-bone rounded-card relative aspect-square overflow-hidden">
-            {hero ? (
-              <Image
-                src={hero.src}
-                alt={pick(hero.alt, locale)}
-                fill
-                loading="eager"
-                fetchPriority="high"
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-contain mix-blend-multiply"
+    <PageTransition>
+      <main id="main" tabIndex={-1} className="pt-16">
+        <Section space="md">
+          <Container className="grid gap-10 lg:grid-cols-2">
+            <ViewTransition
+              name={productImageTransitionName(product.slug)}
+              share="morph"
+              default="none"
+            >
+              <div className="bg-bone rounded-card relative aspect-square overflow-hidden">
+                {hero ? (
+                  <Image
+                    src={hero.src}
+                    alt={pick(hero.alt, locale)}
+                    fill
+                    loading="eager"
+                    fetchPriority="high"
+                    sizes="(min-width: 1024px) 50vw, 100vw"
+                    className="object-contain mix-blend-multiply"
+                  />
+                ) : null}
+              </div>
+            </ViewTransition>
+            <div className="space-y-6">
+              <Breadcrumbs
+                label={ta('breadcrumb')}
+                items={[
+                  { label: 'Onyx Armor', href: '/' },
+                  ...(profession ? [{ label: tp(profession), href: `/${profession}/` }] : []),
+                  { label: product.name },
+                ]}
+                renderLink={(href, children) => <Link href={href}>{children}</Link>}
               />
-            ) : null}
-          </div>
-          <div className="space-y-6">
-            <Breadcrumbs
-              label={ta('breadcrumb')}
-              items={[
-                { label: 'Onyx Armor', href: '/' },
-                ...(profession ? [{ label: tp(profession), href: `/${profession}/` }] : []),
-                { label: product.name },
-              ]}
-              renderLink={(href, children) => <Link href={href}>{children}</Link>}
-            />
-            <Eyebrow>{product.kind === 'panel' ? tc('panel') : tc('carrier')}</Eyebrow>
-            <Heading level={1} size="xl">
-              {product.name}
-            </Heading>
-            <Text size="lg" tone="muted">
-              {pick(product.summary, locale)}
-            </Text>
-            <ProtectionSummary
-              product={product}
-              all={all}
-              accepts={(levels) => tc('accepts', { levels })}
-            />
-            <AddToQuoteButton slug={product.slug} name={product.name} size="lg" />
-            {product.datasheet ? (
-              <a
-                href={`${basePath}${product.datasheet.href}`}
-                className="inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4"
-              >
-                <FileDown aria-hidden="true" className="size-5" />
-                {t('datasheet')}
-              </a>
-            ) : null}
-          </div>
-        </Container>
-      </Section>
+              <Eyebrow>{product.kind === 'panel' ? tc('panel') : tc('carrier')}</Eyebrow>
+              <Heading level={1} size="xl">
+                {product.name}
+              </Heading>
+              <Text size="lg" tone="muted">
+                {pick(product.summary, locale)}
+              </Text>
+              <ProtectionSummary
+                product={product}
+                all={all}
+                accepts={(levels) => tc('accepts', { levels })}
+              />
+              <AddToQuoteButton slug={product.slug} name={product.name} size="lg" />
+              {product.datasheet ? (
+                <a
+                  href={`${basePath}${product.datasheet.href}`}
+                  className="inline-flex min-h-11 items-center gap-2 font-semibold underline underline-offset-4"
+                >
+                  <FileDown aria-hidden="true" className="size-5" />
+                  {t('datasheet')}
+                </a>
+              ) : null}
+            </div>
+          </Container>
+        </Section>
 
-      <Section tone="raised" space="md">
-        <Container className="grid gap-12 lg:grid-cols-2">
-          <div>
-            <Heading level={2} size="md" className="mb-6">
-              {t('features')}
-            </Heading>
-            <ul className="list-disc space-y-2 pl-5">
-              {pick(product.features, locale).map((feature) => (
-                <li key={feature}>{feature}</li>
-              ))}
-            </ul>
-          </div>
-          <SpecTable caption={t('protection')} rows={specRows(product, t)} />
-        </Container>
-      </Section>
-    </main>
+        <Section tone="raised" space="md">
+          <Container className="grid gap-12 lg:grid-cols-2">
+            <div>
+              <Heading level={2} size="md" className="mb-6">
+                {t('features')}
+              </Heading>
+              <ul className="list-disc space-y-2 pl-5">
+                {pick(product.features, locale).map((feature) => (
+                  <li key={feature}>{feature}</li>
+                ))}
+              </ul>
+            </div>
+            <SpecTable caption={t('protection')} rows={specRows(product, t)} />
+          </Container>
+        </Section>
+      </main>
+    </PageTransition>
   );
 }
 

@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import type { ReactNode } from 'react';
+import { ViewTransition, type ReactNode } from 'react';
 import type { ProductSummary } from '@/domain/product';
 import type { Locale } from '@/domain/localized';
 import { pick } from '@/domain/localized';
@@ -17,6 +17,7 @@ export function ProductCard({
   link,
   action,
   imagePriority = false,
+  imageTransitionName,
   className,
 }: {
   product: ProductSummary;
@@ -28,6 +29,8 @@ export function ProductCard({
   action?: ReactNode;
   /** Load the photo eagerly with high priority (first row of a grid: likely the LCP). */
   imagePriority?: boolean;
+  /** Shared-element name so the photo morphs into the product page (View Transitions). */
+  imageTransitionName?: string;
   className?: string;
 }) {
   const image = product.image;
@@ -38,19 +41,21 @@ export function ProductCard({
         className,
       )}
     >
-      <div className="relative aspect-square overflow-hidden">
-        {image ? (
-          <Image
-            src={image.src}
-            alt={pick(image.alt, locale)}
-            fill
-            loading={imagePriority ? 'eager' : 'lazy'}
-            fetchPriority={imagePriority ? 'high' : undefined}
-            sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-            className="object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none"
-          />
-        ) : null}
-      </div>
+      <ViewTransition name={imageTransitionName} share="morph" default="none">
+        <div className="relative aspect-square overflow-hidden">
+          {image ? (
+            <Image
+              src={image.src}
+              alt={pick(image.alt, locale)}
+              fill
+              loading={imagePriority ? 'eager' : 'lazy'}
+              fetchPriority={imagePriority ? 'high' : undefined}
+              sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+              className="object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none"
+            />
+          ) : null}
+        </div>
+      </ViewTransition>
       {eyebrow ? <p className="eyebrow text-ink-600">{eyebrow}</p> : null}
       <h3 className="display text-3xl">
         {link(
