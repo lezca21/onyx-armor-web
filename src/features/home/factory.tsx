@@ -37,8 +37,10 @@ function Photo({
  */
 export async function Factory({ company, locale }: { company: Company; locale: Locale }) {
   const t = await getTranslations('Factory');
-  const fact = (id: string) =>
-    company.facts.find((f) => f.id === id && f.confirmed)?.value[locale] ?? '';
+  const fact = (id: string) => {
+    const found = company.facts.find((f) => f.id === id && f.confirmed);
+    return found ? pick(found.value, locale) : '';
+  };
 
   return (
     <section aria-labelledby="factory-title" className="bg-bone text-ink-950 py-20 sm:py-32">

@@ -115,7 +115,7 @@
     "fitTitle": "Garantía de ajuste por escrito",
     "fitBody": "Faja interna ajustable y garantía de ajuste de {days} días. Los paneles tienen {panels} meses de garantía; los portadores, {carriers} meses.",
     "colorTitle": "Los colores de tu departamento",
-    "colorBody": "Disponible en {count} colores: {list}. Aquí se ve en cuatro de ellos.",
+    "colorBody": "Disponible en {count} colores: {list}. Aquí se ve en {shown} de ellos.",
     "colorPick": "Ver este color",
     "customTitle": "A la medida de tu especificación",
     "customBody": "Paneles de identificación delante y detrás, bolsillos para placas y frentes lisos, MOLLE, medio MOLLE o corte láser, configurados por departamento en Miami.",
@@ -141,7 +141,7 @@
     "level": "Nivel",
     "testId": "ID de prueba NIJ",
     "open": "Abrir la CPL",
-    "next": "La NIJ 0101.07 cambia los nombres de nivel de la 0101.06: II pasa a HG1 y IIIA a HG2."
+    "next": "En la NIJ 0101.07, HG1 es el nivel más cercano a II y HG2 a IIIA. Los listados 0101.06 no se transfieren a la nueva norma."
   },
   "Featured": {
     "index": "06 / Empieza aquí",

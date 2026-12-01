@@ -115,7 +115,7 @@
     "fitTitle": "A fit guarantee, in writing",
     "fitBody": "An adjustable internal cummerbund and a {days}-day fit guarantee. Panels carry a {panels}-month warranty, carriers {carriers} months.",
     "colorTitle": "Your department’s colors",
-    "colorBody": "Available in {count} colors: {list}. Shown here in four of them.",
+    "colorBody": "Available in {count} colors: {list}. Shown here in {shown} of them.",
     "colorPick": "Show this color",
     "customTitle": "Made to your spec",
     "customBody": "Front and back ID panels, hard-plate pockets and slick, MOLLE, half-MOLLE or laser-cut fronts — configured per department in Miami.",
@@ -141,7 +141,7 @@
     "level": "Level",
     "testId": "NIJ test ID",
     "open": "Open the CPL",
-    "next": "NIJ 0101.07 replaces 0101.06 level names: II becomes HG1, IIIA becomes HG2."
+    "next": "Under NIJ 0101.07, HG1 is the closest level to II and HG2 to IIIA. 0101.06 listings do not transfer to the new standard."
   },
   "Featured": {
     "index": "06 / Start here",

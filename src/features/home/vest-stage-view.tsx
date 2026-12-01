@@ -51,8 +51,12 @@ export function VestStageView({
       (entries) => {
         for (const entry of entries) {
           if (entry.isIntersecting) {
-            setActive(Number((entry.target as HTMLElement).dataset.step));
-            setPicked(null);
+            const next = Number((entry.target as HTMLElement).dataset.step);
+            setActive((current) => {
+              // Keep a picked color while the same step stays in view.
+              if (current !== next) setPicked(null);
+              return next;
+            });
           }
         }
       },

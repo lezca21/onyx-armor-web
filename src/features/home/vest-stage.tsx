@@ -70,7 +70,13 @@ export async function VestStage({
       label: label(3),
       title: t('colorTitle'),
       body: (
-        <p>{t('colorBody', { count: carrier.colors.length, list: carrier.colors.join(', ') })}</p>
+        <p>
+          {t('colorBody', {
+            count: carrier.colors.length,
+            list: carrier.colors.join(', '),
+            shown: SWATCHES.length,
+          })}
+        </p>
       ),
       frame: 4,
     },
