@@ -83,5 +83,12 @@
     "submit": "Enviar solicitud (demo)",
     "done": "Solicitud de demostración lista",
     "doneBody": "En el sitio real esta solicitud llegaría al equipo de ventas de Onyx. No se envió nada."
+  },
+  "Hero": {
+    "eyebrow": "Paneles certificados NIJ 0101.06 · Hecho en Miami",
+    "title": "Blindaje con paneles certificados NIJ, hecho a la medida en Miami.",
+    "body": "Portadores y paneles balísticos para patrullaje, uso oculto y bomberos / EMS — cortados y cosidos en nuestra propia fábrica, cada panel verificado en la lista de productos certificados de NIJ.",
+    "find": "Encuentra tu chaleco",
+    "quote": "Solicitar cotización"
   }
 }
