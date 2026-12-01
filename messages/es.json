@@ -83,5 +83,82 @@
     "submit": "Enviar solicitud (demo)",
     "done": "Solicitud de demostración lista",
     "doneBody": "En el sitio real esta solicitud llegaría al equipo de ventas de Onyx. No se envió nada."
+  },
+  "Hero": {
+    "eyebrow": "Paneles certificados NIJ 0101.06 · Hecho en Miami",
+    "title": "Blindaje con paneles certificados NIJ, hecho a la medida en Miami.",
+    "body": "Portadores y paneles balísticos para patrullaje, uso oculto y bomberos / EMS — cortados y cosidos en nuestra propia fábrica, cada panel verificado en la lista de productos certificados de NIJ.",
+    "find": "Encuentra tu chaleco",
+    "quote": "Solicitar cotización",
+    "labelStandard": "Norma",
+    "labelOrigin": "Origen",
+    "cornerLeft": "01 — Paneles en la lista NIJ 0101.06",
+    "cornerRight": "Miami, Florida — marca Onyx desde 2010",
+    "scroll": "Desliza"
+  },
+  "Manifesto": {
+    "index": "01 / Quiénes somos",
+    "text": "Cada portador se corta, se cose y se revisa en nuestra propia fábrica en Miami <factory></factory> alrededor de paneles balísticos listados por el NIJ <nij></nij> y se ajusta al oficial <fit></fit> que lo usa cada turno."
+  },
+  "Editorial": {
+    "index": "02 / Encuentra tu chaleco",
+    "title": "Hecho para tu trabajo.",
+    "count": "{count, plural, one {# modelo} other {# modelos}}",
+    "shop": "Ver {profession}"
+  },
+  "VestStage": {
+    "index": "03 / El portador Patrol",
+    "title": "Un portador hecho a tu medida.",
+    "step": "Paso {n} de {total}",
+    "protectionTitle": "Protección que puedes verificar",
+    "protectionBody": "El Patrol acepta paneles Onyx listados en la Lista de Productos Conformes NIJ 0101.06, en Nivel II y IIIA, con modelos femeninos certificados.",
+    "fitTitle": "Garantía de ajuste por escrito",
+    "fitBody": "Faja interna ajustable y garantía de ajuste de {days} días. Los paneles tienen {panels} meses de garantía; los portadores, {carriers} meses.",
+    "colorTitle": "Los colores de tu departamento",
+    "colorBody": "Disponible en {count} colores: {list}. Aquí se ve en {shown} de ellos.",
+    "colorPick": "Ver este color",
+    "customTitle": "A la medida de tu especificación",
+    "customBody": "Paneles de identificación delante y detrás, bolsillos para placas y frentes lisos, MOLLE, medio MOLLE o corte láser, configurados por departamento en Miami.",
+    "view": "Ver el Patrol",
+    "quote": "Pide una cotización"
+  },
+  "Numbers": {
+    "index": "04 / En cifras",
+    "warrantyUnit": "meses",
+    "warranty": "Garantía de los paneles balísticos",
+    "fitUnit": "días",
+    "fit": "Garantía de ajuste",
+    "densityUnit": "lb/ft²",
+    "density": "Densidad del panel PRO-AIR II",
+    "factoryUnit": "Miami",
+    "factory": "Fábrica propia desde"
+  },
+  "Verify": {
+    "index": "05 / Verifícalo tú",
+    "title": "Cada certificación NIJ enlaza a la lista oficial.",
+    "body": "Cada panel está en la Lista de Productos Conformes del NIJ bajo la norma 0101.06. Abre la lista y busca el modelo o el ID de prueba.",
+    "model": "Modelo",
+    "level": "Nivel",
+    "testId": "ID de prueba NIJ",
+    "open": "Abrir la CPL",
+    "next": "En la NIJ 0101.07, HG1 es el nivel más cercano a II y HG2 a IIIA. Los listados 0101.06 no se transfieren a la nueva norma."
+  },
+  "Featured": {
+    "index": "06 / Empieza aquí",
+    "title": "Los modelos más pedidos.",
+    "all": "Todo {profession}"
+  },
+  "Factory": {
+    "index": "07 / Hecho en Miami",
+    "title": "Cortado, cosido y revisado bajo un mismo techo.",
+    "body": "Onyx Armor fabrica blindaje con marca propia desde {founded} y en su propia fábrica de Miami desde {facility}, con corte automatizado y un sistema de calidad ISO 9001:2015 certificado desde {iso}.",
+    "certifications": "Certificaciones"
+  },
+  "Closing": {
+    "index": "08 / Hablemos",
+    "cta": "Pide una cotización",
+    "body": "Cuéntanos cuántos oficiales equipas y para cuándo. Un asesor en Miami responde con tallas, colores y plazos.",
+    "call": "Llama al {phone}",
+    "naspo": "Titular de contrato cooperativo NASPO ValuePoint."
   }
 }

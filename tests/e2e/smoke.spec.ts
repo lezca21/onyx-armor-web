@@ -44,6 +44,16 @@ test.describe('smoke', () => {
     // Scan the settled page: mid-animation opacity would fail contrast checks.
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/en/');
+    // Below-the-fold sections use content-visibility: auto. Scroll through once so each one has
+    // rendered (as it would for a reader) and keeps its real size; skipped sections would
+    // otherwise report false overlaps.
+    await page.evaluate(async () => {
+      for (const section of document.querySelectorAll('main section')) {
+        section.scrollIntoView();
+        await new Promise((resolve) => requestAnimationFrame(() => setTimeout(resolve, 50)));
+      }
+      window.scrollTo(0, 0);
+    });
     const results = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
       .analyze();
