@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { PUBLISHED_LOCALES, routing } from '@/i18n/routing';
+import { QuoteStoreHydrator } from '@/features/quote/quote-store-hydrator';
 import { MotionProvider } from '@/lib/motion/motion-provider';
 import { fontVariables } from '../fonts';
 
@@ -40,6 +41,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     <html lang={locale} className={fontVariables}>
       <body>
         <NextIntlClientProvider>
+          <QuoteStoreHydrator />
           <MotionProvider>{children}</MotionProvider>
         </NextIntlClientProvider>
       </body>
