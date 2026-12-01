@@ -193,5 +193,37 @@
     "body": "Tell us how many officers you equip and by when. A Miami advisor answers with sizes, colors and lead times.",
     "call": "Call {phone}",
     "naspo": "NASPO ValuePoint cooperative contract holder."
+  },
+  "Profession": {
+    "index": "{n} / {total} — {count, plural, one {# carrier} other {# carriers}}",
+    "lead": {
+      "patrol": "External and uniform-style carriers for everyday patrol, built to each department’s specification.",
+      "concealable": "Low-profile vests worn under the uniform shirt, for all-day wear.",
+      "fire-ems": "Carriers for fire and EMS crews, with room for the gear they use on every call.",
+      "tactical": "Plate carriers for tactical teams.",
+      "k9": "Protective vests for police dogs."
+    },
+    "others": "Other professions",
+    "view": "View {name}",
+    "featuresTitle": "Highlights",
+    "finderIndex": "Choose your panel",
+    "finderTitle": "Every carrier takes an Onyx NIJ-listed panel.",
+    "finderBody": "Pick the level and fit. Each panel links to its NIJ listing.",
+    "level": "NIJ level",
+    "fit": "Fit",
+    "all": "All",
+    "fitMale": "Standard",
+    "fitFemale": "Female-specific",
+    "results": "{count, plural, =0 {No panels match} one {# panel} other {# panels}}",
+    "clear": "Clear filters",
+    "density": "{value} lb/ft²",
+    "guideIndex": "What level do I need?",
+    "guideTitle": "Level II or Level IIIA?",
+    "guideBody": "Both are soft armor levels of NIJ 0101.06. IIIA is tested against more powerful handgun rounds; II is lighter. Your agency’s policy decides.",
+    "guideTested": "Tested against (NIJ 0101.06)",
+    "guideII": "9 mm FMJ RN and .357 Magnum JSP",
+    "guideIIIA": ".357 SIG FMJ FN and .44 Magnum SJHP",
+    "guideLightest": "Lightest Onyx panel",
+    "guideSource": "Test rounds: NIJ Standard-0101.06. Areal density: Onyx 2025 datasheets."
   }
 }

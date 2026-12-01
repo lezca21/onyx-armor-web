@@ -61,6 +61,17 @@ test.describe('core journey', () => {
     expect(requests.filter((u) => !u.startsWith('http://localhost'))).toEqual([]);
   });
 
+  test('the panel finder filters by level and fit and keeps it in the URL', async ({ page }) => {
+    await page.goto('/en/patrol/');
+    const finder = page.getByRole('region', { name: /NIJ-listed panel/ });
+    await finder.getByRole('button', { name: /^IIIA/ }).click();
+    await finder.getByRole('button', { name: /^Female-specific/ }).click();
+    await expect(page).toHaveURL(/level=IIIA&fit=female/);
+    // The first status is the result count (each Add to quote button has its own).
+    await expect(finder.getByRole('status').first()).toHaveText('1 panel');
+    await expect(finder.getByRole('link', { name: 'PRO-AIR IIIA Female' })).toBeVisible();
+  });
+
   test('panel pages show their verified NIJ listing', async ({ page }) => {
     await page.goto('/en/products/pro-air-iiia/');
     const badge = page.getByRole('link', { name: /PL-IIIA-01/ }).first();
