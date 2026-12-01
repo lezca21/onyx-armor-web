@@ -65,11 +65,12 @@ describe('createPointerSource', () => {
 });
 
 describe('CssSpotlight', () => {
-  it('renders a decorative lens with an empty-alt copy of the photo', () => {
+  it('renders a decorative shade and no second copy of the photo', () => {
     const subscribe = vi.fn(() => () => {});
     const { container } = render(<CssSpotlight image={image} source={{ subscribe }} />);
     expect(container.firstElementChild).toHaveAttribute('aria-hidden', 'true');
-    expect(container.querySelector('img')).toHaveAttribute('alt', '');
+    expect(container.querySelector('img')).toBeNull();
+    expect(container.querySelector('[data-spotlight-shade]')).toBeInTheDocument();
     expect(subscribe).toHaveBeenCalledOnce();
   });
 });
