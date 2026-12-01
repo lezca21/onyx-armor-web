@@ -13,7 +13,10 @@ const barlowCondensed = Barlow_Condensed({
   subsets: ['latin'],
   weight: ['600'],
   variable: '--font-barlow-condensed',
-  display: 'swap',
+  // Display type is set huge (hero wordmark, page titles): a late swap there moves the whole
+  // screen (CLS). 'optional' uses the preloaded font when it is ready for the first paint and
+  // otherwise keeps the fallback for that visit, so the layout never jumps.
+  display: 'optional',
 });
 
 /** Class names to put on <html> so the CSS variables resolve everywhere. */

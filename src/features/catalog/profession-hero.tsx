@@ -65,7 +65,7 @@ export async function ProfessionHero({
         </p>
         <h1
           id="profession-title"
-          className="display text-[18vw] leading-[0.82] sm:text-[14vw] lg:text-[11vw]"
+          className="display text-[18vw] leading-[0.82] whitespace-nowrap sm:text-[14vw] lg:text-[11vw]"
         >
           {tp(profession)}
         </h1>
