@@ -33,4 +33,12 @@ test.describe('home hero', () => {
     await page.goto('/en/');
     await expect(page.locator('[data-spotlight]')).toHaveAttribute('data-spotlight', 'none');
   });
+
+  test('three.js is not part of the initial load', async ({ page }) => {
+    await page.goto('/en/?spotlight=webgl&motion=full');
+    await page.waitForLoadState('networkidle');
+    expect(await page.evaluate(() => typeof (window as { __THREE__?: unknown }).__THREE__)).toBe(
+      'undefined',
+    );
+  });
 });

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState, type ComponentType } from 'react';
 import { REDUCED_MOTION_QUERY, resolveMotion } from '@/lib/motion/preference';
 import type { SpotlightRendererProps, SpotlightSource } from './contract';
 import { CssSpotlight } from './css-spotlight';
@@ -26,33 +26,56 @@ function detectTier(): SpotlightTier {
   });
 }
 
+type Renderer = ComponentType<SpotlightRendererProps>;
+
 /**
- * Client island over the server-rendered hero photo: picks a renderer for this device and feeds
- * it the pointer. Renders nothing until mounted, so the static photo is the first paint (LCP)
- * and stays as-is under reduced motion.
+ * Client island over the server-rendered hero photo. The static photo is the first paint (LCP);
+ * the CSS renderer starts after mount; on capable devices the WebGL renderer is downloaded only
+ * after the first pointer movement, compiled, and cross-faded in. If WebGL fails or loses its
+ * context, the CSS renderer simply stays.
  */
 export function SpotlightIsland({ image }: { image: SpotlightRendererProps['image'] }) {
   const stage = useRef<HTMLDivElement>(null);
   const [tier, setTier] = useState<SpotlightTier>('none');
   const [source, setSource] = useState<SpotlightSource | null>(null);
+  const [Webgl, setWebgl] = useState<Renderer | null>(null);
+  const [webglReady, setWebglReady] = useState(false);
 
   useEffect(() => {
     const el = stage.current;
     const area = el?.closest('section');
     if (!el || !area) return;
-    setTier(detectTier());
+    const chosen = detectTier();
+    setTier(chosen);
     setSource(createPointerSource(el, area));
+    if (chosen !== 'webgl') return;
+
+    const load = () => {
+      area.removeEventListener('pointermove', load);
+      void import('./webgl/webgl-spotlight').then((m) => setWebgl(() => m.default));
+    };
+    area.addEventListener('pointermove', load, { passive: true });
+    return () => area.removeEventListener('pointermove', load);
   }, []);
 
-  const renderer = useMemo(() => {
-    if (!source || tier === 'none') return null;
-    // The WebGL renderer joins in T4.3; until then every capable tier uses the CSS renderer.
-    return <CssSpotlight image={image} source={source} />;
-  }, [image, source, tier]);
+  const onWebglReady = useCallback(() => setWebglReady(true), []);
+  const onWebglFail = useCallback(() => {
+    setWebgl(null);
+    setWebglReady(false);
+  }, []);
 
+  const showCss = source && tier !== 'none' && !webglReady;
   return (
-    <div ref={stage} className="absolute inset-0" data-spotlight={tier}>
-      {renderer}
+    <div
+      ref={stage}
+      className="absolute inset-0"
+      data-spotlight={tier}
+      data-renderer={webglReady ? 'webgl' : showCss ? 'css' : 'none'}
+    >
+      {showCss ? <CssSpotlight image={image} source={source} /> : null}
+      {source && Webgl ? (
+        <Webgl image={image} source={source} onReady={onWebglReady} onFail={onWebglFail} />
+      ) : null}
     </div>
   );
 }
