@@ -1,0 +1,105 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Locator } from '@playwright/test';
+
+/** Counts clicks so the benchmark goal ("quote in 3 clicks or fewer") is enforced in CI. */
+function clickCounter() {
+  let clicks = 0;
+  return {
+    click: async (locator: Locator) => {
+      clicks += 1;
+      await locator.click();
+    },
+    get count() {
+      return clicks;
+    },
+  };
+}
+
+test.describe('core journey', () => {
+  test('home → profession → product → added to quote in ≤ 3 clicks', async ({ page, isMobile }) => {
+    const counter = clickCounter();
+    await page.goto('/en/');
+
+    if (isMobile) {
+      await counter.click(page.getByRole('button', { name: 'Menu' }));
+      await counter.click(page.getByRole('dialog').getByRole('link', { name: /Concealable/ }));
+    } else {
+      await counter.click(
+        page.getByRole('navigation', { name: 'Shop by profession' }).getByRole('link', {
+          name: /Concealable/,
+        }),
+      );
+    }
+    await expect(page.getByRole('heading', { level: 1, name: 'Concealable' })).toBeVisible();
+
+    const apollo = page
+      .getByRole('listitem')
+      .filter({ has: page.getByRole('link', { name: 'Apollo' }) });
+    await counter.click(apollo.getByRole('button', { name: 'Add to quote' }));
+    await expect(apollo.getByRole('status')).toHaveText('Added to your quote list');
+    expect(counter.count).toBeLessThanOrEqual(3);
+
+    await page.goto('/en/quote/');
+    await expect(page.getByText('Apollo', { exact: true })).toBeVisible();
+  });
+
+  test('the quote list survives a reload and the demo form sends nothing', async ({ page }) => {
+    await page.goto('/en/products/patrol/');
+    await page.getByRole('button', { name: 'Add to quote' }).click();
+    await page.goto('/en/quote/');
+    await page.reload();
+    await expect(page.getByText('Patrol', { exact: true })).toBeVisible();
+
+    const requests: string[] = [];
+    page.on('request', (r) => requests.push(r.url()));
+    await page.getByLabel('Full name').fill('Test Officer');
+    await page.getByLabel('Agency').fill('Test County Sheriff');
+    await page.getByLabel('Work email').fill('officer@example.gov');
+    await page.getByRole('button', { name: 'Send request (demo)' }).click();
+    await expect(page.getByRole('status')).toContainText('Nothing was sent');
+    expect(requests.filter((u) => !u.startsWith('http://localhost'))).toEqual([]);
+  });
+
+  test('panel pages show their verified NIJ listing', async ({ page }) => {
+    await page.goto('/en/products/pro-air-iiia/');
+    const badge = page.getByRole('link', { name: /PL-IIIA-01/ });
+    await expect(badge).toContainText('IIIA · NIJ 0101.06');
+    await expect(badge).toHaveAttribute('href', 'https://cjttec.org/cpl-ballistic-armor-06/');
+  });
+
+  test('profession, product and quote pages have no WCAG 2.1 AA violations', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    for (const url of ['/en/patrol/', '/en/products/apollo/', '/en/quote/']) {
+      await page.goto(url);
+      const results = await new AxeBuilder({ page })
+        .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+        .analyze();
+      expect(results.violations, url).toEqual([]);
+    }
+  });
+});
+
+test('every internal link resolves to a real page', async ({ page }) => {
+  test.setTimeout(120_000);
+  const seen = new Set<string>();
+  const queue = ['/en/'];
+  while (queue.length > 0) {
+    const path = queue.shift() as string;
+    if (seen.has(path)) continue;
+    seen.add(path);
+    const response = await page.goto(path);
+    expect(response?.status(), path).toBe(200);
+    await expect(page.getByRole('heading', { name: 'Page not found' }), path).toHaveCount(0);
+    const hrefs = await page
+      .locator('a[href^="/"]')
+      .evaluateAll((links) =>
+        links.map((a) => (a as HTMLAnchorElement).getAttribute('href') as string),
+      );
+    for (const href of hrefs) {
+      const clean = href.split('#')[0] as string;
+      if (/\.(pdf|svg|png|jpe?g|webp|mp4)$/.test(clean)) continue;
+      if (!seen.has(clean)) queue.push(clean);
+    }
+  }
+  expect(seen.size).toBeGreaterThan(5);
+});

@@ -22,7 +22,8 @@ const BANNED: Array<{ pattern: RegExp; reason: string; only?: RegExp }> = [
   {
     pattern: /\{(title|vendor_count|name)\}/,
     reason: 'Unfilled template variable.',
-    only: /\.(json|md|mdx)$/,
+    // ICU placeholders in messages/*.json are filled by next-intl at render time.
+    only: /^(?!messages[\\/]).*\.(json|md|mdx)$/,
   },
 ];
 

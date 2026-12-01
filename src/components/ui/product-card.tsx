@@ -16,6 +16,7 @@ export function ProductCard({
   badge,
   link,
   action,
+  imagePriority = false,
   className,
 }: {
   product: ProductSummary;
@@ -25,6 +26,8 @@ export function ProductCard({
   /** The product link, rendered as the card title (the whole card becomes clickable). */
   link: (children: ReactNode, className: string) => ReactNode;
   action?: ReactNode;
+  /** Load the photo eagerly with high priority (first row of a grid: likely the LCP). */
+  imagePriority?: boolean;
   className?: string;
 }) {
   const image = product.image;
@@ -41,6 +44,8 @@ export function ProductCard({
             src={image.src}
             alt={pick(image.alt, locale)}
             fill
+            loading={imagePriority ? 'eager' : 'lazy'}
+            fetchPriority={imagePriority ? 'high' : undefined}
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
             className="object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none"
           />

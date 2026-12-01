@@ -32,7 +32,6 @@ export async function SiteHeader() {
               <li key={p.slug}>
                 <Link
                   href={`/${p.slug}/`}
-                  prefetch={false}
                   className="group hover:text-ink-50 text-ink-300 inline-flex min-h-11 items-baseline gap-1.5 text-sm font-medium transition-colors"
                 >
                   <span className="text-ink-300 group-hover:text-accent-text font-mono text-[0.7rem] transition-colors">
