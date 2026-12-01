@@ -1,0 +1,338 @@
+import type { Carrier } from '@/domain/product';
+import { image, images } from './images';
+
+/**
+ * Onyx carriers. Facts come from the legacy product pages and the 2025 datasheets
+ * (content/legacy snapshot, retrieved 2026-11-30). Copy is rewritten for clarity, never invented.
+ * Models not yet finished on the legacy site stay drafts until Onyx confirms them.
+ */
+const RETRIEVED = '2026-11-30';
+const page = (slug: string) => ({
+  url: `https://onyxarmor.com/product/${slug}/`,
+  retrievedAt: RETRIEVED,
+});
+const sheet = (file: string) => ({
+  url: `https://onyxarmor.com/wp-content/uploads/2026/01/${file}`,
+  retrievedAt: RETRIEVED,
+});
+
+/** Every carrier accepts the Onyx Level II and IIIA soft armor systems (legacy product pages). */
+const SOFT_PANELS = [
+  'pro-air-iiia',
+  'pro-air-iiia-female',
+  'pro-air-ii',
+  'pro-air-ii-female',
+  'pax-ii',
+  'argus',
+];
+const SEVEN_COLORS = [
+  'Black',
+  'Navy',
+  'LAPD blue',
+  'Midnight blue',
+  'Tan',
+  'Silver tan',
+  'OD green',
+];
+const UNIFORM_SHELL = ['500, 600 or 1000-denier polyester with DWR finish', 'Internal mesh lining'];
+
+const datasheet = (slug: string, name: string) => ({
+  href: `/downloads/${slug}-datasheet.pdf`,
+  label: { en: `${name} datasheet (PDF)` },
+});
+
+export const carriers: Carrier[] = [
+  // ── Law enforcement · external ──────────────────────────────────────────
+  {
+    kind: 'carrier',
+    slug: 'patrol',
+    name: 'Patrol',
+    status: 'published',
+    professions: ['patrol'],
+    summary: {
+      en: 'Front-opening, zippered uniform carrier for everyday patrol, built to each department’s specification.',
+    },
+    features: {
+      en: [
+        'Front zipper opening, jacket style',
+        'Adjustable internal cummerbund',
+        'Front and back external hard-plate pockets',
+        'Customizable front and back ID panels',
+        'West Coast uniform, kangaroo, napoleon and hidden phone pockets',
+        'Reinforced drag handle',
+        'Slick, MOLLE, half-MOLLE and laser-cut configurations',
+      ],
+    },
+    materials: { en: UNIFORM_SHELL },
+    compatiblePanels: SOFT_PANELS,
+    platePockets: ['Front and back external'],
+    images: [...images('products/patrol', 6), image('products/patrol/studio')],
+    datasheet: datasheet('patrol', 'Patrol'),
+    catalogNumber: '101200',
+    colors: SEVEN_COLORS,
+    sources: [page('patrol'), sheet('Patrol-Carrier.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'eagle',
+    name: 'Eagle',
+    status: 'published',
+    professions: ['patrol'],
+    summary: {
+      en: 'The side-opening version of the uniform carrier: the look of a duty shirt with full armor coverage.',
+    },
+    features: {
+      en: [
+        'Side opening',
+        'Adjustable internal cummerbund',
+        'Front and back external hard-plate pockets',
+        'Customizable front and back ID panels',
+        'West Coast uniform, kangaroo, napoleon and hidden phone pockets',
+      ],
+    },
+    materials: { en: UNIFORM_SHELL },
+    compatiblePanels: SOFT_PANELS,
+    platePockets: ['Front and back external'],
+    images: images('products/eagle', 5),
+    datasheet: datasheet('eagle', 'Eagle'),
+    catalogNumber: '100600',
+    colors: SEVEN_COLORS,
+    sources: [page('eagle'), sheet('Eagle-.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'orion',
+    name: 'Orion',
+    status: 'published',
+    professions: ['patrol'],
+    summary: {
+      en: 'Clean-front external carrier with high-visibility front and back ID patches.',
+    },
+    features: {
+      en: [
+        'High-visibility front and back ID patches',
+        'Large and small utility, flashlight and magazine pockets',
+        'Elastic side closure',
+      ],
+    },
+    materials: { en: ['500, 600 or 1000-denier polyester with DWR finish'] },
+    compatiblePanels: SOFT_PANELS,
+    platePockets: ['5 × 8 in', '10 × 12 in'],
+    images: images('products/orion', 2),
+    datasheet: datasheet('orion', 'Orion'),
+    catalogNumber: '101400',
+    colors: SEVEN_COLORS,
+    sources: [page('orion'), sheet('Orion.pdf')],
+  },
+  // ── Law enforcement · concealable ───────────────────────────────────────
+  {
+    kind: 'carrier',
+    slug: 'apollo',
+    name: 'Apollo',
+    status: 'published',
+    professions: ['concealable'],
+    summary: {
+      en: 'Low-profile concealable vest worn under the uniform, quick to put on and take off.',
+    },
+    features: {
+      en: [
+        '12-point strap system',
+        '5 × 8 in internal trauma pocket with soft trauma plate included',
+        'Hook-and-loop adjustment channels',
+        'Machine washable',
+      ],
+    },
+    materials: {
+      en: ['Polyester and spandex', 'Nylon ripstop', 'Moisture-wicking antimicrobial mesh'],
+    },
+    compatiblePanels: SOFT_PANELS,
+    platePockets: ['8 × 10 in front external'],
+    images: images('products/apollo', 5),
+    datasheet: datasheet('apollo', 'Apollo'),
+    catalogNumber: '100500',
+    colors: ['Black', 'Tan', 'Navy', 'White'],
+    sources: [page('apollo'), sheet('Apollo-.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'firebird',
+    name: 'Firebird',
+    status: 'published',
+    professions: ['concealable'],
+    summary: { en: 'Concealable vest with front plate pockets for extra protection on demand.' },
+    features: {
+      en: [
+        '12-point strap system',
+        '5 × 8 in internal trauma pocket with soft trauma plate included',
+        'Machine washable',
+      ],
+    },
+    materials: { en: ['Polyester and spandex', 'Moisture-wicking antimicrobial mesh'] },
+    compatiblePanels: SOFT_PANELS,
+    platePockets: ['5 × 8 in front', '8 × 10 in front'],
+    images: images('products/firebird', 3),
+    datasheet: datasheet('firebird', 'Firebird'),
+    catalogNumber: '100500',
+    colors: ['Black', 'Tan', 'Navy', 'White'],
+    sources: [page('firebird'), sheet('Firebird.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'aethon',
+    name: 'Aethon',
+    status: 'published',
+    professions: ['concealable'],
+    summary: {
+      en: 'Executive undershirt vest that disappears under a suit or dress shirt.',
+    },
+    features: {
+      en: [
+        'Low-profile zippers on both sides',
+        '5 × 8 in trauma pocket with soft trauma plate included',
+        'Machine washable',
+      ],
+    },
+    materials: { en: ['Polyester and spandex', 'Antimicrobial mesh'] },
+    compatiblePanels: SOFT_PANELS,
+    images: images('products/aethon', 3),
+    datasheet: datasheet('aethon', 'Aethon'),
+    catalogNumber: '100500',
+    colors: ['Black', 'White'],
+    weightBySize: { S: 4, M: 4.6, L: 5.6, XL: 6.4, '2XL': 7 },
+    sources: [page('aethon'), sheet('Aethon-.pdf')],
+    platePockets: [],
+  },
+  // ── Fire / EMS ──────────────────────────────────────────────────────────
+  {
+    kind: 'carrier',
+    slug: 'ems',
+    name: 'EMS',
+    status: 'published',
+    professions: ['fire-ems'],
+    summary: {
+      en: 'One-size system kept on the apparatus for fire and EMS crews, with room for hard plates.',
+    },
+    features: {
+      en: [
+        'One size fits most, adjustable cummerbund',
+        'Pockets for optional hard armor plates',
+        '5 × 8 in trauma pocket with soft trauma plate included',
+        'Front and back ID panels',
+        'Full MOLLE options and drag handle',
+      ],
+    },
+    materials: { en: UNIFORM_SHELL },
+    compatiblePanels: SOFT_PANELS,
+    images: images('products/ems', 6),
+    datasheet: datasheet('ems', 'EMS'),
+    catalogNumber: '100044–100052',
+    colors: ['Navy', 'Tan', 'Black', 'Red', 'OD green'],
+    sources: [page('ems'), sheet('EMS-link.pdf')],
+    platePockets: ['Front and back'],
+  },
+  // ── Drafts: unfinished on the legacy site, waiting for Onyx confirmation ──
+  {
+    kind: 'carrier',
+    slug: 'ffr',
+    name: 'FFR Defender',
+    status: 'draft',
+    professions: ['fire-ems'],
+    summary: { en: 'One-size vest for fire and first-responder crews with reflective tape.' },
+    features: {
+      en: ['Adjustable height and girth', '360° 3-inch reflective tape', 'Rear drag handle'],
+    },
+    materials: { en: ['600-denier polyester with DWR finish'] },
+    compatiblePanels: [],
+    platePockets: ['8 × 10 in or 10 × 12 in'],
+    images: images('products/ffr', 4),
+    datasheet: datasheet('ffr', 'FFR Defender'),
+    catalogNumber: '100047',
+    colors: ['Navy', 'Tan', 'Black', 'Red'],
+    sources: [page('ffr'), sheet('FFR-defender.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'k9',
+    name: 'K9',
+    status: 'draft',
+    professions: ['k9'],
+    summary: { en: 'Custom-fit protective vest made to each dog’s measurements.' },
+    features: {
+      en: ['Crowd-control carry handle', 'Two heavy D-rings', 'Removable ID patches'],
+    },
+    materials: { en: ['1000-denier Cordura nylon', 'Spacer-mesh lining'] },
+    compatiblePanels: [],
+    platePockets: [],
+    images: images('products/k9', 3),
+    datasheet: datasheet('k9', 'K9'),
+    catalogNumber: '102001',
+    colors: SEVEN_COLORS,
+    sources: [page('k9'), sheet('k9-Carrier.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'thunderbird',
+    name: 'Thunderbird',
+    status: 'draft',
+    professions: ['tactical'],
+    summary: { en: 'Low-profile plate carrier with integrated MOLLE for modular loadouts.' },
+    features: { en: ['4-point adjustment', 'Integrated MOLLE', 'Machine-washable outer carrier'] },
+    materials: { en: [] },
+    compatiblePanels: [],
+    platePockets: ['Front and back hard plates'],
+    images: images('products/thunderbird', 2),
+    datasheet: datasheet('thunderbird', 'Thunderbird'),
+    catalogNumber: '102300',
+    colors: SEVEN_COLORS,
+    sources: [page('thunderbird'), sheet('Thunderbirdd.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'atlas',
+    name: 'Atlas',
+    status: 'draft',
+    professions: ['tactical'],
+    summary: { en: 'Scalable all-in-one tactical vest.' },
+    features: { en: ['MOLLE cummerbund', 'Drag strap and name plates'] },
+    materials: { en: [] },
+    compatiblePanels: [],
+    platePockets: ['10 × 12 in front and back'],
+    images: [],
+    datasheet: datasheet('atlas', 'Atlas'),
+    catalogNumber: '101900',
+    colors: SEVEN_COLORS,
+    sources: [page('atlas'), sheet('ATLAS.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'atlas-ppc',
+    name: 'Atlas PPC',
+    status: 'draft',
+    professions: ['tactical'],
+    summary: { en: 'Minimalist, lightweight plate carrier with rapid-release buckles.' },
+    features: { en: ['Low-profile cummerbund', 'Rapid-release buckles'] },
+    materials: { en: [] },
+    compatiblePanels: [],
+    platePockets: ['Front and back hard plates'],
+    images: [],
+    datasheet: datasheet('atlas-ppc', 'Atlas PPC'),
+    catalogNumber: '103100',
+    colors: SEVEN_COLORS,
+    sources: [page('atlas-ppc'), sheet('ATLAS-ppc.pdf')],
+  },
+  {
+    kind: 'carrier',
+    slug: 'roc',
+    name: 'Roc',
+    status: 'draft',
+    professions: ['tactical'],
+    summary: { en: 'Simple plate carrier with a drag strap.' },
+    features: { en: ['Drag strap'] },
+    materials: { en: [] },
+    compatiblePanels: [],
+    platePockets: ['Front and back hard plates'],
+    images: [],
+    colors: [],
+    sources: [page('roc')],
+  },
+];

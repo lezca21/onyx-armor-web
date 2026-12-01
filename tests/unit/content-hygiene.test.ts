@@ -18,7 +18,7 @@ const BANNED: Array<{ pattern: RegExp; reason: string }> = [
   },
   { pattern: /lorem ipsum/i, reason: 'Filler text.' },
   { pattern: /click here/i, reason: 'Links must say where they go.' },
-  { pattern: /\{(title|vendor_count|name)\}/, reason: 'Unfilled template variable.' },
+  { pattern: /(?<!\$)\{(title|vendor_count|name)\}/, reason: 'Unfilled template variable.' },
 ];
 
 function listFiles(dir: string): string[] {
