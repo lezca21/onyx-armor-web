@@ -1,11 +1,28 @@
-export default function Home() {
+import type { Metadata } from 'next';
+import { routing } from '@/i18n/routing';
+import { fontVariables } from './fonts';
+
+export const metadata: Metadata = {
+  title: 'Onyx Armor — Design proposal',
+  robots: { index: false, follow: false },
+};
+
+/**
+ * GitHub Pages has no server-side language negotiation, so the root sends visitors to the
+ * default locale with a meta refresh (no JavaScript needed) and a visible fallback link.
+ */
+export default function RootRedirect() {
+  const target = `./${routing.defaultLocale}/`;
   return (
-    <main className="flex min-h-dvh flex-col items-center justify-center gap-5 p-8 text-center">
-      <p className="eyebrow text-ink-300">Design proposal</p>
-      <h1 className="display text-6xl sm:text-8xl">Onyx Armor</h1>
-      <p className="text-ink-300 max-w-md">
-        The new website proposal is being built. This page is not the official Onyx Armor website.
-      </p>
-    </main>
+    <html lang={routing.defaultLocale} className={fontVariables}>
+      <head>
+        <meta httpEquiv="refresh" content={`0; url=${target}`} />
+      </head>
+      <body className="grid min-h-dvh place-items-center">
+        <a href={target} className="underline">
+          Continue to Onyx Armor
+        </a>
+      </body>
+    </html>
   );
 }

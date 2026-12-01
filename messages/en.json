@@ -1,0 +1,16 @@
+{
+  "Meta": {
+    "title": "Onyx Armor — Design proposal",
+    "description": "Design proposal for the Onyx Armor website. Not the official Onyx Armor website."
+  },
+  "Home": {
+    "eyebrow": "Design proposal",
+    "title": "Onyx Armor",
+    "body": "The new website proposal is being built. This page is not the official Onyx Armor website."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist or has moved.",
+    "home": "Go to the home page"
+  }
+}
