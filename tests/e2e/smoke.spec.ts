@@ -41,6 +41,8 @@ test.describe('smoke', () => {
   });
 
   test('home has no WCAG 2.1 AA violations', async ({ page }) => {
+    // Scan the settled page: mid-animation opacity would fail contrast checks.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/en/');
     const results = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])

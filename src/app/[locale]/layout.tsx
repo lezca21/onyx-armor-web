@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { NextIntlClientProvider, hasLocale } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { PUBLISHED_LOCALES, routing } from '@/i18n/routing';
+import { MotionProvider } from '@/lib/motion/motion-provider';
 import { fontVariables } from '../fonts';
 
 /** Only published locales are generated; anything else is a static 404. */
@@ -38,7 +39,9 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html lang={locale} className={fontVariables}>
       <body>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          <MotionProvider>{children}</MotionProvider>
+        </NextIntlClientProvider>
       </body>
     </html>
   );

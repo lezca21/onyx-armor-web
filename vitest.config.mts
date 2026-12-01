@@ -14,7 +14,15 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       include: ['src/**/*.{ts,tsx}'],
-      exclude: ['src/app/**', '**/webgl/**', '**/*.test.*', 'src/**/*.d.ts'],
+      // Framework wiring (routes, i18n config, composition root) is covered by Playwright on the export.
+      exclude: [
+        'src/app/**',
+        'src/i18n/**',
+        'src/infrastructure/container.ts',
+        '**/webgl/**',
+        '**/*.test.*',
+        'src/**/*.d.ts',
+      ],
       thresholds: {
         lines: 80,
         branches: 75,
