@@ -1,3 +1,4 @@
+import { PageTransition } from '@/lib/motion/page-transition';
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Container, Heading, Section } from '@/components/ui/layout';
@@ -19,15 +20,17 @@ export default async function QuotePage({ params }: { params: Promise<{ locale: 
   const t = await getTranslations('Quote');
 
   return (
-    <main id="main" tabIndex={-1} className="pt-16">
-      <Section space="md">
-        <Container className="space-y-10">
-          <Heading level={1} size="xl">
-            {t('title')}
-          </Heading>
-          <QuoteView />
-        </Container>
-      </Section>
-    </main>
+    <PageTransition>
+      <main id="main" tabIndex={-1} className="pt-16">
+        <Section space="md">
+          <Container className="space-y-10">
+            <Heading level={1} size="xl">
+              {t('title')}
+            </Heading>
+            <QuoteView />
+          </Container>
+        </Section>
+      </main>
+    </PageTransition>
   );
 }
