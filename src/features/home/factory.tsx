@@ -43,7 +43,10 @@ export async function Factory({ company, locale }: { company: Company; locale: L
   };
 
   return (
-    <section aria-labelledby="factory-title" className="bg-bone text-ink-950 py-20 sm:py-32">
+    <section
+      aria-labelledby="factory-title"
+      className="deferred-section bg-bone text-ink-950 py-20 sm:py-32"
+    >
       <div className="grid gap-4 px-5 sm:px-8 lg:grid-cols-12 lg:gap-6 lg:px-12">
         <Photo
           id="factory/05"

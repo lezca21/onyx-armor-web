@@ -43,7 +43,10 @@ export async function Numbers({
   ];
 
   return (
-    <section aria-labelledby="numbers-title" className="bg-ink-950 text-ink-50 py-20 sm:py-32">
+    <section
+      aria-labelledby="numbers-title"
+      className="deferred-section bg-ink-950 text-ink-50 py-20 sm:py-32"
+    >
       <Container>
         <h2 id="numbers-title" className="eyebrow text-ink-300 mb-12 font-mono">
           {t('index')}

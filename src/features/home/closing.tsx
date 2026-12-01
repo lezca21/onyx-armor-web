@@ -15,7 +15,7 @@ export async function Closing({ company }: { company: Company }) {
   return (
     <section
       aria-labelledby="closing-title"
-      className="bg-ink-950 text-ink-50 pt-24 pb-16 sm:pt-40"
+      className="deferred-section bg-ink-950 text-ink-50 pt-24 pb-16 sm:pt-40"
     >
       <div className="px-5 sm:px-8 lg:px-12">
         <p className="eyebrow text-ink-300 mb-8 font-mono">{t('index')}</p>

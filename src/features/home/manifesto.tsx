@@ -64,7 +64,7 @@ export async function Manifesto() {
     <section
       id="manifesto"
       aria-labelledby="manifesto-title"
-      className="bg-ink-950 text-ink-50 scroll-mt-16 py-24 sm:py-40"
+      className="deferred-section bg-ink-950 text-ink-50 scroll-mt-16 py-24 sm:py-40"
     >
       <Container>
         <h2 id="manifesto-title" className="eyebrow text-ink-300 mb-10 font-mono">

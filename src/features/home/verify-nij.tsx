@@ -17,7 +17,10 @@ export async function VerifyNij({ rows }: { rows: VerifiedPanelRow[] }) {
   const cplUrl = rows[0]?.claim.cplUrl;
 
   return (
-    <section aria-labelledby="verify-title" className="bg-ink-900 text-ink-50 py-20 sm:py-32">
+    <section
+      aria-labelledby="verify-title"
+      className="deferred-section bg-ink-900 text-ink-50 py-20 sm:py-32"
+    >
       <Container className="grid gap-12 lg:grid-cols-[5fr_7fr]">
         <div className="space-y-6">
           <p className="eyebrow text-ink-300 font-mono">{t('index')}</p>

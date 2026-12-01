@@ -37,7 +37,7 @@ export async function ProfessionsEditorial({
   const [t, tp] = await Promise.all([getTranslations('Editorial'), getTranslations('Professions')]);
 
   return (
-    <section aria-labelledby="editorial-title" className="bg-ink-950 text-ink-50">
+    <section aria-labelledby="editorial-title" className="deferred-section bg-ink-950 text-ink-50">
       <div className="flex flex-wrap items-end justify-between gap-4 px-5 pb-8 sm:px-8 lg:px-12">
         <h2 id="editorial-title" className="display text-4xl sm:text-6xl">
           {t('title')}

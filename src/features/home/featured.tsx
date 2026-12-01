@@ -15,7 +15,10 @@ export async function Featured({ products, locale }: { products: Product[]; loca
   const [t, tc] = await Promise.all([getTranslations('Featured'), getTranslations('Catalog')]);
 
   return (
-    <section aria-labelledby="featured-title" className="bg-ink-950 text-ink-50 py-20 sm:py-32">
+    <section
+      aria-labelledby="featured-title"
+      className="deferred-section bg-ink-950 text-ink-50 py-20 sm:py-32"
+    >
       <Container className="space-y-10">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 id="featured-title" className="display text-5xl sm:text-6xl">
