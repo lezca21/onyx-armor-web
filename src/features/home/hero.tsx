@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { ArrowRight } from 'lucide-react';
+import { ArrowDown, ArrowRight } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
 import { buttonVariants } from '@/components/ui/button';
 import { image } from '@/content/images';
@@ -8,13 +8,14 @@ import { pick } from '@/domain/localized';
 import { Link } from '@/i18n/navigation';
 import { SpotlightIsland } from './spotlight/spotlight-island';
 
-const PHOTO_SIZES = '(min-width: 1024px) 45vw, 100vw';
-const PHOTO_POSITION = '50% 22%';
+const PHOTO_SIZES = '100vw';
+const PHOTO_POSITION = '50% 28%';
 
 /**
- * Home hero (T4.1): states in five seconds what Onyx sells, for whom and with what
- * certification (benchmark), on the OTTO/Vonder stage: a giant wordmark and the officer photo.
- * The photo is the LCP element; the flashlight effect (T4.2/T4.3) layers on top of it.
+ * Home hero. OTTO: the whole stage is the photo, kept in the dark, and the flashlight reveals the
+ * vest wherever the pointer goes; small technical labels sit in the corners. Vonder: a giant
+ * wordmark across the top and a short statement at the bottom. The headline still says what Onyx
+ * sells, for whom and with what certification (benchmark). The photo is the LCP element.
  */
 export async function Hero({ locale }: { locale: Locale }) {
   const t = await getTranslations('Hero');
@@ -23,36 +24,9 @@ export async function Hero({ locale }: { locale: Locale }) {
   return (
     <section
       aria-labelledby="hero-title"
-      className="bg-ink-950 relative isolate grid min-h-dvh overflow-hidden lg:grid-cols-[1.1fr_0.9fr]"
+      className="relative isolate flex h-[100svh] min-h-[620px] flex-col overflow-hidden bg-black"
     >
-      {/* Giant wordmark behind the content (decorative, Vonder-style). */}
-      <p
-        aria-hidden="true"
-        className="display text-ink-50/[0.06] pointer-events-none absolute inset-x-0 bottom-[-0.12em] z-0 text-center text-[26vw] leading-none whitespace-nowrap select-none lg:text-[19vw]"
-      >
-        Onyx Armor
-      </p>
-
-      <div className="relative order-2 flex flex-col justify-start gap-6 px-5 pt-2 pb-16 sm:px-8 lg:order-1 lg:justify-end lg:px-12 lg:pt-32 lg:pb-24">
-        <div className="flex max-w-2xl flex-col gap-4 sm:gap-6">
-          <p className="eyebrow text-ink-300">{t('eyebrow')}</p>
-          <h1 id="hero-title" className="display text-4xl text-balance sm:text-6xl xl:text-7xl">
-            {t('title')}
-          </h1>
-          <p className="text-ink-300 max-w-xl text-base sm:text-lg">{t('body')}</p>
-          <div className="flex flex-wrap gap-3">
-            <Link href="/quote/" className={buttonVariants({ size: 'lg' })}>
-              {t('quote')}
-            </Link>
-            <Link href="/patrol/" className={buttonVariants({ variant: 'secondary', size: 'lg' })}>
-              {t('find')}
-              <ArrowRight aria-hidden="true" className="size-4" />
-            </Link>
-          </div>
-        </div>
-      </div>
-
-      <div className="relative order-1 h-[36svh] w-full sm:h-[48svh] lg:order-2 lg:h-auto">
+      <div className="absolute inset-0 -z-10">
         <Image
           src={photo.src}
           alt={pick(photo.alt, locale)}
@@ -66,11 +40,56 @@ export async function Hero({ locale }: { locale: Locale }) {
         <SpotlightIsland
           image={{ src: photo.src, sizes: PHOTO_SIZES, objectPosition: PHOTO_POSITION }}
         />
-        {/* Blend the photo into the onyx stage. */}
         <div
           aria-hidden="true"
-          className="from-ink-950 absolute inset-0 bg-gradient-to-t via-transparent to-transparent lg:bg-gradient-to-r"
+          className="absolute inset-0 bg-gradient-to-b from-black/70 via-transparent to-black/90"
         />
+      </div>
+
+      {/* Vonder: the brand as a giant wordmark (decorative; the logo link is in the header). */}
+      <p
+        aria-hidden="true"
+        className="display text-ink-50 pointer-events-none mt-16 px-3 text-center text-[17.5vw] leading-[0.82] tracking-[-0.02em] select-none"
+      >
+        Onyx Armor
+      </p>
+
+      {/* OTTO: technical labels in the corners. */}
+      <dl className="text-ink-300 pointer-events-none mt-4 hidden grid-cols-2 px-5 font-mono text-[0.7rem] tracking-widest uppercase sm:grid sm:px-8 lg:px-12">
+        <div>
+          <dt className="sr-only">{t('labelStandard')}</dt>
+          <dd>{t('cornerLeft')}</dd>
+        </div>
+        <div className="text-right">
+          <dt className="sr-only">{t('labelOrigin')}</dt>
+          <dd>{t('cornerRight')}</dd>
+        </div>
+      </dl>
+
+      <div className="mt-auto grid gap-6 px-5 pb-8 sm:px-8 lg:grid-cols-[1fr_auto] lg:items-end lg:px-12 lg:pb-12">
+        <div className="max-w-2xl space-y-3">
+          <p className="eyebrow text-ink-300">{t('eyebrow')}</p>
+          <h1 id="hero-title" className="display text-3xl text-balance sm:text-4xl lg:text-5xl">
+            {t('title')}
+          </h1>
+          <p className="text-ink-200 hidden max-w-xl sm:block">{t('body')}</p>
+        </div>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link href="/quote/" className={buttonVariants({ size: 'lg' })}>
+            {t('quote')}
+          </Link>
+          <Link href="/patrol/" className={buttonVariants({ variant: 'secondary', size: 'lg' })}>
+            {t('find')}
+            <ArrowRight aria-hidden="true" className="size-4" />
+          </Link>
+          <a
+            href="#manifesto"
+            className="text-ink-300 hover:text-ink-50 ml-2 hidden min-h-11 items-center gap-2 font-mono text-xs tracking-widest uppercase lg:inline-flex"
+          >
+            <ArrowDown aria-hidden="true" className="size-4 motion-safe:animate-bounce" />
+            {t('scroll')}
+          </a>
+        </div>
       </div>
     </section>
   );

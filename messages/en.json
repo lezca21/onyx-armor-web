@@ -89,6 +89,76 @@
     "title": "Body armor with NIJ-certified panels, custom-built in Miami.",
     "body": "Carriers and ballistic panels for patrol, concealable and fire / EMS duty — cut and sewn in our own factory, every panel verified on the NIJ Compliant Products List.",
     "find": "Find your vest",
+    "quote": "Request a quote",
+    "labelStandard": "Standard",
+    "labelOrigin": "Origin",
+    "cornerLeft": "01 — Panels listed on the NIJ 0101.06 CPL",
+    "cornerRight": "Miami, Florida — under the Onyx brand since 2010",
+    "scroll": "Scroll"
+  },
+  "Manifesto": {
+    "index": "01 / Who we are",
+    "text": "Every carrier is cut, sewn and checked in our own factory in Miami <factory></factory> built around soft armor panels listed by the NIJ <nij></nij> and fitted to the officer <fit></fit> who wears it every shift."
+  },
+  "Editorial": {
+    "index": "02 / Find your vest",
+    "title": "Built for the job you do.",
+    "count": "{count, plural, one {# model} other {# models}}",
+    "shop": "See {profession}"
+  },
+  "VestStage": {
+    "index": "03 / The Patrol carrier",
+    "title": "One carrier, built around you.",
+    "step": "Step {n} of {total}",
+    "protectionTitle": "Protection you can check",
+    "protectionBody": "The Patrol accepts Onyx soft armor panels listed on the NIJ 0101.06 Compliant Products List, in Level II and IIIA, with female-specific certified models.",
+    "fitTitle": "A fit guarantee, in writing",
+    "fitBody": "An adjustable internal cummerbund and a {days}-day fit guarantee. Panels carry a {panels}-month warranty, carriers {carriers} months.",
+    "colorTitle": "Your department’s colors",
+    "colorBody": "Available in {count} colors: {list}. Shown here in four of them.",
+    "colorPick": "Show this color",
+    "customTitle": "Made to your spec",
+    "customBody": "Front and back ID panels, hard-plate pockets and slick, MOLLE, half-MOLLE or laser-cut fronts — configured per department in Miami.",
+    "view": "View the Patrol",
     "quote": "Request a quote"
+  },
+  "Numbers": {
+    "index": "04 / In numbers",
+    "warrantyUnit": "months",
+    "warranty": "Ballistic panel warranty",
+    "fitUnit": "days",
+    "fit": "Fit guarantee",
+    "densityUnit": "lb/ft²",
+    "density": "PRO-AIR II panel areal density",
+    "factoryUnit": "Miami",
+    "factory": "Own factory since"
+  },
+  "Verify": {
+    "index": "05 / Verify it yourself",
+    "title": "Every NIJ claim links to the official list.",
+    "body": "Each panel below is listed on the NIJ Compliant Products List under 0101.06. Open the list and search the model or test ID.",
+    "model": "Model",
+    "level": "Level",
+    "testId": "NIJ test ID",
+    "open": "Open the CPL",
+    "next": "NIJ 0101.07 replaces 0101.06 level names: II becomes HG1, IIIA becomes HG2."
+  },
+  "Featured": {
+    "index": "06 / Start here",
+    "title": "The most requested models.",
+    "all": "All {profession}"
+  },
+  "Factory": {
+    "index": "07 / Made in Miami",
+    "title": "Cut, sewn and checked under one roof.",
+    "body": "Onyx Armor has made body armor under its own brand since {founded} and in its own Miami factory since {facility}, with automated cutting and an ISO 9001:2015 quality system certified since {iso}.",
+    "certifications": "Certifications"
+  },
+  "Closing": {
+    "index": "08 / Talk to us",
+    "cta": "Request a quote",
+    "body": "Tell us how many officers you equip and by when. A Miami advisor answers with sizes, colors and lead times.",
+    "call": "Call {phone}",
+    "naspo": "NASPO ValuePoint cooperative contract holder."
   }
 }
