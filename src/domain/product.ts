@@ -61,7 +61,8 @@ export type Carrier = z.infer<typeof Carrier>;
 export const BallisticPanel = ProductBase.extend({
   kind: z.literal('panel'),
   nij: NijClaim,
-  fit: z.enum(['male', 'female', 'unisex']),
+  /** As listed on the NIJ CPL; omitted when the listing does not state it. */
+  fit: z.enum(['male', 'female', 'neutral']).optional(),
   /** Areal density in lb/ft² from the datasheet. */
   arealDensityPsf: z.number().positive().optional(),
   sizes: z.array(z.string().min(1)).default([]),
