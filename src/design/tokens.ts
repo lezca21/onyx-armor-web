@@ -1,22 +1,24 @@
 /**
- * Design tokens — direction "B · Technical premium" (T2.0). Source of truth for values that code
+ * Design tokens — Onyx brand manual (navy, Titanium, Kevlar white, Impact red). Source of truth for values that code
  * needs (contrast tests, GSAP durations); src/app/globals.css mirrors the colors for Tailwind and
  * a unit test keeps both in sync.
  */
 export const colors = {
-  'ink-950': '#0b0b0c', // page background (onyx)
-  'ink-900': '#141416', // raised surface
-  'ink-800': '#1e1f22',
-  'ink-700': '#2a2c30', // borders on dark
-  'ink-600': '#3a3c40',
-  'ink-500': '#55585e', // decorative only (fails AA as text on dark)
-  'ink-300': '#a3a6ab', // secondary text on dark
-  'ink-200': '#c7c9cc',
-  'ink-50': '#f4f4f5', // primary text on dark
-  bone: '#f4f1ea', // light editorial surface (product cards)
-  accent: '#cc2027', // Onyx logo red: reserved for "Request a quote"
-  'accent-hover': '#a81a22',
-  'accent-text': '#ff4d57', // red text on dark backgrounds
+  'ink-950': '#001830', // page background (Ballistic navy, brand manual p. 10)
+  'ink-900': '#03203c', // raised surface
+  'ink-800': '#0a2a4a',
+  'ink-700': '#1c3a5e', // borders on dark
+  'ink-600': '#3d5675',
+  'ink-500': '#5d7491', // decorative only (fails AA as text on dark)
+  'ink-300': '#a4b0be', // secondary text on dark (Titanium)
+  'ink-200': '#cfd6de',
+  'ink-50': '#f8fafc', // primary text on dark (Kevlar white)
+  bone: '#eef1f5', // light editorial surface
+  accent: '#c82032', // brand red for filled buttons (white text 5.4:1)
+  'accent-hover': '#a51a29',
+  'accent-text': '#ff5c66', // red text on dark backgrounds
+  tactical: '#113559', // Táctico navy: panels and fills
+  impact: '#ec1d23', // Impact red: lines and large shapes only (white text is 4.2:1)
 } as const;
 
 export type ColorToken = keyof typeof colors;
@@ -32,6 +34,8 @@ export const TEXT_PAIRS: ReadonlyArray<{ fg: ColorToken; bg: ColorToken; min: nu
   { fg: 'accent-text', bg: 'ink-950', min: 4.5 },
   { fg: 'ink-950', bg: 'bone', min: 4.5 },
   { fg: 'ink-600', bg: 'bone', min: 4.5 },
+  { fg: 'ink-300', bg: 'tactical', min: 4.5 },
+  { fg: 'ink-50', bg: 'tactical', min: 4.5 },
 ];
 
 /** Motion tokens shared by CSS transitions and GSAP (seconds / GSAP ease names). */

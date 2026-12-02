@@ -1,29 +1,31 @@
 @import 'tailwindcss';
 
 /*
- * Design tokens — "B · Technical premium" (docs/decisions.md D15).
+ * Design tokens — Onyx brand manual (docs/decisions.md D20).
  * Colors mirror src/design/tokens.ts (kept in sync by tokens.test.ts).
- * Fonts are injected by next/font in the root layout as --font-barlow / --font-barlow-condensed.
+ * Fonts are injected by next/font in the root layout as --font-poppins / --font-bebas.
  */
 @theme {
-  --color-ink-950: #0b0b0c;
-  --color-ink-900: #141416;
-  --color-ink-800: #1e1f22;
-  --color-ink-700: #2a2c30;
-  --color-ink-600: #3a3c40;
-  --color-ink-500: #55585e;
-  --color-ink-300: #a3a6ab;
-  --color-ink-200: #c7c9cc;
-  --color-ink-50: #f4f4f5;
-  --color-bone: #f4f1ea;
-  --color-accent: #cc2027;
-  --color-accent-hover: #a81a22;
-  --color-accent-text: #ff4d57;
+  --color-ink-950: #001830;
+  --color-ink-900: #03203c;
+  --color-ink-800: #0a2a4a;
+  --color-ink-700: #1c3a5e;
+  --color-ink-600: #3d5675;
+  --color-ink-500: #5d7491;
+  --color-ink-300: #a4b0be;
+  --color-ink-200: #cfd6de;
+  --color-ink-50: #f8fafc;
+  --color-bone: #eef1f5;
+  --color-accent: #c82032;
+  --color-accent-hover: #a51a29;
+  --color-accent-text: #ff5c66;
+  --color-tactical: #113559;
+  --color-impact: #ec1d23;
 
-  --font-sans: var(--font-barlow), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-display: var(--font-barlow-condensed), 'Arial Narrow', system-ui, sans-serif;
+  --font-sans: var(--font-poppins), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-bebas), 'Arial Narrow', Impact, system-ui, sans-serif;
 
-  --radius-card: 1rem;
+  --radius-card: 0.5rem;
   --radius-pill: 999px;
 
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
@@ -35,6 +37,7 @@
 @layer base {
   html {
     color-scheme: dark;
+    font-synthesis-weight: none;
     -webkit-text-size-adjust: 100%;
   }
 
@@ -81,12 +84,13 @@ html.lenis body {
   overscroll-behavior: contain;
 }
 
+/* Bebas Neue ships one weight: never synthesise bold on it. */
 @utility display {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: -0.01em;
-  line-height: 0.95;
+  letter-spacing: 0.01em;
+  line-height: 0.9;
 }
 
 /* Below-the-fold sections: the browser skips their style, layout and paint until they near
@@ -102,11 +106,22 @@ html.lenis body {
   transform: scale(1.16);
 }
 
+/* Section label (brand manual mockups): a short Impact-red rule, then spaced caps. */
 @utility eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
   font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.28em;
   text-transform: uppercase;
+  &::before {
+    content: '';
+    flex: none;
+    width: 2.25rem;
+    height: 2px;
+    background: var(--color-impact);
+  }
 }
 
 /* ── View transitions (T3.7) ─────────────────────────────────────────────── */
@@ -155,5 +170,45 @@ html.lenis body {
   ::view-transition-group(*) {
     animation-duration: 0s !important;
     animation-delay: 0s !important;
+  }
+}
+
+/* Contact panel (F15): a navy curtain that drops from the top, and the content rising in. */
+@keyframes curtain-in {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes curtain-out {
+  from {
+    clip-path: inset(0 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 100% 0);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.4);
   }
 }

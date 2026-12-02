@@ -5,8 +5,9 @@ import { cn } from '@/lib/cn';
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 
 /**
- * Onyx emblem (official SVG) + wordmark set in the display face. Decorative inside a link.
- * `stacked` sets "ONYX" over a letter-spaced "ARMOR", like the official logo lockup.
+ * Onyx lockup from the brand manual (p. 6): white emblem, "ONYX" in Bebas Neue over a widely
+ * spaced "ARMOR". Decorative inside a link. `stacked` is the header/footer lockup; otherwise a
+ * single line.
  */
 export function BrandMark({
   className,
@@ -15,20 +16,23 @@ export function BrandMark({
   className?: string;
   stacked?: boolean;
 }) {
+  const emblem = (
+    <Image
+      src={`${basePath}/brand/onyx-emblem-white.svg`}
+      alt=""
+      width={stacked ? 34 : 26}
+      height={stacked ? 38 : 29}
+      loading="eager"
+      unoptimized
+    />
+  );
   if (stacked) {
     return (
       <span className={cn('inline-flex items-center gap-3', className)}>
-        <Image
-          src={`${basePath}/brand/onyx-emblem.svg`}
-          alt=""
-          width={35}
-          height={40}
-          loading="eager"
-          unoptimized
-        />
-        <span className="flex flex-col leading-none">
-          <span className="display text-[1.7rem] tracking-[0.08em]">Onyx</span>{' '}
-          <span className="font-display text-ink-200 mt-0.5 pl-[0.15em] text-[0.62rem] font-medium tracking-[0.62em] uppercase">
+        {emblem}
+        <span className="flex flex-col items-center leading-none">
+          <span className="display text-[1.95rem] tracking-[0.14em]">Onyx</span>{' '}
+          <span className="text-ink-200 -mt-0.5 pl-[0.5em] text-[0.55rem] font-normal tracking-[0.62em] uppercase">
             Armor
           </span>
         </span>
@@ -37,15 +41,8 @@ export function BrandMark({
   }
   return (
     <span className={cn('inline-flex items-center gap-2.5', className)}>
-      <Image
-        src={`${basePath}/brand/onyx-emblem.svg`}
-        alt=""
-        width={28}
-        height={32}
-        loading="eager"
-        unoptimized
-      />
-      <span className="display text-2xl leading-none tracking-wide">Onyx Armor</span>
+      {emblem}
+      <span className="display text-2xl leading-none tracking-[0.12em]">Onyx Armor</span>
     </span>
   );
 }

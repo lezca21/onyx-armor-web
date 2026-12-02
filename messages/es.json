@@ -41,7 +41,9 @@
     },
     "soon": "próximamente",
     "allProducts": "¿No sabes cuál elegir?",
-    "compareLevels": "Compara los niveles NIJ"
+    "compareLevels": "Compara los niveles NIJ",
+    "quoteList": "Lista de cotización",
+    "quoteListCount": "{count, plural, =0 {Lista de cotización, vacía} one {Lista de cotización, # producto} other {Lista de cotización, # productos}}"
   },
   "Professions": {
     "patrol": "Patrullaje",
@@ -292,28 +294,40 @@
     "guideSource": "Munición de prueba: NIJ Standard-0101.06. Densidad: fichas técnicas Onyx 2025."
   },
   "Contact": {
-    "eyebrow": "Contacto",
+    "eyebrow": "Contáctenos",
     "title": "Habla con Onyx en Miami.",
-    "lead": "Agencias, oficinas de compras y oficiales: llama, escribe o visita la fábrica.",
-    "call": "Llamar",
-    "write": "Escribir",
-    "visit": "Visita la fábrica",
-    "directions": "Abrir en mapas",
-    "formTitle": "Envía un mensaje (demo)",
-    "topic": "Tema",
-    "topics": {
-      "quote": "Cotización o compras",
-      "fit": "Tallas, ajuste o reajuste",
-      "warranty": "Garantía",
-      "other": "Otra cosa"
-    },
+    "lead": "Agencias, oficinas de compras y oficiales: escribe, llama o visita la fábrica.",
+    "open": "Contáctenos",
+    "close": "Cerrar contacto",
+    "formTitle": "Envíanos un mensaje",
+    "formNote": "Formulario de demostración: tu mensaje se revisa en este navegador y nunca se envía.",
     "name": "Nombre completo",
-    "email": "Email",
+    "email": "Correo electrónico",
+    "phone": "Número de teléfono",
     "message": "Mensaje",
-    "submit": "Enviar mensaje (demo)",
-    "done": "Mensaje de demostración listo. No se envió nada.",
-    "required": "Este campo es obligatorio.",
-    "emailError": "Escribe un email válido."
+    "submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "doneTitle": "Mensaje listo.",
+    "doneBody": "Es una demostración, así que no se envió nada. En el sitio real, el equipo de Onyx respondería a {email}.",
+    "again": "Escribir otro mensaje",
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "email": "Escribe un correo electrónico válido.",
+      "phone": "Escribe un número de teléfono válido.",
+      "message": "Cuéntanos un poco más (al menos 10 caracteres).",
+      "tooLong": "Usa menos de 2.000 caracteres."
+    },
+    "infoTitle": "Información de contacto",
+    "call": "Teléfono",
+    "whatsapp": "WhatsApp",
+    "write": "Correo",
+    "visit": "Dirección",
+    "directions": "Abrir en Google Maps",
+    "mapTitle": "Ubicación",
+    "mapPreview": "Fábrica y oficinas de Onyx Armor",
+    "showMap": "Ver Google Maps",
+    "mapNote": "Al cargar el mapa te conectas con Google, que puede poner sus propias cookies.",
+    "mapFrame": "Mapa: Onyx Armor, {address}"
   },
   "Nij": {
     "eyebrow": "Normas NIJ",
@@ -441,7 +455,8 @@
       "Este sitio es una propuesta de diseño, no el sitio oficial de Onyx Armor.",
       "Los formularios son demostraciones: lo que escribes se revisa en tu navegador y nunca se envía.",
       "Tu lista de cotización (productos, tallas, colores y cantidades) se guarda solo en el almacenamiento local de este navegador para que sobreviva a una recarga. Bórrala desde la página de cotización o los ajustes del navegador.",
-      "No hay analítica, publicidad ni cookies de seguimiento."
+      "No hay analítica, publicidad ni cookies de seguimiento.",
+      "El mapa de contacto carga Google Maps solo cuando pulsas “Ver Google Maps”; Google puede entonces poner sus propias cookies."
     ]
   },
   "Accessibility": {
@@ -484,5 +499,16 @@
     ],
     "source": "Resumen de los Términos y Condiciones publicados en onyxarmor.com, actualizados el 21 de enero de 2024. Prevalece el texto completo, y esta propuesta no vende nada.",
     "sourceLink": "Lee los términos completos en onyxarmor.com"
+  },
+  "AllProducts": {
+    "eyebrow": "Productos",
+    "title": "Todos los chalecos y paneles de Onyx.",
+    "lead": "Portadores para patrullaje, uso oculto y bomberos / EMS, y los paneles balísticos listados por el NIJ que van dentro. Filtra por categoría o abre cualquier producto.",
+    "filter": "Categoría",
+    "all": "Todos",
+    "panels": "Paneles balísticos",
+    "view": "Ver producto",
+    "accepts": "Acepta paneles {levels}",
+    "shown": "{count, plural, =0 {Ningún producto} one {# producto} other {# productos}}"
   }
 }
