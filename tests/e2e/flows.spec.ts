@@ -65,7 +65,7 @@ test.describe('core journey', () => {
     await page.getByRole('banner').getByRole('button', { name: 'Contact us' }).click();
     const panel = page.getByRole('dialog', { name: 'Talk to Onyx in Miami.' });
     await expect(panel).toBeVisible();
-    await expect(panel.getByRole('link', { name: /(800) 553-4473/ })).toHaveAttribute(
+    await expect(panel.getByRole('link', { name: /\(800\) 553-4473/ })).toHaveAttribute(
       'href',
       'tel:+18005534473',
     );

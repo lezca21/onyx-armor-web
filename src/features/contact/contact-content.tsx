@@ -11,7 +11,7 @@ import { LocationMap } from './location-map';
 function AreaLabel({ index }: { index: string }) {
   return (
     <p aria-hidden="true" className="flex items-center gap-3 font-mono text-xs tracking-[0.25em]">
-      <span className="text-impact">{index}</span>
+      <span className="text-accent-text">{index}</span>
       <span className="bg-ink-600 h-px w-10" />
     </p>
   );

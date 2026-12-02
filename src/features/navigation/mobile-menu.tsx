@@ -65,7 +65,7 @@ export function MobileMenu({
                 onClick={close}
                 className="flex min-h-11 items-baseline gap-3 py-1"
               >
-                <span className="text-impact font-mono text-xs">{p.index}</span>
+                <span className="text-accent-text font-mono text-xs">{p.index}</span>
                 <span className="display text-3xl">{p.label}</span>
               </Link>
             </li>
