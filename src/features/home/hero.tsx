@@ -72,6 +72,8 @@ export async function Hero({ company, levels }: { company: Company; levels: stri
                 >
                   {i === lines.length - 1 ? <span className="text-impact">{line}</span> : line}
                 </span>
+                {/* Keeps the words apart for screen readers and text copy. */}
+                {i < lines.length - 1 ? ' ' : null}
               </span>
             ))}
           </h1>
