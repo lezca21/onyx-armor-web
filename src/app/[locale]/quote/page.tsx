@@ -46,7 +46,11 @@ export default async function QuotePage({ params }: { params: Promise<{ locale: 
       <main id="main" tabIndex={-1} className="px-5 pt-28 pb-24 sm:px-8 lg:px-12 lg:pt-36">
         <div className="mb-14 max-w-4xl space-y-5">
           <p className="eyebrow text-ink-300 font-mono">{t('eyebrow')}</p>
-          <h1 className="display text-6xl sm:text-8xl lg:text-[9rem]">{t('title')}</h1>
+          {/* Two lines reserved on phones: where the fallback font is wider the title wraps until the
+              brand font loads, and the reserved height keeps the page from jumping (CLS). */}
+          <h1 className="display min-h-[2lh] text-6xl sm:min-h-0 sm:text-8xl lg:text-[9rem]">
+            {t('title')}
+          </h1>
           <p className="text-ink-200 max-w-2xl text-lg">{t('lead')}</p>
         </div>
         <QuoteView catalog={catalog} />
