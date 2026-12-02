@@ -74,7 +74,8 @@ export async function Hero({ locale }: { locale: Locale }) {
           </h1>
           <p className="text-ink-200 hidden max-w-xl sm:block">{t('body')}</p>
         </div>
-        <div className="flex flex-wrap items-center gap-3">
+        {/* One button per row on phones: the row never re-wraps when the display font swaps in (CLS). */}
+        <div className="flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center">
           <Link href="/quote/" className={buttonVariants({ size: 'lg' })}>
             {t('quote')}
             <ButtonArrow />

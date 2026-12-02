@@ -83,6 +83,14 @@ describe('DesktopNav', () => {
     const products = screen.getByRole('button', { name: 'Products' });
     expect(products).toHaveAttribute('data-active');
     expect(screen.getByRole('link', { name: 'About' })).not.toHaveAttribute('aria-current');
+    expect(screen.getByRole('link', { name: 'Warranty' })).toHaveAttribute(
+      'href',
+      '/support/#warranty',
+    );
+    expect(screen.getByRole('link', { name: 'Terms & conditions' })).toHaveAttribute(
+      'href',
+      '/terms/',
+    );
 
     fireEvent.click(products);
     expect(screen.getByRole('link', { name: /Fire \/ EMS/ })).toHaveAttribute('href', '/fire-ems/');

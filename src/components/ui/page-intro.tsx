@@ -63,8 +63,8 @@ export function InfoBlock({
       aria-labelledby={`${id}-title`}
       className={
         tone === 'light'
-          ? 'bg-bone text-ink-950 scroll-mt-16 px-5 py-20 sm:px-8 lg:px-12 lg:py-28'
-          : 'border-ink-700 scroll-mt-16 border-t px-5 py-20 sm:px-8 lg:px-12 lg:py-28'
+          ? 'bg-bone text-ink-950 scroll-mt-16 px-5 py-20 sm:px-8 lg:px-12 lg:py-28 xl:scroll-mt-24'
+          : 'border-ink-700 scroll-mt-16 border-t px-5 py-20 sm:px-8 lg:px-12 lg:py-28 xl:scroll-mt-24'
       }
     >
       <div className="grid gap-10 lg:grid-cols-[4fr_8fr]">

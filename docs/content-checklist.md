@@ -5,13 +5,13 @@ What each part of the site needs, where it comes from today and what is still to
 
 ## Global
 
-| Item                                                     | Status  | Source / note                                                                                   |
-| -------------------------------------------------------- | ------- | ----------------------------------------------------------------------------------------------- |
-| Name, address, phone, email                              | Ready   | Legacy site footer and contact data                                                             |
-| Social profiles (Facebook, Instagram, LinkedIn, YouTube) | Ready   | Legacy site links and embedded video                                                            |
-| Logo                                                     | Partial | Emblem available as SVG; the full logo with wordmark is only a PNG — a vector version is needed |
-| Brand guidelines (colors, typefaces)                     | Needed  | The legacy site uses a licensed typeface; the proposal uses open-license fonts                  |
-| Legal texts (privacy, terms)                             | Needed  | Legacy pages exist; current texts to be confirmed                                               |
+| Item                                                     | Status  | Source / note                                                                                    |
+| -------------------------------------------------------- | ------- | ------------------------------------------------------------------------------------------------ |
+| Name, address, phone, email                              | Ready   | Legacy site footer and contact data                                                              |
+| Social profiles (Facebook, Instagram, LinkedIn, YouTube) | Ready   | Legacy site links and embedded video                                                             |
+| Logo                                                     | Partial | Emblem available as SVG; the full logo with wordmark is only a PNG — a vector version is needed  |
+| Brand guidelines (colors, typefaces)                     | Needed  | The legacy site uses a licensed typeface; the proposal uses open-license fonts                   |
+| Legal texts (privacy, terms)                             | Partial | Terms summarised from onyxarmor.com (Jan 21, 2024) with a link to the full text; to be confirmed |
 
 ## Certifications
 

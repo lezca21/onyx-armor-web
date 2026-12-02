@@ -22,16 +22,16 @@ export function toNavProfessions(
 }
 
 /**
- * Desktop menu, in order (labels in messages Nav.links). `products` opens the dropdown with the
- * professions instead of linking to a page.
+ * Desktop menu, in the client's order (labels in messages Nav.links): Home · About · Products ·
+ * Warranty · Terms. `products` opens the dropdown with the professions instead of linking to a
+ * page; `match` is the page whose visit underlines the item.
  */
 export const MAIN_LINKS = [
-  { key: 'home', href: '/' },
-  { key: 'about', href: '/about/' },
-  { key: 'products', href: null },
-  { key: 'nij', href: '/nij/' },
-  { key: 'support', href: '/support/' },
-  { key: 'contact', href: '/contact/' },
+  { key: 'home', href: '/', match: '/' },
+  { key: 'about', href: '/about/', match: '/about/' },
+  { key: 'products', href: null, match: null },
+  { key: 'warranty', href: '/support/#warranty', match: '/support/' },
+  { key: 'terms', href: '/terms/', match: '/terms/' },
 ] as const;
 
 /** Information pages, in menu order (labels in messages Nav.links). */
@@ -45,6 +45,7 @@ export const SITE_LINKS = [
 
 /** Legal statements of the proposal (labels in messages Footer.legal). */
 export const LEGAL_LINKS = [
+  { key: 'terms', href: '/terms/' },
   { key: 'privacy', href: '/privacy/' },
   { key: 'accessibility', href: '/accessibility/' },
 ] as const;

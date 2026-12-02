@@ -27,7 +27,7 @@ export function BrandMark({
           unoptimized
         />
         <span className="flex flex-col leading-none">
-          <span className="display text-[1.7rem] tracking-[0.08em]">Onyx</span>
+          <span className="display text-[1.7rem] tracking-[0.08em]">Onyx</span>{' '}
           <span className="font-display text-ink-200 mt-0.5 pl-[0.15em] text-[0.62rem] font-medium tracking-[0.62em] uppercase">
             Armor
           </span>

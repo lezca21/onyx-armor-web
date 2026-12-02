@@ -48,7 +48,7 @@ production host (F14) as permanent (301) redirects. New paths use the English lo
 | `/about-us/`             | `/en/about/`             |
 | `/resources/`            | `/en/support/downloads/` |
 | `/warranty/`             | `/en/support/warranty/`  |
-| `/terms-and-conditions/` | `/en/legal/terms/`       |
+| `/terms-and-conditions/` | `/en/terms/`             |
 | `/privacy-policy/`       | `/en/legal/privacy/`     |
 | `/opt-out-preferences/`  | `/en/legal/privacy/`     |
 | `/hello-world/`          | `/en/`                   |

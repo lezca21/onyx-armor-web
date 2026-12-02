@@ -19,11 +19,9 @@ export function LanguageMenu() {
 
   return (
     <DropdownMenu.Root modal={false}>
-      <DropdownMenu.Trigger
-        aria-label={t('language', { current })}
-        className="font-display hover:bg-ink-50/10 data-[state=open]:bg-ink-50/10 inline-flex min-h-11 items-center gap-1 rounded-sm px-2.5 text-[1.15rem] font-medium tracking-wide uppercase"
-      >
-        {locale}
+      <DropdownMenu.Trigger className="font-display hover:bg-ink-50/10 data-[state=open]:bg-ink-50/10 inline-flex min-h-11 items-center gap-1 rounded-sm px-2.5 text-[1.15rem] font-medium tracking-wide uppercase">
+        <span aria-hidden="true">{locale}</span>
+        <span className="sr-only">{t('language', { current })}</span>
         <ChevronDown aria-hidden="true" className="size-4" />
       </DropdownMenu.Trigger>
       <DropdownMenu.Portal>

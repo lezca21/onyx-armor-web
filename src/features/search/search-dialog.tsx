@@ -62,9 +62,6 @@ export function SearchDialog({ entries }: { entries: SearchEntry[] }) {
         >
           <Search aria-hidden="true" className="size-5" />
           <span className="sr-only">{t('open')}</span>
-          <kbd aria-hidden="true" className="text-ink-300 hidden font-mono text-xs xl:inline">
-            {t('shortcut')}
-          </kbd>
         </button>
       }
     >

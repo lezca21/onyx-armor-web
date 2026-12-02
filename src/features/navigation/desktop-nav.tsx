@@ -18,8 +18,8 @@ const itemClass = cn(
 );
 
 /**
- * Desktop menu (xl and up), after the client's reference: Home · About · Products ▾ · NIJ ·
- * Support · Contact. Products opens a dropdown with the professions (photo, number, name).
+ * Desktop menu (xl and up), after the client's reference: Home · About · Products ▾ · Warranty ·
+ * Terms & conditions. Products opens a dropdown with the professions (photo, number, name).
  */
 export function DesktopNav({ professions }: { professions: NavProfession[] }) {
   const t = useTranslations('Nav');
@@ -35,9 +35,9 @@ export function DesktopNav({ professions }: { professions: NavProfession[] }) {
       delayDuration={80}
       className="hidden flex-1 justify-center xl:flex"
     >
-      <NavigationMenu.List className="flex items-center gap-9">
+      <NavigationMenu.List className="flex items-center gap-10">
         {MAIN_LINKS.map((link) =>
-          link.href === null ? (
+          link.href === null || link.match === null ? (
             <NavigationMenu.Item key={link.key} className="relative">
               <NavigationMenu.Trigger
                 className={cn(itemClass, 'group')}
@@ -125,10 +125,10 @@ export function DesktopNav({ professions }: { professions: NavProfession[] }) {
             </NavigationMenu.Item>
           ) : (
             <NavigationMenu.Item key={link.key}>
-              <NavigationMenu.Link asChild active={isActivePath(pathname, link.href)}>
+              <NavigationMenu.Link asChild active={isActivePath(pathname, link.match)}>
                 <Link
                   href={link.href}
-                  aria-current={isActivePath(pathname, link.href) ? 'page' : undefined}
+                  aria-current={isActivePath(pathname, link.match) ? 'page' : undefined}
                   className={itemClass}
                 >
                   {t(`links.${link.key}`)}

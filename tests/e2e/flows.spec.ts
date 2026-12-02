@@ -104,6 +104,7 @@ test.describe('core journey', () => {
       '/en/support/',
       '/en/privacy/',
       '/en/accessibility/',
+      '/en/terms/',
     ]) {
       await page.goto(url);
       const results = await new AxeBuilder({ page })
