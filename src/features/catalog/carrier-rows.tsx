@@ -69,7 +69,10 @@ export async function CarrierRows({ rows, locale }: { rows: CarrierRow[]; locale
                 className="display text-ink-950/10 absolute top-4 left-5 text-8xl before:content-[attr(data-index)] lg:top-8 lg:left-10 lg:text-[10rem]"
               />
             </div>
-            <div className="flex flex-col justify-center gap-6 px-5 py-12 sm:px-8 lg:px-16">
+            <div
+              data-reveal
+              className="flex flex-col justify-center gap-6 px-5 py-12 sm:px-8 lg:px-16"
+            >
               <p className="eyebrow text-ink-300 font-mono">
                 {tc('carrier')}
                 {carrier.catalogNumber ? ` · ${carrier.catalogNumber}` : ''}

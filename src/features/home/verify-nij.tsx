@@ -12,7 +12,14 @@ export interface VerifiedPanelRow {
  * 05 · Verify it yourself (benchmark: an agency must be able to check NIJ in one step). Lists
  * only verified panels, each with its model and NIJ test ID and a link to the official CPL.
  */
-export async function VerifyNij({ rows }: { rows: VerifiedPanelRow[] }) {
+export async function VerifyNij({
+  rows,
+  index,
+}: {
+  rows: VerifiedPanelRow[];
+  /** Overrides the section index label when the block is reused on another page. */
+  index?: string;
+}) {
   const t = await getTranslations('Verify');
   const cplUrl = rows[0]?.claim.cplUrl;
 
@@ -23,7 +30,7 @@ export async function VerifyNij({ rows }: { rows: VerifiedPanelRow[] }) {
     >
       <Container className="grid gap-12 lg:grid-cols-[5fr_7fr]">
         <div className="space-y-6">
-          <p className="eyebrow text-ink-300 font-mono">{t('index')}</p>
+          <p className="eyebrow text-ink-300 font-mono">{index ?? t('index')}</p>
           <h2 id="verify-title" className="display text-5xl sm:text-6xl">
             {t('title')}
           </h2>

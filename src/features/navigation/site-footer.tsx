@@ -7,7 +7,7 @@ import { telHref } from '@/domain/company';
 import { Link } from '@/i18n/navigation';
 import { getServices } from '@/infrastructure/container';
 import { BrandMark } from './brand-mark';
-import { toNavProfessions } from './nav-model';
+import { LEGAL_LINKS, SITE_LINKS, toNavProfessions } from './nav-model';
 
 const SOCIAL_LABEL: Record<(typeof company.socials)[number]['network'], string> = {
   facebook: 'Facebook',
@@ -20,12 +20,13 @@ const SOCIAL_LABEL: Record<(typeof company.socials)[number]['network'], string> 
 export async function SiteFooter() {
   const t = await getTranslations('Footer');
   const tp = await getTranslations('Professions');
+  const tn = await getTranslations('Nav');
   const professions = toNavProfessions(await getServices().catalog.listProfessions(), (p) => tp(p));
   const { address } = company;
 
   return (
     <footer className="bg-ink-900 border-ink-700 border-t">
-      <div className="mx-auto grid max-w-[1440px] gap-12 px-5 py-16 sm:px-8 md:grid-cols-2 lg:grid-cols-4 lg:px-12">
+      <div className="mx-auto grid max-w-[1440px] gap-12 px-5 py-16 sm:px-8 md:grid-cols-2 lg:grid-cols-5 lg:px-12">
         <div className="space-y-4">
           <BrandMark />
           <p className="text-ink-300 text-sm">{t('madeIn')}</p>
@@ -75,6 +76,29 @@ export async function SiteFooter() {
               </li>
             ))}
           </ol>
+        </nav>
+
+        <nav aria-label={t('company')}>
+          <h2 className="eyebrow text-ink-300 mb-4">{t('company')}</h2>
+          <ul className="space-y-2">
+            {SITE_LINKS.map((link) => (
+              <li key={link.key}>
+                <Link href={link.href} className="inline-flex min-h-11 items-center">
+                  {tn(`links.${link.key}`)}
+                </Link>
+              </li>
+            ))}
+            {LEGAL_LINKS.map((link) => (
+              <li key={link.key}>
+                <Link
+                  href={link.href}
+                  className="text-ink-300 inline-flex min-h-11 items-center text-sm"
+                >
+                  {t(`legal.${link.key}`)}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </nav>
 
         <div>

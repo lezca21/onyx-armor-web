@@ -19,7 +19,7 @@ function Photo({
 }) {
   const photo = image(id);
   return (
-    <div className={cn('bg-ink-200 relative overflow-hidden', className)}>
+    <div data-parallax className={cn('bg-ink-200 relative overflow-hidden', className)}>
       <Image
         src={photo.src}
         alt={pick(photo.alt, locale)}
@@ -35,7 +35,16 @@ function Photo({
  * 07 · The Miami factory as an editorial spread (Thebe Magugu): an asymmetric photo collage
  * with the confirmed company facts and the certification logos.
  */
-export async function Factory({ company, locale }: { company: Company; locale: Locale }) {
+export async function Factory({
+  company,
+  locale,
+  deferred = true,
+}: {
+  company: Company;
+  locale: Locale;
+  /** Skip layout until near the viewport (home); off where it sits near the top or is short. */
+  deferred?: boolean;
+}) {
   const t = await getTranslations('Factory');
   const fact = (id: string) => {
     const found = company.facts.find((f) => f.id === id && f.confirmed);
@@ -45,7 +54,7 @@ export async function Factory({ company, locale }: { company: Company; locale: L
   return (
     <section
       aria-labelledby="factory-title"
-      className="deferred-section bg-bone text-ink-950 py-20 sm:py-32"
+      className={cn(deferred && 'deferred-section', 'bg-bone text-ink-950 py-20 sm:py-32')}
     >
       <div className="grid gap-4 px-5 sm:px-8 lg:grid-cols-12 lg:gap-6 lg:px-12">
         <Photo
@@ -105,7 +114,7 @@ export async function Factory({ company, locale }: { company: Company; locale: L
               </>
             );
             return (
-              <li key={cert.id} className="border-ink-950/15 border-b py-6 pr-4">
+              <li key={cert.id} data-reveal className="border-ink-950/15 border-b py-6 pr-4">
                 {cert.href ? (
                   <a
                     href={cert.href}

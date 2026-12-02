@@ -28,7 +28,7 @@ export async function Featured({ products, locale }: { products: Product[]; loca
         </div>
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {products.map((product) => (
-            <li key={product.slug}>
+            <li key={product.slug} data-reveal>
               <ProductCard
                 className="h-full"
                 product={toSummary(product)}

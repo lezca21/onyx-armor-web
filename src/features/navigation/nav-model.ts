@@ -18,3 +18,18 @@ export function toNavProfessions(
     index: String(i + 1).padStart(2, '0'),
   }));
 }
+
+/** Information pages, in menu order (labels in messages Nav.links). */
+export const SITE_LINKS = [
+  { key: 'agencies', href: '/agencies/' },
+  { key: 'nij', href: '/nij/' },
+  { key: 'support', href: '/support/' },
+  { key: 'about', href: '/about/' },
+  { key: 'contact', href: '/contact/' },
+] as const;
+
+/** Legal statements of the proposal (labels in messages Footer.legal). */
+export const LEGAL_LINKS = [
+  { key: 'privacy', href: '/privacy/' },
+  { key: 'accessibility', href: '/accessibility/' },
+] as const;

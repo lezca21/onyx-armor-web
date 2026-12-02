@@ -8,6 +8,7 @@ import { SiteFooter } from '@/features/navigation/site-footer';
 import { SiteHeader } from '@/features/navigation/site-header';
 import { QuoteStoreHydrator } from '@/features/quote/quote-store-hydrator';
 import { MotionProvider } from '@/lib/motion/motion-provider';
+import { PageMotion } from '@/lib/motion/page-motion';
 import { fontVariables } from '../fonts';
 
 /** Only published locales are generated; anything else is a static 404. */
@@ -55,6 +56,7 @@ export default async function LocaleLayout({ children, params }: Props) {
             <SiteHeader />
             {children}
             <SiteFooter />
+            <PageMotion />
           </MotionProvider>
         </NextIntlClientProvider>
       </body>

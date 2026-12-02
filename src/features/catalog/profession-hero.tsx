@@ -34,6 +34,7 @@ export async function ProfessionHero({
 
   return (
     <section
+      data-parallax
       aria-labelledby="profession-title"
       className="relative isolate min-h-[78svh] overflow-hidden bg-black lg:min-h-[92svh]"
     >

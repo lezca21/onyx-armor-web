@@ -53,7 +53,11 @@ export async function Numbers({
         </h2>
         <dl className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((item) => (
-            <div key={item.label} className="border-ink-50/20 flex flex-col gap-3 border-t pt-6">
+            <div
+              key={item.label}
+              data-reveal
+              className="border-ink-50/20 flex flex-col gap-3 border-t pt-6"
+            >
               <dt className="text-ink-300 order-2 text-sm">{item.label}</dt>
               <dd className="order-1 flex items-baseline gap-2">
                 <span className="display text-[5.5rem] leading-none sm:text-[7rem]">
