@@ -7,7 +7,7 @@ It is a static site published on GitHub Pages. If Onyx approves it, it moves to 
 with a server (see `docs/production-handoff.md`, phase F14).
 
 Goal: an agency buyer verifies NIJ certification, finds the right model and requests a quote in
-**3 clicks or fewer**, on a site that feels premium (editorial layouts, a flashlight hero, the vest
+**3 clicks or fewer**, on a site that feels premium (editorial layouts, a 3D vest hero, the vest
 kept on one side of the page while scrolling).
 
 ## Non-negotiable content rules
@@ -24,7 +24,7 @@ kept on one side of the page while scrolling).
 ## Stack
 
 Next.js 16 (App Router, `output: 'export'`) · React 19 · TypeScript 6 strict · Tailwind 4 ·
-GSAP 3 + @gsap/react + Lenis · three.js (hero shader only) · next-intl · Zustand · React Hook Form +
+GSAP 3 + @gsap/react + Lenis · three.js (3D vest, loaded lazily) · next-intl · Zustand · React Hook Form +
 Zod · Radix UI · Vitest + Testing Library · Playwright + axe · Lighthouse CI. Node 24 (`.nvmrc`).
 
 ## Architecture (SOLID)
@@ -58,4 +58,4 @@ WebGL rules live in `.claude/skills/webgl-onyx`.
 
 - `npm run dev` — dev server · `npm run build` — static export to `out/`
 - `npm run check` — typecheck + lint + unit tests · `npm run test:e2e` — Playwright on the export
-- Play-test overrides: `?motion=reduce`, `?spotlight=css|webgl`.
+- Play-test overrides: `?motion=reduce`, `?vest=poster|webgl` (3D vest renderer).

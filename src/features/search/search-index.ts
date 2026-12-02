@@ -10,7 +10,7 @@ const PAGE_TEXT: Record<(typeof SITE_LINKS)[number]['key'], string> = {
   agencies: 'Agencies.lead',
   nij: 'Nij.lead',
   support: 'Support.lead',
-  about: 'About.lead',
+  about: 'About.searchText',
   contact: 'Contact.lead',
 };
 

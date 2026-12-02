@@ -185,15 +185,16 @@
     "nothingSent": "Design proposal: nothing was sent. In the live site this request goes to the Onyx sales team."
   },
   "Hero": {
-    "eyebrow": "NIJ 0101.06 certified panels · Made in Miami",
-    "title": "Body armor with NIJ-certified panels, custom-built in Miami.",
-    "body": "Carriers and ballistic panels for patrol, concealable and fire / EMS duty — cut and sewn in our own factory, every panel verified on the NIJ Compliant Products List.",
-    "find": "Find your vest",
+    "eyebrow": "Body armor · Made in Miami, Florida",
+    "titleLines": ["Our business", "is saving", "lives."],
+    "body": "Onyx Armor designs, manufactures and distributes armor systems: carriers for patrol, concealable and fire / EMS duty, with ballistic panels listed on the NIJ Compliant Products List.",
+    "products": "View products",
     "quote": "Request a quote",
-    "labelStandard": "Standard",
-    "labelOrigin": "Origin",
-    "cornerLeft": "01 — Panels listed on the NIJ 0101.06 CPL",
-    "cornerRight": "Miami, Florida — under the Onyx brand since 2010",
+    "factLevels": "NIJ 0101.06 panels",
+    "factOrigin": "Made in the USA",
+    "factIso": "Certified quality",
+    "modelNote": "Illustrative 3D model",
+    "posterAlt": "Onyx body armor carrier in navy, three-quarter view",
     "scroll": "Scroll"
   },
   "Manifesto": {
@@ -360,18 +361,10 @@
     "scopeSource": "Source: Onyx Armor limited warranty."
   },
   "About": {
-    "eyebrow": "About Onyx Armor",
-    "title": "Made in Miami, under one roof.",
-    "lead": "Onyx Protective Group, Inc. designs and manufactures body armor for law enforcement, fire and EMS in its own factory in Miami, Florida.",
-    "timelineIndex": "01 / Milestones",
-    "timeline": {
-      "founded": "Body armor under the Onyx brand",
-      "facility": "Own factory in Miami",
-      "iso": "ISO 9001:2015 quality system, certificate SC-CER673353"
-    },
-    "processIndex": "02 / The factory",
-    "processTitle": "Cut, sewn and checked here.",
-    "processBody": "Automated cutting tables, sewing and final checks happen in the same Miami building, so every carrier can be built to a department’s specification."
+    "eyebrow": "About us",
+    "figuresNote": "Figures as published by Onyx Armor.",
+    "source": "Text and figures from Onyx Armor’s About page (updated {date}):",
+    "searchText": "Onyx Armor story, Miami facility, lives protected, global offices, countries covered."
   },
   "Agencies": {
     "eyebrow": "For agencies",
@@ -510,5 +503,67 @@
     "view": "View product",
     "accepts": "Accepts {levels} panels",
     "shown": "{count, plural, =0 {No products} one {# product shown} other {# products shown}}"
+  },
+  "Warranty": {
+    "eyebrow": "Warranty",
+    "title": "What protects you, and how it is covered.",
+    "lead": "Scroll to build an Onyx carrier part by part, then read the warranty terms as Onyx publishes them.",
+    "assemblyEyebrow": "Inside the vest",
+    "assemblyTitle": "Built part by part.",
+    "hint": "Keep scrolling: the vest assembles as you go.",
+    "modelNote": "Illustrative 3D model · features from the Patrol datasheet",
+    "posterAlt": "Onyx body armor carrier in navy, fully assembled",
+    "panelListed": "Listed on the NIJ Compliant Products List",
+    "parts": {
+      "back-shell": "Back carrier shell",
+      "back-panel": "Back ballistic panel",
+      "front-panel": "Front ballistic panel",
+      "front-shell": "Front carrier shell",
+      "shoulders": "Shoulders and drag handle",
+      "side-straps": "Cummerbund",
+      "molle": "MOLLE configurations",
+      "details": "Pockets and ID panels"
+    },
+    "termsEyebrow": "Warranty terms",
+    "termsTitle": "Covered by Onyx.",
+    "months": "months",
+    "days": "days",
+    "panelsTitle": "Ballistic panels",
+    "carriersTitle": "Outer carriers",
+    "fitTitle": "Fit guarantee",
+    "registerEyebrow": "Register your vest",
+    "registerTitle": "Register within {days} days.",
+    "registerLead": "Onyx asks officers to register their vest within {days} days of purchase to process the warranty. These are the fields of the official form.",
+    "registerSubmit": "Register vest",
+    "registerNote": "Demo form: checked in this browser, never sent.",
+    "registerDone": "Registration ready. Nothing was sent (demo).",
+    "registerAgain": "Register another vest",
+    "fields": {
+      "officer": "Officer name",
+      "agency": "Department / agency",
+      "email": "Email",
+      "address": "Address",
+      "city": "City",
+      "state": "State",
+      "zip": "ZIP code",
+      "phone": "Phone number",
+      "model": "Model number",
+      "serial": "Serial number",
+      "purchased": "Date of purchase",
+      "place": "Place of purchase"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "zip": "Enter a 5-digit ZIP code.",
+      "date": "Enter the date of purchase.",
+      "future": "The date of purchase cannot be in the future.",
+      "late": "Registration must be done within {days} days of purchase."
+    },
+    "relatedTerms": "Returns and refunds: terms & conditions",
+    "relatedSupport": "Sizing, fit and care: support",
+    "searchText": "Warranty, months, ballistic panels, carriers, fit guarantee, register your vest.",
+    "source": "Warranty terms from the Onyx Armor limited warranty (2021) and onyxarmor.com/warranty. Part features from the Patrol datasheet and the NIJ-listed PRO-AIR panels."
   }
 }

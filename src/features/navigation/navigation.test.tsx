@@ -78,10 +78,7 @@ describe('DesktopNav', () => {
     expect(products).toHaveAttribute('href', '/products/');
     expect(products).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('link', { name: 'About' })).not.toHaveAttribute('aria-current');
-    expect(screen.getByRole('link', { name: 'Warranty' })).toHaveAttribute(
-      'href',
-      '/support/#warranty',
-    );
+    expect(screen.getByRole('link', { name: 'Warranty' })).toHaveAttribute('href', '/warranty/');
     expect(screen.getByRole('link', { name: 'Terms & conditions' })).toHaveAttribute(
       'href',
       '/terms/',

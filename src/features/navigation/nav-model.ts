@@ -30,7 +30,7 @@ export const MAIN_LINKS = [
   { key: 'home', href: '/', match: '/' },
   { key: 'about', href: '/about/', match: '/about/' },
   { key: 'products', href: '/products/', match: '/products/' },
-  { key: 'warranty', href: '/support/#warranty', match: '/support/' },
+  { key: 'warranty', href: '/warranty/', match: '/warranty/' },
   { key: 'terms', href: '/terms/', match: '/terms/' },
 ] as const;
 
