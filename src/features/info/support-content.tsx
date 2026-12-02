@@ -67,7 +67,7 @@ export async function SupportContent({
               <li key={s.id}>
                 <a
                   href={`#${s.id}`}
-                  className="border-ink-50/40 hover:border-ink-50 inline-flex min-h-11 items-center rounded-full border px-4 text-sm font-semibold"
+                  className="border-ink-50/40 hover:border-ink-50 inline-flex min-h-11 items-center rounded-sm border px-4 text-sm font-semibold"
                 >
                   {s.label}
                 </a>

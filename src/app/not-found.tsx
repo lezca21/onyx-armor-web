@@ -17,7 +17,7 @@ export default function NotFound() {
         </p>
         <a
           href={`${basePath}/${routing.defaultLocale}/`}
-          className="border-ink-50/40 rounded-full border px-5 py-2.5 text-sm font-semibold"
+          className="border-ink-50/40 rounded-sm border px-5 py-2.5 text-sm font-semibold"
         >
           Go to the home page
         </a>

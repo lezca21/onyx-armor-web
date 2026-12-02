@@ -1,6 +1,5 @@
-import { ArrowRight } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
-import { buttonVariants } from '@/components/ui/button';
+import { ButtonArrow, buttonVariants } from '@/components/ui/button';
 import { PageIntro } from '@/components/ui/page-intro';
 import { image } from '@/content/images';
 import type { Company } from '@/domain/company';
@@ -25,10 +24,10 @@ export async function AgenciesContent({ company, locale }: { company: Company; l
         <div className="flex flex-wrap gap-3 pt-2">
           <Link href="/quote/" className={buttonVariants({ size: 'lg' })}>
             {t('cta')}
+            <ButtonArrow />
           </Link>
           <Link href="/contact/" className={buttonVariants({ variant: 'secondary', size: 'lg' })}>
             {t('contact')}
-            <ArrowRight aria-hidden="true" className="size-4" />
           </Link>
         </div>
       </PageIntro>

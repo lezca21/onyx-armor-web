@@ -1,6 +1,5 @@
-import { ArrowRight } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
-import { buttonVariants } from '@/components/ui/button';
+import { ButtonArrow, buttonVariants } from '@/components/ui/button';
 import { image } from '@/content/images';
 import type { Company } from '@/domain/company';
 import type { Locale } from '@/domain/localized';
@@ -107,16 +106,16 @@ export async function VestStage({
           <div className="flex flex-wrap gap-3 pt-2">
             <Link href="/quote/" className={buttonVariants({ size: 'lg' })}>
               {t('quote')}
+              <ButtonArrow />
             </Link>
             <Link
               href={`/products/${carrier.slug}/`}
               className={cn(
                 buttonVariants({ variant: 'secondary', size: 'lg' }),
-                'border-ink-950/40 text-ink-950 hover:border-ink-950',
+                'border-ink-950 text-ink-950 hover:bg-ink-950 hover:text-ink-50',
               )}
             >
               {t('view')}
-              <ArrowRight aria-hidden="true" className="size-4" />
             </Link>
           </div>
         }

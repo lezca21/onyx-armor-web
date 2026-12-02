@@ -1,7 +1,7 @@
 import Image from 'next/image';
-import { ArrowDown, ArrowRight } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
-import { buttonVariants } from '@/components/ui/button';
+import { ButtonArrow, buttonVariants } from '@/components/ui/button';
 import { image } from '@/content/images';
 import type { Locale } from '@/domain/localized';
 import { pick } from '@/domain/localized';
@@ -77,10 +77,10 @@ export async function Hero({ locale }: { locale: Locale }) {
         <div className="flex flex-wrap items-center gap-3">
           <Link href="/quote/" className={buttonVariants({ size: 'lg' })}>
             {t('quote')}
+            <ButtonArrow />
           </Link>
           <Link href="/patrol/" className={buttonVariants({ variant: 'secondary', size: 'lg' })}>
             {t('find')}
-            <ArrowRight aria-hidden="true" className="size-4" />
           </Link>
           <a
             href="#manifesto"

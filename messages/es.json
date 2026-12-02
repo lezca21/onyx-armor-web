@@ -23,13 +23,23 @@
     "quoteItems": "{count, plural, =0 {Tu lista de cotización está vacía} one {# producto en tu lista de cotización} other {# productos en tu lista de cotización}}",
     "call": "Llamar al {phone}",
     "links": {
+      "home": "Inicio",
+      "products": "Productos",
       "nij": "Normas NIJ",
       "about": "Nosotros",
       "agencies": "Para agencias",
       "support": "Soporte",
       "contact": "Contacto"
     },
-    "more": "Más"
+    "more": "Más",
+    "language": "Idioma: {current}",
+    "languages": {
+      "en": "English",
+      "es": "Español"
+    },
+    "soon": "próximamente",
+    "allProducts": "¿No sabes cuál elegir?",
+    "compareLevels": "Compara los niveles NIJ"
   },
   "Professions": {
     "patrol": "Patrullaje",

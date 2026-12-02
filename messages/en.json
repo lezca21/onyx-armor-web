@@ -23,13 +23,23 @@
     "quoteItems": "{count, plural, =0 {Your quote list is empty} one {# item in your quote list} other {# items in your quote list}}",
     "call": "Call {phone}",
     "links": {
+      "home": "Home",
+      "products": "Products",
       "nij": "NIJ standards",
       "about": "About",
       "agencies": "For agencies",
       "support": "Support",
       "contact": "Contact"
     },
-    "more": "More"
+    "more": "More",
+    "language": "Language: {current}",
+    "languages": {
+      "en": "English",
+      "es": "Español"
+    },
+    "soon": "coming soon",
+    "allProducts": "Not sure which one?",
+    "compareLevels": "Compare NIJ levels"
   },
   "Professions": {
     "patrol": "Patrol",

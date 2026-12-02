@@ -1,6 +1,7 @@
 import { ArrowUpRight, FileDown, Phone } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
 import type { ReactNode } from 'react';
+import { buttonVariants } from '@/components/ui/button';
 import { Breadcrumbs } from '@/components/ui/breadcrumbs';
 import { Accordion } from '@/components/ui/disclosure';
 import { NijBadge } from '@/components/ui/nij-badge';
@@ -192,7 +193,7 @@ export async function ProductDetail({
               <AddToQuoteButton slug={product.slug} name={product.name} size="lg" />
               <a
                 href={`tel:${company.phone.e164}`}
-                className="border-ink-50/40 hover:border-ink-50 inline-flex min-h-11 items-center gap-2 rounded-full border px-7 py-3.5 font-semibold"
+                className={buttonVariants({ variant: 'secondary', size: 'lg' })}
               >
                 <Phone aria-hidden="true" className="size-4" />
                 {t('advisor')}
