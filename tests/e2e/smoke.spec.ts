@@ -60,3 +60,13 @@ test.describe('smoke', () => {
     expect(results.violations).toEqual([]);
   });
 });
+
+test('every image on the home page loads', async ({ page }) => {
+  await page.goto('/en/');
+  const broken = await page.evaluate(() =>
+    Array.from(document.images)
+      .filter((img) => img.loading !== 'lazy' && img.complete && img.naturalWidth === 0)
+      .map((img) => img.src),
+  );
+  expect(broken).toEqual([]);
+});
