@@ -193,5 +193,37 @@
     "body": "Cuéntanos cuántos oficiales equipas y para cuándo. Un asesor en Miami responde con tallas, colores y plazos.",
     "call": "Llama al {phone}",
     "naspo": "Titular de contrato cooperativo NASPO ValuePoint."
+  },
+  "Profession": {
+    "index": "{n} / {total} — {count, plural, one {# portador} other {# portadores}}",
+    "lead": {
+      "patrol": "Portadores externos y tipo uniforme para el patrullaje diario, hechos según la especificación de cada departamento.",
+      "concealable": "Chalecos de bajo perfil que se usan bajo la camisa del uniforme, todo el día.",
+      "fire-ems": "Portadores para bomberos y paramédicos, con espacio para el equipo de cada llamado.",
+      "tactical": "Portaplacas para equipos tácticos.",
+      "k9": "Chalecos de protección para perros policía."
+    },
+    "others": "Otras profesiones",
+    "view": "Ver {name}",
+    "featuresTitle": "Lo esencial",
+    "finderIndex": "Elige tu panel",
+    "finderTitle": "Cada portador lleva un panel Onyx listado por el NIJ.",
+    "finderBody": "Elige el nivel y el ajuste. Cada panel enlaza a su listado NIJ.",
+    "level": "Nivel NIJ",
+    "fit": "Ajuste",
+    "all": "Todos",
+    "fitMale": "Estándar",
+    "fitFemale": "Femenino",
+    "results": "{count, plural, =0 {Ningún panel coincide} one {# panel} other {# paneles}}",
+    "clear": "Quitar filtros",
+    "density": "{value} lb/ft²",
+    "guideIndex": "¿Qué nivel necesito?",
+    "guideTitle": "¿Nivel II o Nivel IIIA?",
+    "guideBody": "Ambos son niveles de blindaje blando de la NIJ 0101.06. El IIIA se prueba contra munición de arma corta más potente; el II es más liviano. Decide la política de tu agencia.",
+    "guideTested": "Probado contra (NIJ 0101.06)",
+    "guideII": "9 mm FMJ RN y .357 Magnum JSP",
+    "guideIIIA": ".357 SIG FMJ FN y .44 Magnum SJHP",
+    "guideLightest": "Panel Onyx más liviano",
+    "guideSource": "Munición de prueba: NIJ Standard-0101.06. Densidad: fichas técnicas Onyx 2025."
   }
 }

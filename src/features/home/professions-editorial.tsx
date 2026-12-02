@@ -5,17 +5,9 @@ import type { Locale } from '@/domain/localized';
 import { pick } from '@/domain/localized';
 import type { Product, Profession } from '@/domain/product';
 import { image } from '@/content/images';
+import { PROFESSION_PHOTO } from '@/content/profession-photos';
 import { Link } from '@/i18n/navigation';
 import { cn } from '@/lib/cn';
-
-/** Campaign photo per profession (Onyx photos; concealable uses a fitting shot). */
-const PHOTO: Record<Profession, string> = {
-  patrol: 'professions/patrol',
-  concealable: 'editorial/model-07',
-  'fire-ems': 'professions/fire-ems',
-  tactical: 'professions/tactical',
-  k9: 'professions/k9',
-};
 
 export interface ProfessionBlock {
   profession: Profession;
@@ -46,7 +38,7 @@ export async function ProfessionsEditorial({
       </div>
       <ul className="grid gap-1 md:grid-cols-2">
         {blocks.map(({ profession, products }, index) => {
-          const photo = image(PHOTO[profession]);
+          const photo = image(PROFESSION_PHOTO[profession]);
           const first = index === 0;
           return (
             <li key={profession} className={cn(first && 'md:col-span-2')}>
