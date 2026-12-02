@@ -1,13 +1,20 @@
+import { ArrowUpRight } from 'lucide-react';
 import { getTranslations } from 'next-intl/server';
 import { PageIntro } from '@/components/ui/page-intro';
 import type { Company } from '@/domain/company';
 
-/** Privacy and accessibility statements of the proposal (T11.5): a title and numbered points. */
+/** Official terms on the current Onyx site, summarised on the Terms page. */
+export const OFFICIAL_TERMS_URL = 'https://onyxarmor.com/terms-and-conditions/';
+
+/**
+ * Legal statements (T11.5): a title and numbered points. Privacy and accessibility describe the
+ * proposal; Terms summarises Onyx's published terms and links to the full text (the source).
+ */
 export async function StatementContent({
   namespace,
   company,
 }: {
-  namespace: 'Privacy' | 'Accessibility';
+  namespace: 'Privacy' | 'Accessibility' | 'Terms';
   company: Company;
 }) {
   const t = await getTranslations(namespace);
@@ -15,6 +22,10 @@ export async function StatementContent({
   const contact =
     namespace === 'Accessibility'
       ? (await getTranslations('Accessibility'))('contact', { email: company.email })
+      : undefined;
+  const source =
+    namespace === 'Terms'
+      ? { text: t('source'), link: t('sourceLink'), href: OFFICIAL_TERMS_URL }
       : undefined;
 
   return (
@@ -32,6 +43,19 @@ export async function StatementContent({
           ))}
         </ol>
         {contact ? <p className="text-ink-200 mt-10 text-lg">{contact}</p> : null}
+        {source ? (
+          <div className="mt-10 max-w-4xl space-y-3">
+            <p className="text-ink-300">{source.text}</p>
+            <a
+              href={source.href}
+              rel="noopener"
+              className="hover:text-accent-text inline-flex min-h-11 items-center gap-1.5 font-semibold underline underline-offset-4"
+            >
+              {source.link}
+              <ArrowUpRight aria-hidden="true" className="size-4" />
+            </a>
+          </div>
+        ) : null}
       </section>
     </>
   );

@@ -23,13 +23,25 @@
     "quoteItems": "{count, plural, =0 {Tu lista de cotización está vacía} one {# producto en tu lista de cotización} other {# productos en tu lista de cotización}}",
     "call": "Llamar al {phone}",
     "links": {
+      "home": "Inicio",
+      "products": "Productos",
       "nij": "Normas NIJ",
       "about": "Nosotros",
       "agencies": "Para agencias",
       "support": "Soporte",
-      "contact": "Contacto"
+      "contact": "Contacto",
+      "warranty": "Garantía",
+      "terms": "Términos y condiciones"
     },
-    "more": "Más"
+    "more": "Más",
+    "language": "Idioma: {current}",
+    "languages": {
+      "en": "English",
+      "es": "Español"
+    },
+    "soon": "próximamente",
+    "allProducts": "¿No sabes cuál elegir?",
+    "compareLevels": "Compara los niveles NIJ"
   },
   "Professions": {
     "patrol": "Patrullaje",
@@ -51,7 +63,8 @@
     "company": "Empresa",
     "legal": {
       "privacy": "Privacidad",
-      "accessibility": "Accesibilidad"
+      "accessibility": "Accesibilidad",
+      "terms": "Términos y condiciones"
     }
   },
   "A11y": {
@@ -456,5 +469,20 @@
       "page": "Página",
       "profession": "Profesión"
     }
+  },
+  "Terms": {
+    "eyebrow": "Términos y condiciones",
+    "title": "Los términos de venta de Onyx Armor, en resumen.",
+    "items": [
+      "Los términos cubren el sitio web de Onyx Armor y los productos comprados a través de él. Un contrato aparte con Onyx, como el de una agencia, tiene prioridad.",
+      "Puedes desistir de una compra dentro de los 30 días siguientes a recibir los productos, sin dar motivos, por carta o correo electrónico.",
+      "Onyx reembolsa lo pagado, incluido el envío estándar, dentro de los 14 días siguientes a tu aviso, con el mismo medio de pago y sin cargos. Devuelve los productos dentro de 14 días; Onyx cubre el costo de la devolución.",
+      "El contenido del sitio pertenece a Onyx Armor o a sus licenciantes y no se puede copiar ni revender sin permiso escrito.",
+      "Los productos solo se pueden comprar donde sea legal, y su uso debe cumplir las leyes de exportación de EE. UU.",
+      "La responsabilidad por el sitio y los productos vendidos a través de él se limita a 50 dólares, salvo que otro contrato diga lo contrario.",
+      "Los términos se rigen por las leyes de EE. UU. y están redactados en inglés."
+    ],
+    "source": "Resumen de los Términos y Condiciones publicados en onyxarmor.com, actualizados el 21 de enero de 2024. Prevalece el texto completo, y esta propuesta no vende nada.",
+    "sourceLink": "Lee los términos completos en onyxarmor.com"
   }
 }

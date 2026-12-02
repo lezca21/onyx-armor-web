@@ -58,13 +58,10 @@ export function SearchDialog({ entries }: { entries: SearchEntry[] }) {
       trigger={
         <button
           type="button"
-          className="hover:bg-ink-50/10 inline-flex min-h-11 items-center gap-2 rounded-full px-3 text-sm font-semibold"
+          className="hover:bg-ink-50/10 inline-flex min-h-11 items-center gap-2 rounded-sm px-3 text-sm font-semibold"
         >
           <Search aria-hidden="true" className="size-5" />
           <span className="sr-only">{t('open')}</span>
-          <kbd aria-hidden="true" className="text-ink-300 hidden font-mono text-xs xl:inline">
-            {t('shortcut')}
-          </kbd>
         </button>
       }
     >

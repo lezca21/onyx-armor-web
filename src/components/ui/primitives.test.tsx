@@ -30,7 +30,7 @@ describe('Button', () => {
     );
     const link = screen.getByRole('link', { name: 'Find your vest' });
     expect(link).toHaveAttribute('href', '/en/products/');
-    expect(link.className).toContain('rounded-full');
+    expect(link.className).toContain('rounded-sm');
   });
 });
 

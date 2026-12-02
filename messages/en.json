@@ -23,13 +23,25 @@
     "quoteItems": "{count, plural, =0 {Your quote list is empty} one {# item in your quote list} other {# items in your quote list}}",
     "call": "Call {phone}",
     "links": {
+      "home": "Home",
+      "products": "Products",
       "nij": "NIJ standards",
       "about": "About",
       "agencies": "For agencies",
       "support": "Support",
-      "contact": "Contact"
+      "contact": "Contact",
+      "warranty": "Warranty",
+      "terms": "Terms & conditions"
     },
-    "more": "More"
+    "more": "More",
+    "language": "Language: {current}",
+    "languages": {
+      "en": "English",
+      "es": "Español"
+    },
+    "soon": "coming soon",
+    "allProducts": "Not sure which one?",
+    "compareLevels": "Compare NIJ levels"
   },
   "Professions": {
     "patrol": "Patrol",
@@ -51,7 +63,8 @@
     "company": "Company",
     "legal": {
       "privacy": "Privacy",
-      "accessibility": "Accessibility"
+      "accessibility": "Accessibility",
+      "terms": "Terms & conditions"
     }
   },
   "A11y": {
@@ -456,5 +469,20 @@
       "page": "Page",
       "profession": "Profession"
     }
+  },
+  "Terms": {
+    "eyebrow": "Terms & conditions",
+    "title": "The terms Onyx Armor sells under, in short.",
+    "items": [
+      "The terms cover the Onyx Armor website and the products bought through it. A separate contract with Onyx, such as an agency contract, takes precedence.",
+      "You can withdraw from a purchase within 30 days of receiving the goods, without giving a reason, by letter or email.",
+      "Onyx refunds what you paid, including standard delivery, within 14 days of your notice, to the original payment method and without fees. Send the goods back within 14 days; Onyx covers the return cost.",
+      "Website content belongs to Onyx Armor or its licensors and cannot be copied or resold without written permission.",
+      "Products may only be bought where that is legal, and their use must follow U.S. export laws.",
+      "Liability for the website and the products sold through it is limited to $50, unless another contract says otherwise.",
+      "The terms are governed by U.S. law and written in English."
+    ],
+    "source": "Summary of the Terms and Conditions published on onyxarmor.com, last updated January 21, 2024. The full text prevails, and this proposal sells nothing.",
+    "sourceLink": "Read the full terms on onyxarmor.com"
   }
 }

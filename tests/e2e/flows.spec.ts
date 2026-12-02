@@ -24,11 +24,10 @@ test.describe('core journey', () => {
       await counter.click(page.getByRole('button', { name: 'Menu' }));
       await counter.click(page.getByRole('dialog').getByRole('link', { name: /Concealable/ }));
     } else {
-      await counter.click(
-        page.getByRole('navigation', { name: 'Shop by profession' }).getByRole('link', {
-          name: /Concealable/,
-        }),
-      );
+      // Hovering "Products" opens the dropdown; it is not a click.
+      const menu = page.getByRole('navigation', { name: 'Main' });
+      await menu.getByRole('button', { name: 'Products' }).hover();
+      await counter.click(menu.getByRole('link', { name: /Concealable/ }));
     }
     await expect(page.getByRole('heading', { level: 1, name: 'Concealable' })).toBeVisible();
 
@@ -105,6 +104,7 @@ test.describe('core journey', () => {
       '/en/support/',
       '/en/privacy/',
       '/en/accessibility/',
+      '/en/terms/',
     ]) {
       await page.goto(url);
       const results = await new AxeBuilder({ page })
