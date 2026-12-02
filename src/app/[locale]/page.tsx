@@ -13,6 +13,7 @@ import { ProfessionsEditorial } from '@/features/home/professions-editorial';
 import { VerifyNij, type VerifiedPanelRow } from '@/features/home/verify-nij';
 import { VestStage } from '@/features/home/vest-stage';
 import { getServices } from '@/infrastructure/container';
+import { distinctLevels } from '@/domain/protection';
 import { PageTransition } from '@/lib/motion/page-transition';
 
 /** Featured models, in order; drafts and unknown slugs are skipped. */
@@ -56,10 +57,16 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       : [],
   );
 
+  // Highest level first, as agencies ask for it ("IIIA · II").
+  const heroLevels = distinctLevels(
+    verified.map((r) => r.claim),
+    '0101.06',
+  ).reverse();
+
   return (
     <PageTransition>
       <main id="main" tabIndex={-1}>
-        <Hero locale={locale} />
+        <Hero company={company} levels={heroLevels} />
         <Manifesto />
         <ProfessionsEditorial blocks={blocks} locale={locale} />
         {isCarrier(stageCarrier) ? (

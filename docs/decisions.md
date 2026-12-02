@@ -37,3 +37,19 @@ The client sent Onyx's brand manual. It replaces direction B ("Technical premium
 - **Emblem**: white on navy, as in the manual's lockups.
 - The manual's mockups are concept images (one shows a placeholder phone number); they guide the
   style but none of their text or data is used.
+
+## D21 — The 3D vest (Dec 2026)
+
+- Model: the configurator's illustrative carrier (`public/models/onyx-vest.glb`, a copy; the
+  configurator project is untouched), recolored to the brand navy and labelled "illustrative" until
+  Onyx provides real models. The ballistic panels inside are built from the shell shapes.
+- One scene module (`src/features/vest3d/webgl/vest-scene.ts`) serves the home hero (pointer tilt,
+  key light following the pointer, scroll turn) and the warranty page (scroll-driven assembly).
+  Rendered on demand, paused off-screen, three.js loaded after idle.
+- Fallback: a still render of the same scene (`scripts/render-vest-poster.mjs`), framed like the
+  canvas so the swap does not move. Reduced motion, data saver and no WebGL keep the still.
+- Assembly labels use only real data: the Patrol datasheet features and the verified PRO-AIR
+  panel claims.
+- About shows Onyx's own text and figures (scripts/import-about.mjs), unchanged. The source states
+  the facility as both 30,000 and 20,000 square feet; both are kept as published and the conflict
+  is on the list of questions for Onyx.

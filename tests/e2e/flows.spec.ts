@@ -140,6 +140,7 @@ test.describe('core journey', () => {
       '/en/privacy/',
       '/en/accessibility/',
       '/en/terms/',
+      '/en/warranty/',
     ]) {
       await page.goto(url);
       const results = await new AxeBuilder({ page })
@@ -173,4 +174,18 @@ test('every internal link resolves to a real page', async ({ page }) => {
     }
   }
   expect(seen.size).toBeGreaterThan(5);
+});
+
+test.describe('warranty', () => {
+  test('without motion every part label is listed and the demo registration validates', async ({
+    page,
+  }) => {
+    await page.goto('/en/warranty/?motion=reduce');
+    const assembly = page.getByRole('region', { name: 'Built part by part.' });
+    await expect(assembly.getByText('Back ballistic panel')).toBeVisible();
+    await expect(assembly.getByText(/PRO-AIR IIIA: Level IIIA · NIJ 0101.06/)).toBeVisible();
+    await expect(page.getByText('60', { exact: true }).first()).toBeVisible();
+    await page.getByRole('button', { name: 'Register vest' }).click();
+    await expect(page.getByText('Enter a 5-digit ZIP code.')).toBeVisible();
+  });
 });

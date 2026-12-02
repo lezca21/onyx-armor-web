@@ -185,15 +185,16 @@
     "nothingSent": "Propuesta de diseño: no se envió nada. En el sitio real esta solicitud llega al equipo de ventas de Onyx."
   },
   "Hero": {
-    "eyebrow": "Paneles certificados NIJ 0101.06 · Hecho en Miami",
-    "title": "Blindaje con paneles certificados NIJ, hecho a la medida en Miami.",
-    "body": "Portadores y paneles balísticos para patrullaje, uso oculto y bomberos / EMS — cortados y cosidos en nuestra propia fábrica, cada panel verificado en la lista de productos certificados de NIJ.",
-    "find": "Encuentra tu chaleco",
+    "eyebrow": "Chalecos de protección · Hechos en Miami, Florida",
+    "titleLines": ["Nuestro negocio", "es salvar", "vidas."],
+    "body": "Onyx Armor diseña, fabrica y distribuye sistemas de protección: portadores para patrullaje, uso oculto y bomberos / EMS, con paneles balísticos listados en la lista de productos conformes del NIJ.",
+    "products": "Ver productos",
     "quote": "Solicitar cotización",
-    "labelStandard": "Norma",
-    "labelOrigin": "Origen",
-    "cornerLeft": "01 — Paneles en la lista NIJ 0101.06",
-    "cornerRight": "Miami, Florida — marca Onyx desde 2010",
+    "factLevels": "Paneles NIJ 0101.06",
+    "factOrigin": "Hecho en EE. UU.",
+    "factIso": "Calidad certificada",
+    "modelNote": "Modelo 3D ilustrativo",
+    "posterAlt": "Portador de chaleco Onyx en azul marino, vista de tres cuartos",
     "scroll": "Desliza"
   },
   "Manifesto": {
@@ -360,18 +361,10 @@
     "scopeSource": "Fuente: garantía limitada de Onyx Armor."
   },
   "About": {
-    "eyebrow": "Sobre Onyx Armor",
-    "title": "Hecho en Miami, bajo un mismo techo.",
-    "lead": "Onyx Protective Group, Inc. diseña y fabrica blindaje corporal para policía, bomberos y paramédicos en su propia fábrica de Miami, Florida.",
-    "timelineIndex": "01 / Hitos",
-    "timeline": {
-      "founded": "Blindaje con la marca Onyx",
-      "facility": "Fábrica propia en Miami",
-      "iso": "Sistema de calidad ISO 9001:2015, certificado SC-CER673353"
-    },
-    "processIndex": "02 / La fábrica",
-    "processTitle": "Cortado, cosido y revisado aquí.",
-    "processBody": "Las mesas de corte automatizado, la costura y la revisión final están en el mismo edificio de Miami, así cada portador se hace según la especificación de cada departamento."
+    "eyebrow": "Nosotros",
+    "figuresNote": "Cifras publicadas por Onyx Armor.",
+    "source": "Textos y cifras de la página “About” de Onyx Armor (actualizada el {date}):",
+    "searchText": "Historia de Onyx Armor, planta en Miami, vidas protegidas, oficinas, países."
   },
   "Agencies": {
     "eyebrow": "Para agencias",
@@ -510,5 +503,67 @@
     "view": "Ver producto",
     "accepts": "Acepta paneles {levels}",
     "shown": "{count, plural, =0 {Ningún producto} one {# producto} other {# productos}}"
+  },
+  "Warranty": {
+    "eyebrow": "Garantía",
+    "title": "Lo que te protege, y cómo está cubierto.",
+    "lead": "Desliza para armar un portador Onyx pieza por pieza y luego lee los términos de garantía tal como Onyx los publica.",
+    "assemblyEyebrow": "Dentro del chaleco",
+    "assemblyTitle": "Armado pieza por pieza.",
+    "hint": "Sigue deslizando: el chaleco se arma a medida que avanzas.",
+    "modelNote": "Modelo 3D ilustrativo · características de la ficha del Patrol",
+    "posterAlt": "Portador de chaleco Onyx en azul marino, completamente armado",
+    "panelListed": "Listado en la lista de productos conformes del NIJ",
+    "parts": {
+      "back-shell": "Funda trasera del portador",
+      "back-panel": "Panel balístico trasero",
+      "front-panel": "Panel balístico delantero",
+      "front-shell": "Funda delantera del portador",
+      "shoulders": "Hombros y asa de arrastre",
+      "side-straps": "Faja interna",
+      "molle": "Configuraciones MOLLE",
+      "details": "Bolsillos y paneles de identificación"
+    },
+    "termsEyebrow": "Términos de garantía",
+    "termsTitle": "Cubierto por Onyx.",
+    "months": "meses",
+    "days": "días",
+    "panelsTitle": "Paneles balísticos",
+    "carriersTitle": "Portadores",
+    "fitTitle": "Garantía de ajuste",
+    "registerEyebrow": "Registra tu chaleco",
+    "registerTitle": "Regístralo en {days} días.",
+    "registerLead": "Onyx pide registrar el chaleco dentro de los {days} días siguientes a la compra para procesar la garantía. Estos son los campos del formulario oficial.",
+    "registerSubmit": "Registrar chaleco",
+    "registerNote": "Formulario de demostración: se revisa en este navegador y nunca se envía.",
+    "registerDone": "Registro listo. No se envió nada (demostración).",
+    "registerAgain": "Registrar otro chaleco",
+    "fields": {
+      "officer": "Nombre del oficial",
+      "agency": "Departamento / agencia",
+      "email": "Correo electrónico",
+      "address": "Dirección",
+      "city": "Ciudad",
+      "state": "Estado",
+      "zip": "Código postal",
+      "phone": "Teléfono",
+      "model": "Número de modelo",
+      "serial": "Número de serie",
+      "purchased": "Fecha de compra",
+      "place": "Lugar de compra"
+    },
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "email": "Escribe un correo electrónico válido.",
+      "phone": "Escribe un número de teléfono válido.",
+      "zip": "Escribe un código postal de 5 dígitos.",
+      "date": "Escribe la fecha de compra.",
+      "future": "La fecha de compra no puede estar en el futuro.",
+      "late": "El registro debe hacerse dentro de los {days} días siguientes a la compra."
+    },
+    "relatedTerms": "Devoluciones y reembolsos: términos y condiciones",
+    "relatedSupport": "Tallas, ajuste y cuidado: soporte",
+    "searchText": "Garantía, meses, paneles balísticos, portadores, garantía de ajuste, registra tu chaleco.",
+    "source": "Términos de garantía de la garantía limitada de Onyx Armor (2021) y onyxarmor.com/warranty. Características de las piezas de la ficha del Patrol y de los paneles PRO-AIR listados por el NIJ."
   }
 }

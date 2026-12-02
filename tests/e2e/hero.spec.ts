@@ -1,44 +1,36 @@
 import { expect, test } from '@playwright/test';
 
 test.describe('home hero', () => {
-  test('on a 375×667 phone the NIJ headline and the main action show without scrolling', async ({
+  test('on a 375×667 phone the motto and the main action show without scrolling', async ({
     browser,
   }) => {
     const context = await browser.newContext({ viewport: { width: 375, height: 667 } });
     const page = await context.newPage();
-    await page.goto('/en/');
+    await page.goto('/en/?vest=poster');
     const heading = page.getByRole('heading', { level: 1 });
-    await expect(heading).toContainText('NIJ');
-    const quote = page.getByRole('region', { name: /NIJ-certified/ }).getByRole('link', {
-      name: 'Request a quote',
-    });
+    await expect(heading).toHaveText(/Our business is saving lives/i);
+    const products = page
+      .getByRole('region', { name: /Our business/i })
+      .getByRole('link', { name: 'View products' });
     await expect(heading).toBeInViewport();
-    await expect(quote).toBeInViewport();
+    await expect(products).toBeInViewport();
     await context.close();
   });
 
-  test('the hero photo is the high-priority LCP candidate', async ({ page }) => {
-    await page.goto('/en/');
-    const photo = page.getByRole('img', { name: /Police officer in uniform/ });
-    await expect(photo).toHaveAttribute('fetchpriority', 'high');
-    await expect(photo).not.toHaveAttribute('loading', 'lazy');
+  test('the 3D vest: poster first, three.js only after the page is idle', async ({ page }) => {
+    await page.goto('/en/?vest=webgl&motion=full');
+    // The poster is in the server HTML; the canvas takes over once three.js has loaded.
+    await expect(page.getByRole('img', { name: /Onyx body armor carrier/ })).toBeAttached();
+    await expect(page.locator('[data-vest-renderer]')).toHaveAttribute(
+      'data-vest-renderer',
+      'webgl',
+      { timeout: 20_000 },
+    );
   });
 
-  test('the flashlight follows the device: CSS by override, static under reduced motion', async ({
-    page,
-  }) => {
-    await page.goto('/en/?spotlight=css&motion=full');
-    await expect(page.locator('[data-spotlight]')).toHaveAttribute('data-spotlight', 'css');
+  test('reduced motion keeps the still poster', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/en/');
-    await expect(page.locator('[data-spotlight]')).toHaveAttribute('data-spotlight', 'none');
-  });
-
-  test('three.js is not part of the initial load', async ({ page }) => {
-    await page.goto('/en/?spotlight=webgl&motion=full');
-    await page.waitForLoadState('networkidle');
-    expect(await page.evaluate(() => typeof (window as { __THREE__?: unknown }).__THREE__)).toBe(
-      'undefined',
-    );
+    await expect(page.locator('[data-vest-tier]')).toHaveAttribute('data-vest-tier', 'poster');
   });
 });

@@ -13,14 +13,22 @@ export function CountUp({
   value,
   from = 0,
   decimals = 0,
+  group = false,
 }: {
   value: number;
   from?: number;
   decimals?: number;
+  /** Thousands separators ("210,000"); off for years. */
+  group?: boolean;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const preference = useMotionPreference();
-  const format = (n: number) => n.toFixed(decimals);
+  const format = (n: number) =>
+    n.toLocaleString('en-US', {
+      minimumFractionDigits: decimals,
+      maximumFractionDigits: decimals,
+      useGrouping: group,
+    });
 
   useGSAP(
     () => {

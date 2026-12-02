@@ -212,3 +212,13 @@ html.lenis body {
     transform: scale(0.4);
   }
 }
+@keyframes line-up {
+  from {
+    transform: translateY(105%);
+  }
+}
+@keyframes shutter {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+}

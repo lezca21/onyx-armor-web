@@ -14,8 +14,9 @@ data in queries; they are logged).
 - WebGL is an **enhancement**. Every WebGL feature has a CSS/HTML renderer with the same props
   contract, used for: no WebGL2, coarse pointers by default, `prefers-reduced-motion`,
   `Save-Data`, and after a lost context.
-- Tier selection is a pure, unit-tested function (`chooseSpotlightTier`). URL override
-  `?spotlight=css|webgl|none` exists for play tests.
+- Tier selection is a pure, unit-tested function (`chooseVestTier` in `src/features/vest3d/parts.ts`).
+  URL override `?vest=poster|webgl` exists for play tests. The fallback is a still render of the
+  same scene (`scripts/render-vest-poster.mjs`), framed like the canvas so the swap does not move.
 
 ## Loading
 
