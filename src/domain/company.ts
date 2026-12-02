@@ -41,6 +41,10 @@ export const Company = z.object({
     /** E.164 for tel: links, e.g. "+18005534473". */
     e164: z.string().regex(/^\+\d{10,15}$/),
   }),
+  /** Official WhatsApp line. Absent until Onyx provides one: never invented. */
+  whatsapp: z
+    .object({ display: z.string().min(1), e164: z.string().regex(/^\+\d{10,15}$/) })
+    .optional(),
   email: z.email(),
   socials: z.array(
     z.object({

@@ -23,3 +23,17 @@ Short architecture decision records. Newest last. Each entry: decision, then why
 | D17 | Lighthouse CI measures with applied (devtools) throttling instead of the simulated (Lantern) model.                                                                                                                      | Lantern counted Next's async scripts as render-blocking: simulated LCP 3.5 s vs 0.45 s observed. Applied throttling (slow 4G, 4× CPU) gives real numbers that still enforce the 2.5 s budget.                                                                                         |
 | D18 | Only the font weights in use are loaded (Barlow 400/600, Barlow Condensed 600); CSS is inlined; first-row and hero product photos load eagerly with high fetch priority.                                                 | Each extra font file competed with the LCP photo on slow mobile links (throttled LCP 3.0–4.1 s → 1.6–2.3 s).                                                                                                                                                                          |
 | D19 | Hero text blocks are anchored from a fixed top offset, never from the bottom; below-the-fold home sections use `content-visibility: auto`; the hero flashlight darkens with a moving gradient instead of a second photo. | Where Arial is missing (Linux CI, Android) body text wraps differently until Barlow loads; a bottom-anchored block then moved the giant title above it (CLS 0.17). A hydration-time second hero photo became the LCP (4.2 s); laying out the full home before first paint delayed it. |
+
+## D20 — Brand manual: navy palette, Bebas Neue + Poppins (Dec 2026)
+
+The client sent Onyx's brand manual. It replaces direction B ("Technical premium", D15):
+
+- **Colors** (manual p. 10): Ballistic navy `#001830` (page), Táctico `#113559`, Titanium
+  `#A4B0BE` (secondary text), Kevlar white `#F8FAFC`, Impact red `#EC1D23` (lines and large
+  shapes only: white text on it is 4.2:1) and `#C82032` for filled red buttons (5.4:1).
+- **Type** (manual p. 11): Bebas Neue for the wordmark and headlines, Poppins for text; both are
+  open-licensed. The manual's type page still carries another brand's text (Gilroy, Sacramento,
+  "Puppies & Rescues"), reported to the client; only the Onyx specimens were used.
+- **Emblem**: white on navy, as in the manual's lockups.
+- The manual's mockups are concept images (one shows a placeholder phone number); they guide the
+  style but none of their text or data is used.

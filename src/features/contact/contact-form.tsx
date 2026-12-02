@@ -1,97 +1,163 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { Check, LoaderCircle } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { Button } from '@/components/ui/button';
-import { FormField, Input } from '@/components/ui/form-field';
+import { FormField } from '@/components/ui/form-field';
+import {
+  validateContactMessage,
+  type ContactErrors,
+  type ContactMessage,
+} from '@/domain/contact-message';
+import { cn } from '@/lib/cn';
 
-const TOPICS = ['quote', 'fit', 'warranty', 'other'] as const;
-const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+/** How long the demo "sending" state lasts, so the state change is visible. Nothing is sent. */
+export const DEMO_SEND_MS = 900;
+
+const FIELDS = ['name', 'email', 'phone', 'message'] as const;
 
 const fieldClass =
-  'border-ink-600 bg-ink-950 text-ink-50 min-h-11 w-full rounded-lg border px-3 py-2 text-base focus-visible:border-ink-50 aria-invalid:border-accent-text';
+  'border-ink-600 text-ink-50 placeholder:text-ink-500 focus-visible:border-ink-50 aria-invalid:border-accent-text min-h-12 w-full border-0 border-b bg-transparent px-0 py-2 text-lg outline-none transition-colors focus-visible:outline-none';
 
-/** Contact form (T6.5). Demo only: validated in the browser, never sent. */
-export function ContactForm() {
+type Status = { kind: 'idle' } | { kind: 'sending' } | { kind: 'done'; email: string };
+
+/**
+ * Contact form (F15). Demo only: validated in the browser, a short "sending" state, then a
+ * confirmation that says nothing was sent. Errors sit next to each field and focus moves to the
+ * first one.
+ */
+export function ContactForm({ idPrefix = 'contact' }: { idPrefix?: string }) {
   const t = useTranslations('Contact');
-  const [errors, setErrors] = useState<Record<string, string>>({});
-  const [done, setDone] = useState(false);
+  const [errors, setErrors] = useState<ContactErrors>({});
+  const [status, setStatus] = useState<Status>({ kind: 'idle' });
+  const formRef = useRef<HTMLFormElement>(null);
+  const doneRef = useRef<HTMLDivElement>(null);
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
+
+  useEffect(() => () => clearTimeout(timer.current), []);
+  useEffect(() => {
+    if (status.kind === 'done') doneRef.current?.focus();
+  }, [status.kind]);
 
   const onSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const next: Record<string, string> = {};
-    for (const field of ['name', 'message'] as const) {
-      if (String(data.get(field) ?? '').trim().length < 2) next[field] = t('required');
+    if (status.kind === 'sending') return;
+    const data = Object.fromEntries(new FormData(event.currentTarget));
+    const result = validateContactMessage(data);
+    if (!result.ok) {
+      setErrors(result.errors);
+      const first = FIELDS.find((f) => result.errors[f]);
+      // After React renders the errors (a timeout also runs in background tabs).
+      setTimeout(() => formRef.current?.querySelector<HTMLElement>(`[name="${first}"]`)?.focus());
+      return;
     }
-    if (!EMAIL.test(String(data.get('email') ?? ''))) next.email = t('emailError');
-    setErrors(next);
-    if (Object.keys(next).length === 0) setDone(true);
+    setErrors({});
+    setStatus({ kind: 'sending' });
+    const sent: ContactMessage = result.message;
+    timer.current = setTimeout(() => setStatus({ kind: 'done', email: sent.email }), DEMO_SEND_MS);
   };
 
-  if (done) {
+  if (status.kind === 'done') {
     return (
-      <p role="status" className="display text-3xl">
-        {t('done')}
-      </p>
+      <div
+        ref={doneRef}
+        tabIndex={-1}
+        role="status"
+        className="flex flex-col items-start gap-5 outline-none"
+      >
+        <span className="bg-accent grid size-16 place-items-center rounded-full motion-safe:animate-[pop-in_420ms_var(--ease-out-quart)_both]">
+          <Check aria-hidden="true" className="size-8" strokeWidth={2.5} />
+        </span>
+        <p className="display text-5xl">{t('doneTitle')}</p>
+        <p className="text-ink-200 max-w-md text-lg">{t('doneBody', { email: status.email })}</p>
+        <Button variant="secondary" onClick={() => setStatus({ kind: 'idle' })}>
+          {t('again')}
+        </Button>
+      </div>
     );
   }
 
+  const sending = status.kind === 'sending';
+  const error = (field: keyof ContactErrors) =>
+    errors[field] ? t(`errors.${errors[field]}` as 'errors.required') : undefined;
+
   return (
-    <form onSubmit={onSubmit} noValidate aria-labelledby="contact-form-title" className="space-y-5">
-      <h2 id="contact-form-title" className="display text-4xl">
-        {t('formTitle')}
-      </h2>
-      <FormField label={t('topic')}>
-        {({ id }) => (
-          <select id={id} name="topic" className={fieldClass} defaultValue="quote">
-            {TOPICS.map((topic) => (
-              <option key={topic} value={topic}>
-                {t(`topics.${topic}`)}
-              </option>
-            ))}
-          </select>
-        )}
-      </FormField>
-      <div className="grid gap-5 sm:grid-cols-2">
-        <FormField label={t('name')} error={errors.name} required>
+    <form
+      ref={formRef}
+      onSubmit={onSubmit}
+      noValidate
+      aria-labelledby={`${idPrefix}-form-title`}
+      aria-busy={sending}
+      className="space-y-7"
+    >
+      <div className="space-y-2">
+        <h3 id={`${idPrefix}-form-title`} className="display text-4xl sm:text-5xl">
+          {t('formTitle')}
+        </h3>
+        <p className="text-ink-300 text-sm">{t('formNote')}</p>
+      </div>
+      <div className="grid gap-7 sm:grid-cols-2">
+        <FormField label={t('name')} error={error('name')} required>
           {({ id, describedBy, invalid }) => (
-            <Input
+            <input
               id={id}
               name="name"
               autoComplete="name"
               aria-describedby={describedBy}
               aria-invalid={invalid || undefined}
+              className={fieldClass}
             />
           )}
         </FormField>
-        <FormField label={t('email')} error={errors.email} required>
+        <FormField label={t('email')} error={error('email')} required>
           {({ id, describedBy, invalid }) => (
-            <Input
+            <input
               id={id}
               name="email"
               type="email"
               autoComplete="email"
               aria-describedby={describedBy}
               aria-invalid={invalid || undefined}
+              className={fieldClass}
             />
           )}
         </FormField>
       </div>
-      <FormField label={t('message')} error={errors.message} required>
+      <FormField label={t('phone')} error={error('phone')} required>
+        {({ id, describedBy, invalid }) => (
+          <input
+            id={id}
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            aria-describedby={describedBy}
+            aria-invalid={invalid || undefined}
+            className={fieldClass}
+          />
+        )}
+      </FormField>
+      <FormField label={t('message')} error={error('message')} required>
         {({ id, describedBy, invalid }) => (
           <textarea
             id={id}
             name="message"
-            rows={5}
+            rows={4}
             aria-describedby={describedBy}
             aria-invalid={invalid || undefined}
-            className={`${fieldClass} resize-y`}
+            className={cn(fieldClass, 'resize-y')}
           />
         )}
       </FormField>
-      <Button type="submit" size="lg">
-        {t('submit')}
+      <Button
+        type="submit"
+        size="lg"
+        disabled={sending}
+        icon={
+          sending ? <LoaderCircle aria-hidden="true" className="size-5 animate-spin" /> : undefined
+        }
+      >
+        {sending ? t('sending') : t('submit')}
       </Button>
     </form>
   );

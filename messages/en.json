@@ -41,7 +41,9 @@
     },
     "soon": "coming soon",
     "allProducts": "Not sure which one?",
-    "compareLevels": "Compare NIJ levels"
+    "compareLevels": "Compare NIJ levels",
+    "quoteList": "Quote list",
+    "quoteListCount": "{count, plural, =0 {Quote list, empty} one {Quote list, # item} other {Quote list, # items}}"
   },
   "Professions": {
     "patrol": "Patrol",
@@ -292,28 +294,40 @@
     "guideSource": "Test rounds: NIJ Standard-0101.06. Areal density: Onyx 2025 datasheets."
   },
   "Contact": {
-    "eyebrow": "Contact",
+    "eyebrow": "Contact us",
     "title": "Talk to Onyx in Miami.",
-    "lead": "Agencies, purchasing offices and officers: call, write or visit the factory.",
-    "call": "Call",
-    "write": "Email",
-    "visit": "Visit the factory",
-    "directions": "Open in maps",
-    "formTitle": "Send a message (demo)",
-    "topic": "Topic",
-    "topics": {
-      "quote": "Quote or purchasing",
-      "fit": "Sizing, fit or refit",
-      "warranty": "Warranty",
-      "other": "Something else"
-    },
+    "lead": "Agencies, purchasing offices and officers: write, call or visit the factory.",
+    "open": "Contact us",
+    "close": "Close contact",
+    "formTitle": "Send us a message",
+    "formNote": "Demo form: your message is checked in this browser and never sent.",
     "name": "Full name",
     "email": "Email",
+    "phone": "Phone number",
     "message": "Message",
-    "submit": "Send message (demo)",
-    "done": "Demo message ready. Nothing was sent.",
-    "required": "This field is required.",
-    "emailError": "Enter a valid email address."
+    "submit": "Send message",
+    "sending": "Sending…",
+    "doneTitle": "Message ready.",
+    "doneBody": "This is a demo, so nothing was sent. On the live site, the Onyx team would reply to {email}.",
+    "again": "Write another message",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "message": "Tell us a little more (at least 10 characters).",
+      "tooLong": "Keep it under 2,000 characters."
+    },
+    "infoTitle": "Contact information",
+    "call": "Phone",
+    "whatsapp": "WhatsApp",
+    "write": "Email",
+    "visit": "Address",
+    "directions": "Open in Google Maps",
+    "mapTitle": "Location",
+    "mapPreview": "Onyx Armor factory and offices",
+    "showMap": "Show Google Maps",
+    "mapNote": "Loading the map connects to Google, which may set its own cookies.",
+    "mapFrame": "Map: Onyx Armor, {address}"
   },
   "Nij": {
     "eyebrow": "NIJ standards",
@@ -441,7 +455,8 @@
       "This site is a design proposal, not the official Onyx Armor website.",
       "Forms are demos: what you type is checked in your browser and never sent anywhere.",
       "Your quote list (products, sizes, colors and quantities) is kept only in this browser’s local storage so it survives a reload. Clear it from the quote page or your browser settings.",
-      "There are no analytics, advertising or tracking cookies."
+      "There are no analytics, advertising or tracking cookies.",
+      "The contact map loads Google Maps only when you press “Show Google Maps”; Google may then set its own cookies."
     ]
   },
   "Accessibility": {
@@ -484,5 +499,16 @@
     ],
     "source": "Summary of the Terms and Conditions published on onyxarmor.com, last updated January 21, 2024. The full text prevails, and this proposal sells nothing.",
     "sourceLink": "Read the full terms on onyxarmor.com"
+  },
+  "AllProducts": {
+    "eyebrow": "Products",
+    "title": "Every Onyx vest and panel.",
+    "lead": "Carriers for patrol, concealable and fire / EMS duty, and the NIJ-listed ballistic panels that go inside. Filter by category or open any product.",
+    "filter": "Category",
+    "all": "All",
+    "panels": "Ballistic panels",
+    "view": "View product",
+    "accepts": "Accepts {levels} panels",
+    "shown": "{count, plural, =0 {No products} one {# product shown} other {# products shown}}"
   }
 }

@@ -16,30 +16,64 @@ function clickCounter() {
 }
 
 test.describe('core journey', () => {
-  test('home → profession → product → added to quote in ≤ 3 clicks', async ({ page, isMobile }) => {
+  test('home → catalog → added to quote in ≤ 3 clicks', async ({ page, isMobile }) => {
     const counter = clickCounter();
     await page.goto('/en/');
 
     if (isMobile) {
       await counter.click(page.getByRole('button', { name: 'Menu' }));
       await counter.click(page.getByRole('dialog').getByRole('link', { name: /Concealable/ }));
+      await expect(page.getByRole('heading', { level: 1, name: 'Concealable' })).toBeVisible();
     } else {
-      // Hovering "Products" opens the dropdown; it is not a click.
-      const menu = page.getByRole('navigation', { name: 'Main' });
-      await menu.getByRole('button', { name: 'Products' }).hover();
-      await counter.click(menu.getByRole('link', { name: /Concealable/ }));
+      // Products opens the full catalog: no category has to be chosen first.
+      await counter.click(
+        page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Products' }),
+      );
+      await expect(page.getByRole('heading', { level: 1, name: /Every Onyx/ })).toBeVisible();
     }
-    await expect(page.getByRole('heading', { level: 1, name: 'Concealable' })).toBeVisible();
 
     const apollo = page
       .getByRole('listitem')
-      .filter({ has: page.getByRole('link', { name: 'Apollo' }) });
+      .filter({ has: page.getByRole('link', { name: 'Apollo', exact: true }) })
+      .first();
     await counter.click(apollo.getByRole('button', { name: 'Add to quote' }));
     await expect(apollo.getByRole('status')).toHaveText('Added to your quote list');
     expect(counter.count).toBeLessThanOrEqual(3);
 
     await page.goto('/en/quote/');
     await expect(page.getByText('Apollo', { exact: true })).toBeVisible();
+  });
+
+  test('the catalog filters by category and keeps it in the URL', async ({ page }) => {
+    await page.goto('/en/products/');
+    const status = page.getByRole('status').filter({ hasText: /shown/ });
+    await expect(status).toHaveText('14 products shown');
+    await page.getByRole('button', { name: /Ballistic panels/ }).click();
+    await expect(page).toHaveURL(/category=panels/);
+    await expect(status).toHaveText('7 products shown');
+    await page.reload();
+    await expect(page.getByRole('button', { name: /Ballistic panels/ })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+  });
+
+  test('the red contact button opens the contact panel; the map loads only on request', async ({
+    page,
+  }) => {
+    await page.goto('/en/about/');
+    await page.getByRole('banner').getByRole('button', { name: 'Contact us' }).click();
+    const panel = page.getByRole('dialog', { name: 'Talk to Onyx in Miami.' });
+    await expect(panel).toBeVisible();
+    await expect(panel.getByRole('link', { name: /(800) 553-4473/ })).toHaveAttribute(
+      'href',
+      'tel:+18005534473',
+    );
+    await expect(panel.locator('iframe')).toHaveCount(0);
+    await panel.getByRole('button', { name: 'Send message' }).click();
+    await expect(panel.getByText('Enter a valid email address.')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(panel).toBeHidden();
   });
 
   test('the quote list survives a reload and the demo form sends nothing', async ({ page }) => {
@@ -98,6 +132,7 @@ test.describe('core journey', () => {
       '/en/products/apollo/',
       '/en/quote/',
       '/en/contact/',
+      '/en/products/',
       '/en/nij/',
       '/en/about/',
       '/en/agencies/',

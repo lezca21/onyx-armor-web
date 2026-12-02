@@ -66,22 +66,17 @@ describe('isActivePath / isCatalogPath', () => {
 });
 
 describe('DesktopNav', () => {
-  it('marks the current page and lists the professions under Products', () => {
+  it('underlines Products on profession and product pages and links the client menu', () => {
     pathname.current = '/patrol/';
     render(
       <NextIntlClientProvider locale="en" messages={messages}>
-        <DesktopNav
-          professions={[
-            { slug: 'patrol', label: 'Patrol', index: '01' },
-            { slug: 'fire-ems', label: 'Fire / EMS', index: '02', photo: '/images/x.webp' },
-          ]}
-        />
+        <DesktopNav professions={['patrol', 'fire-ems']} />
       </NextIntlClientProvider>,
     );
-    const nav = screen.getByRole('navigation', { name: 'Main' });
-    expect(nav).toBeInTheDocument();
-    const products = screen.getByRole('button', { name: 'Products' });
-    expect(products).toHaveAttribute('data-active');
+    expect(screen.getByRole('navigation', { name: 'Main' })).toBeInTheDocument();
+    const products = screen.getByRole('link', { name: 'Products' });
+    expect(products).toHaveAttribute('href', '/products/');
+    expect(products).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('link', { name: 'About' })).not.toHaveAttribute('aria-current');
     expect(screen.getByRole('link', { name: 'Warranty' })).toHaveAttribute(
       'href',
@@ -91,12 +86,6 @@ describe('DesktopNav', () => {
       'href',
       '/terms/',
     );
-
-    fireEvent.click(products);
-    expect(screen.getByRole('link', { name: /Fire \/ EMS/ })).toHaveAttribute('href', '/fire-ems/');
-    // A second click (e.g. after hover opened it) keeps the dropdown open.
-    fireEvent.click(products);
-    expect(screen.getByRole('link', { name: /Patrol/ })).toBeInTheDocument();
   });
 
   it('underlines Home on the home page', () => {
