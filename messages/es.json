@@ -21,7 +21,15 @@
     "close": "Cerrar menú",
     "quote": "Solicitar cotización",
     "quoteItems": "{count, plural, =0 {Tu lista de cotización está vacía} one {# producto en tu lista de cotización} other {# productos en tu lista de cotización}}",
-    "call": "Llamar al {phone}"
+    "call": "Llamar al {phone}",
+    "links": {
+      "nij": "Normas NIJ",
+      "about": "Nosotros",
+      "agencies": "Para agencias",
+      "support": "Soporte",
+      "contact": "Contacto"
+    },
+    "more": "Más"
   },
   "Professions": {
     "patrol": "Patrullaje",
@@ -39,7 +47,12 @@
     "professions": "Productos por profesión",
     "quote": "Solicitar cotización",
     "rights": "© {year} Onyx Armor. Todos los derechos reservados.",
-    "madeIn": "Diseñado y fabricado en Miami, Florida."
+    "madeIn": "Diseñado y fabricado en Miami, Florida.",
+    "company": "Empresa",
+    "legal": {
+      "privacy": "Privacidad",
+      "accessibility": "Accesibilidad"
+    }
   },
   "A11y": {
     "skip": "Saltar al contenido",
@@ -98,7 +111,8 @@
     "faqFitQ": "¿Y si el ajuste no es correcto?",
     "faqFitA": "Onyx da una garantía de ajuste de {days} días. Los paneles balísticos tienen {panels} meses de garantía y los portadores {carriers} meses.",
     "faqSizesQ": "¿Puedo cotizar sin saber las tallas?",
-    "faqSizesA": "Sí. Agrégalo a tu cotización sin tallas y un asesor confirma contigo tallas, colores y plazos."
+    "faqSizesA": "Sí. Agrégalo a tu cotización sin tallas y un asesor confirma contigo tallas, colores y plazos.",
+    "zoom": "Ampliar foto"
   },
   "Quote": {
     "add": "Agregar a cotización",
@@ -115,7 +129,45 @@
     "email": "Email de trabajo",
     "submit": "Enviar solicitud (demo)",
     "done": "Solicitud de demostración lista",
-    "doneBody": "En el sitio real esta solicitud llegaría al equipo de ventas de Onyx. No se envió nada."
+    "doneBody": "En el sitio real esta solicitud llegaría al equipo de ventas de Onyx. No se envió nada.",
+    "eyebrow": "Cotización · demo",
+    "lead": "Revisa los modelos, agrega tallas y colores si los sabes y cuéntanos sobre tu agencia. Un asesor en Miami responde con tallas, colores y plazos.",
+    "itemsTitle": "01 / Tus modelos",
+    "formTitle": "02 / Tu agencia",
+    "size": "Talla",
+    "color": "Color",
+    "needSizing": "Necesito ayuda con las tallas",
+    "anyColor": "Decidir después",
+    "units": "{count, plural, one {# unidad} other {# unidades}}",
+    "view": "Ver {name}",
+    "titleField": "Cargo o rango",
+    "state": "Estado o país",
+    "phone": "Teléfono",
+    "officers": "Oficiales a equipar",
+    "deadline": "Fecha límite",
+    "route": "¿Cómo vas a comprar?",
+    "message": "Algo más (opcional)",
+    "routes": {
+      "naspo": "Contrato NASPO ValuePoint",
+      "purchase-order": "Orden de compra de la agencia",
+      "other": "Otro / aún no lo sé"
+    },
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "email": "Escribe un email válido.",
+      "phone": "Escribe un teléfono válido.",
+      "number": "Escribe un número entero de al menos 1.",
+      "date": "Elige una fecha válida."
+    },
+    "errorSummary": "{count, plural, one {Revisa # campo} other {Revisa # campos}} antes de enviar.",
+    "doneEyebrow": "Solicitud de demostración lista",
+    "reference": "Referencia",
+    "summaryItems": "Modelos",
+    "summaryHeading": "Onyx Armor — solicitud de cotización (demo)",
+    "print": "Imprimir o guardar en PDF",
+    "download": "Descargar resumen",
+    "startOver": "Empezar otra solicitud",
+    "nothingSent": "Propuesta de diseño: no se envió nada. En el sitio real esta solicitud llega al equipo de ventas de Onyx."
   },
   "Hero": {
     "eyebrow": "Paneles certificados NIJ 0101.06 · Hecho en Miami",
@@ -225,5 +277,184 @@
     "guideIIIA": ".357 SIG FMJ FN y .44 Magnum SJHP",
     "guideLightest": "Panel Onyx más liviano",
     "guideSource": "Munición de prueba: NIJ Standard-0101.06. Densidad: fichas técnicas Onyx 2025."
+  },
+  "Contact": {
+    "eyebrow": "Contacto",
+    "title": "Habla con Onyx en Miami.",
+    "lead": "Agencias, oficinas de compras y oficiales: llama, escribe o visita la fábrica.",
+    "call": "Llamar",
+    "write": "Escribir",
+    "visit": "Visita la fábrica",
+    "directions": "Abrir en mapas",
+    "formTitle": "Envía un mensaje (demo)",
+    "topic": "Tema",
+    "topics": {
+      "quote": "Cotización o compras",
+      "fit": "Tallas, ajuste o reajuste",
+      "warranty": "Garantía",
+      "other": "Otra cosa"
+    },
+    "name": "Nombre completo",
+    "email": "Email",
+    "message": "Mensaje",
+    "submit": "Enviar mensaje (demo)",
+    "done": "Mensaje de demostración listo. No se envió nada.",
+    "required": "Este campo es obligatorio.",
+    "emailError": "Escribe un email válido."
+  },
+  "Nij": {
+    "eyebrow": "Normas NIJ",
+    "title": "Verifica cada certificación tú mismo.",
+    "lead": "Los paneles blandos de Onyx están en la Lista de Productos Conformes del NIJ bajo la norma 0101.06. Aquí está qué significa, cómo verificarlo y qué cambia con la 0101.07.",
+    "stepsIndex": "01 / Cómo verificar",
+    "steps": [
+      {
+        "title": "Abre la lista oficial",
+        "body": "La Lista de Productos Conformes (CPL) la publica CJTTEC para el National Institute of Justice."
+      },
+      {
+        "title": "Busca el fabricante o el modelo",
+        "body": "Los paneles Onyx figuran como Onyx Protective Group, Inc. Busca un modelo como {model}."
+      },
+      {
+        "title": "Compáralo con la etiqueta",
+        "body": "El modelo de la etiqueta del panel debe coincidir con el listado. Cada panel de este sitio enlaza a su listado."
+      }
+    ],
+    "openCpl": "Abrir la CPL del NIJ",
+    "mapIndex": "02 / 0101.06 → 0101.07",
+    "mapTitle": "Nuevos nombres, nuevas pruebas.",
+    "mapBody": "La norma NIJ 0101.07 reemplaza los nombres de nivel de la 0101.06. Abajo están los equivalentes más cercanos. Un listado 0101.06 no se transfiere: el panel debe probarse de nuevo para figurar en la 0101.07.",
+    "mapOld": "NIJ 0101.06",
+    "mapNew": "NIJ 0101.07 (nivel más cercano)",
+    "panelsIndex": "03 / Paneles Onyx en la lista",
+    "scopeIndex": "04 / Qué cubre el blindaje blando",
+    "scopeBody": "El blindaje diseñado contra amenazas de arma corta no está diseñado contra amenazas de rifle; esas requieren placas balísticas.",
+    "scopeSource": "Fuente: garantía limitada de Onyx Armor."
+  },
+  "About": {
+    "eyebrow": "Sobre Onyx Armor",
+    "title": "Hecho en Miami, bajo un mismo techo.",
+    "lead": "Onyx Protective Group, Inc. diseña y fabrica blindaje corporal para policía, bomberos y paramédicos en su propia fábrica de Miami, Florida.",
+    "timelineIndex": "01 / Hitos",
+    "timeline": {
+      "founded": "Blindaje con la marca Onyx",
+      "facility": "Fábrica propia en Miami",
+      "iso": "Sistema de calidad ISO 9001:2015, certificado SC-CER673353"
+    },
+    "processIndex": "02 / La fábrica",
+    "processTitle": "Cortado, cosido y revisado aquí.",
+    "processBody": "Las mesas de corte automatizado, la costura y la revisión final están en el mismo edificio de Miami, así cada portador se hace según la especificación de cada departamento."
+  },
+  "Agencies": {
+    "eyebrow": "Para agencias",
+    "title": "Equipa a todo un departamento.",
+    "lead": "Desde la primera toma de medidas hasta el último reajuste, Onyx trabaja directamente desde Miami con agencias y oficinas de compras.",
+    "blocks": [
+      {
+        "title": "Compra por contrato",
+        "body": "Onyx es titular de un contrato cooperativo NASPO ValuePoint. Indica tu vía de compra en la solicitud de cotización."
+      },
+      {
+        "title": "Toma de medidas con tus oficiales",
+        "body": "Onyx coordina las fechas de medición con la agencia. Los oficiales se miden con el pantalón del uniforme y el cinturón de servicio."
+      },
+      {
+        "title": "Garantía de ajuste por escrito",
+        "body": "Los chalecos a medida se pueden devolver dentro de {days} días desde el envío para un ajuste sin costo."
+      },
+      {
+        "title": "Protección verificable",
+        "body": "Cada panel enlaza a su listado NIJ, para que compras y mandos lo verifiquen antes de pedir."
+      }
+    ],
+    "cta": "Empezar una cotización",
+    "contact": "Hablar con ventas"
+  },
+  "Support": {
+    "eyebrow": "Soporte",
+    "title": "Tallas, ajuste, garantía y cuidado.",
+    "lead": "Todo lo que un oficial o un encargado de equipo necesita después del pedido, según las instrucciones de tallas y la garantía de Onyx.",
+    "nav": "En esta página",
+    "sizingIndex": "01 / Cómo se mide a los oficiales",
+    "sizingBody": "Los oficiales llevan el pantalón del uniforme y el cinturón de servicio. Se mide con cinta de tela.",
+    "measures": [
+      {
+        "title": "Altura y peso",
+        "body": "Se anotan en el formulario de tallas."
+      },
+      {
+        "title": "Pecho o busto",
+        "body": "Relajado, brazos a los lados. Las oficiales también dan la medida bajo el busto y la copa."
+      },
+      {
+        "title": "Frente, sentado",
+        "body": "De la clavícula al borde del cinturón, en línea recta. Unas 2 in más corto que la espalda."
+      },
+      {
+        "title": "Espalda, de pie",
+        "body": "De la vértebra del cuello al cinturón. Unas 2 in más largo que el frente."
+      },
+      {
+        "title": "Cintura",
+        "body": "La parte más ancha del torso. El panel delantero siempre cruza sobre el trasero."
+      }
+    ],
+    "fitIndex": "02 / Garantía de ajuste de {days} días",
+    "fitBody": "Los chalecos a medida que necesiten un ajuste (más grande, más chico, más largo, más corto) se pueden devolver dentro de {days} días desde el envío original para un ajuste sin costo. Deben llegar sin uso y en su caja original. No aplica a tallas de stock.",
+    "warrantyIndex": "03 / Garantía",
+    "warrantyPanels": "Paneles balísticos: {months} meses desde la compra, contra defectos de material y fabricación. No deben usarse después del periodo de garantía.",
+    "warrantyCarriers": "Portadores: {months} meses desde la compra.",
+    "warrantyReturns": "Las devoluciones requieren comprobante de compra, la descripción del defecto y un número de autorización de devolución de Onyx.",
+    "careIndex": "04 / Guardado y cuidado",
+    "care": [
+      "Guarda el chaleco plano a temperatura ambiente, o en una percha de tela. Nunca doblado ni parado.",
+      "Nunca lo dejes en el maletero de un vehículo expuesto al calor; el calor y la humedad debilitan las fibras.",
+      "Limpia los paneles con un paño húmedo y detergente suave. Nunca los sumerjas, uses lejía, limpieza en seco ni lavadora.",
+      "Saca los paneles antes de lavar el portador en ciclo de planchado permanente, a no más de 120 °F, y déjalo secar por completo."
+    ],
+    "downloadsIndex": "05 / Descargas",
+    "docs": {
+      "warranty": "Garantía limitada y cuidado (PDF)",
+      "sizing": "Instrucciones de tallas (PDF)",
+      "refit": "Formulario de reajuste (PDF)"
+    },
+    "datasheets": "Fichas técnicas"
+  },
+  "Privacy": {
+    "eyebrow": "Privacidad",
+    "title": "Esta propuesta no recoge datos personales.",
+    "items": [
+      "Este sitio es una propuesta de diseño, no el sitio oficial de Onyx Armor.",
+      "Los formularios son demostraciones: lo que escribes se revisa en tu navegador y nunca se envía.",
+      "Tu lista de cotización (productos, tallas, colores y cantidades) se guarda solo en el almacenamiento local de este navegador para que sobreviva a una recarga. Bórrala desde la página de cotización o los ajustes del navegador.",
+      "No hay analítica, publicidad ni cookies de seguimiento."
+    ]
+  },
+  "Accessibility": {
+    "eyebrow": "Accesibilidad",
+    "title": "Hecho para todos los oficiales y compradores.",
+    "items": [
+      "El objetivo es WCAG 2.1 nivel AA. Cada página se prueba con axe y con teclado en escritorio y móvil.",
+      "Las animaciones respetan el ajuste de movimiento reducido del sistema; agrega ?motion=reduce a cualquier dirección para apagarlas.",
+      "El texto mantiene un contraste de al menos 4,5:1 y cada campo de formulario tiene etiqueta visible y errores en línea."
+    ],
+    "contact": "¿Encontraste una barrera? Escribe a {email}."
+  },
+  "Search": {
+    "open": "Buscar",
+    "title": "Buscar",
+    "label": "Buscar en el sitio",
+    "placeholder": "Modelos, niveles NIJ, páginas",
+    "hint": "Prueba IIIA, concealable o garantía.",
+    "empty": "Sin resultados para {query}.",
+    "results": "{count, plural, one {# resultado} other {# resultados}}",
+    "shortcut": "Ctrl K",
+    "kinds": {
+      "carrier": "Portador",
+      "panel": "Panel balístico",
+      "page": "Página",
+      "profession": "Profesión"
+    }
   }
 }

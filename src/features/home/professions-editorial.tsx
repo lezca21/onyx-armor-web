@@ -47,6 +47,7 @@ export async function ProfessionsEditorial({
                 className="group relative block overflow-hidden focus-visible:outline-offset-[-4px]"
               >
                 <div
+                  data-parallax
                   className={cn(
                     'relative overflow-hidden',
                     first ? 'h-[70svh] md:h-[92svh]' : 'h-[60svh] md:h-[80svh]',

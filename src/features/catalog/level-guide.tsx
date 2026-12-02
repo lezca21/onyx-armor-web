@@ -33,7 +33,7 @@ export async function LevelGuide({
         </div>
         <div className="rounded-card bg-ink-950/15 grid gap-px overflow-hidden sm:grid-cols-2">
           {columns.map((column) => (
-            <div key={column.level} className="bg-bone flex flex-col gap-6 p-6 sm:p-8">
+            <div key={column.level} data-reveal className="bg-bone flex flex-col gap-6 p-6 sm:p-8">
               <p className="display text-[7rem] leading-none">{column.level}</p>
               <dl className="space-y-5">
                 <div>

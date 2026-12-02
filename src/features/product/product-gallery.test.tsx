@@ -22,6 +22,7 @@ describe('ProductGallery', () => {
         transitionName="product-image-patrol"
         photoLabels={['Show photo 1 of 2', 'Show photo 2 of 2']}
         countLabels={['1 / 2', '2 / 2']}
+        zoomLabel="Zoom photo"
       />,
     );
     expect(screen.getByAltText('Front view')).toBeInTheDocument();
@@ -34,7 +35,13 @@ describe('ProductGallery', () => {
 
   it('renders nothing without photos and no thumbnails for a single one', () => {
     const { container, rerender } = render(
-      <ProductGallery images={[]} transitionName="x" photoLabels={[]} countLabels={[]} />,
+      <ProductGallery
+        images={[]}
+        transitionName="x"
+        photoLabels={[]}
+        countLabels={[]}
+        zoomLabel="Zoom"
+      />,
     );
     expect(container).toBeEmptyDOMElement();
     rerender(
@@ -43,8 +50,10 @@ describe('ProductGallery', () => {
         transitionName="x"
         photoLabels={['Show photo 1 of 1']}
         countLabels={['1 / 1']}
+        zoomLabel="Zoom"
       />,
     );
-    expect(screen.queryByRole('button')).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Show photo/ })).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Zoom' })).toBeInTheDocument();
   });
 });

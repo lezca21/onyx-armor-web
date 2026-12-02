@@ -53,11 +53,16 @@ test.describe('core journey', () => {
 
     const requests: string[] = [];
     page.on('request', (r) => requests.push(r.url()));
-    await page.getByLabel('Full name').fill('Test Officer');
-    await page.getByLabel('Agency').fill('Test County Sheriff');
-    await page.getByLabel('Work email').fill('officer@example.gov');
+    await page.getByRole('textbox', { name: /^Full name/ }).fill('Test Officer');
+    await page.getByRole('textbox', { name: /^Agency/ }).fill('Test County Sheriff');
+    await page.getByRole('textbox', { name: /^State or country/ }).fill('Florida');
+    await page.getByRole('textbox', { name: /^Work email/ }).fill('officer@example.gov');
+    await page
+      .getByRole('combobox', { name: /How will you purchase/ })
+      .selectOption('purchase-order');
     await page.getByRole('button', { name: 'Send request (demo)' }).click();
-    await expect(page.getByRole('status')).toContainText('Nothing was sent');
+    await expect(page.getByRole('status').first()).toContainText('nothing was sent');
+    await expect(page.getByRole('button', { name: 'Download summary' })).toBeVisible();
     expect(requests.filter((u) => !u.startsWith('http://localhost'))).toEqual([]);
   });
 
@@ -72,6 +77,14 @@ test.describe('core journey', () => {
     await expect(finder.getByRole('link', { name: 'PRO-AIR IIIA Female' })).toBeVisible();
   });
 
+  test('site search finds a model and opens it', async ({ page }) => {
+    await page.goto('/en/');
+    await page.getByRole('button', { name: 'Search' }).click();
+    await page.getByRole('searchbox', { name: 'Search the site' }).fill('apollo');
+    await page.getByRole('searchbox', { name: 'Search the site' }).press('Enter');
+    await page.waitForURL('**/en/products/apollo/');
+  });
+
   test('panel pages show their verified NIJ listing', async ({ page }) => {
     await page.goto('/en/products/pro-air-iiia/');
     const badge = page.getByRole('link', { name: /PL-IIIA-01/ }).first();
@@ -81,7 +94,18 @@ test.describe('core journey', () => {
 
   test('profession, product and quote pages have no WCAG 2.1 AA violations', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    for (const url of ['/en/patrol/', '/en/products/apollo/', '/en/quote/']) {
+    for (const url of [
+      '/en/patrol/',
+      '/en/products/apollo/',
+      '/en/quote/',
+      '/en/contact/',
+      '/en/nij/',
+      '/en/about/',
+      '/en/agencies/',
+      '/en/support/',
+      '/en/privacy/',
+      '/en/accessibility/',
+    ]) {
       await page.goto(url);
       const results = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])

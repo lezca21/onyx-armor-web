@@ -1,8 +1,11 @@
 import { Phone } from 'lucide-react';
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { company } from '@/content/company';
 import { telHref } from '@/domain/company';
 import { Link } from '@/i18n/navigation';
+import type { Locale } from '@/domain/localized';
+import { SearchDialog } from '@/features/search/search-dialog';
+import { buildSearchIndex } from '@/features/search/search-index';
 import { getServices } from '@/infrastructure/container';
 import { BrandMark } from './brand-mark';
 import { MobileMenu } from './mobile-menu';
@@ -11,13 +14,14 @@ import { QuoteButton } from './quote-button';
 
 /**
  * Fixed site header (server component). Desktop: brand, OTTO-style numbered profession index,
- * phone and "Request a quote". Mobile: brand, quote and a full-screen menu.
+ * phone and "Request a quote". Every size: a full-screen menu with professions and information pages.
  */
 export async function SiteHeader() {
   const t = await getTranslations('Nav');
   const tp = await getTranslations('Professions');
   const professions = toNavProfessions(await getServices().catalog.listProfessions(), (p) => tp(p));
   const phone = { display: company.phone.display, href: telHref(company) };
+  const searchIndex = await buildSearchIndex((await getLocale()) as Locale);
 
   return (
     <header
@@ -56,10 +60,9 @@ export async function SiteHeader() {
             <span className="sr-only">{t('call', { phone: phone.display })}</span>
             <span aria-hidden="true">{phone.display}</span>
           </a>
+          <SearchDialog entries={searchIndex} />
           <QuoteButton className="hidden sm:inline-flex" />
-          <div className="lg:hidden">
-            <MobileMenu professions={professions} phone={phone} />
-          </div>
+          <MobileMenu professions={professions} phone={phone} />
         </div>
       </div>
     </header>

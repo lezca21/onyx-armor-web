@@ -23,6 +23,10 @@ export default defineConfig({
         'src/features/home/{hero,manifesto,professions-editorial,vest-stage,numbers,verify-nij,featured,factory,closing}.tsx',
         'src/features/product/product-detail.tsx',
         'src/features/catalog/{profession-hero,carrier-rows,level-guide}.tsx',
+        // Server-rendered information pages and the search index builder (Playwright covers them).
+        'src/features/info/**',
+        'src/features/search/search-index.ts',
+        'src/components/ui/page-intro.tsx',
         '**/webgl/**',
         '**/*.test.*',
         'src/**/*.d.ts',

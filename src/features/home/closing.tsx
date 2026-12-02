@@ -19,7 +19,7 @@ export async function Closing({ company }: { company: Company }) {
     >
       <div className="px-5 sm:px-8 lg:px-12">
         <p className="eyebrow text-ink-300 mb-8 font-mono">{t('index')}</p>
-        <h2 id="closing-title">
+        <h2 id="closing-title" data-reveal>
           <Link
             href="/quote/"
             className="group/button hover:text-accent-text flex items-end justify-between gap-4 transition-colors"

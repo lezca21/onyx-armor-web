@@ -96,6 +96,12 @@ html.lenis body {
   contain-intrinsic-size: auto 100svh;
 }
 
+/* Parallax frames (PageMotion): the photo is pre-scaled in CSS so it never jumps when GSAP takes
+   over; GSAP reads this transform and only moves it vertically. */
+[data-parallax] img {
+  transform: scale(1.16);
+}
+
 @utility eyebrow {
   font-size: 0.75rem;
   font-weight: 500;

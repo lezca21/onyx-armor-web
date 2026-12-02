@@ -31,7 +31,11 @@ function Block({
   children: ReactNode;
 }) {
   return (
-    <section aria-labelledby={id} className="border-ink-700 space-y-6 border-t py-12 sm:py-16">
+    <section
+      data-reveal
+      aria-labelledby={id}
+      className="border-ink-700 space-y-6 border-t py-12 sm:py-16"
+    >
       <h2 id={id} className="eyebrow text-ink-300 font-mono">
         {index}
       </h2>
@@ -150,6 +154,7 @@ export async function ProductDetail({
             transitionName={productImageTransitionName(product.slug)}
             photoLabels={gallery.map((_, i) => t('photo', { n: i + 1, total }))}
             countLabels={gallery.map((_, i) => t('photoCount', { n: i + 1, total }))}
+            zoomLabel={t('zoom')}
           />
         </div>
 

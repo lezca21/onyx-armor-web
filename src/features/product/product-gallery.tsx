@@ -2,6 +2,8 @@
 
 import Image from 'next/image';
 import { ViewTransition, useState } from 'react';
+import { ZoomIn } from 'lucide-react';
+import { Dialog } from '@/components/ui/disclosure';
 import { cn } from '@/lib/cn';
 
 export interface GalleryImage {
@@ -20,6 +22,7 @@ export function ProductGallery({
   transitionName,
   photoLabels,
   countLabels,
+  zoomLabel,
 }: {
   images: GalleryImage[];
   /** Shared-element name: the first photo morphs from the product card. */
@@ -27,6 +30,8 @@ export function ProductGallery({
   /** Per image, already translated: "Show photo 2 of 5" and "2 / 5" (server → client props). */
   photoLabels: string[];
   countLabels: string[];
+  /** "Zoom photo", for the button that opens the full-size view. */
+  zoomLabel: string;
 }) {
   const [index, setIndex] = useState(0);
   const current = images[index] ?? images[0];
@@ -68,6 +73,31 @@ export function ProductGallery({
         >
           {countLabels[index]}
         </p>
+        <Dialog
+          title={current.alt}
+          trigger={
+            <button
+              type="button"
+              aria-label={zoomLabel}
+              className="bg-ink-950 text-ink-50 absolute right-0 bottom-0 grid size-11 place-items-center rounded-full transition-transform hover:scale-105"
+            >
+              <ZoomIn aria-hidden="true" className="size-5" />
+            </button>
+          }
+        >
+          <div
+            className="bg-bone relative mx-auto aspect-square w-full"
+            style={{ maxWidth: current.width }}
+          >
+            <Image
+              src={current.src}
+              alt=""
+              fill
+              sizes="(min-width: 768px) 40rem, 92vw"
+              className="object-contain mix-blend-multiply"
+            />
+          </div>
+        </Dialog>
       </div>
       {total > 1 ? (
         <ul className="flex gap-2 overflow-x-auto pb-1">

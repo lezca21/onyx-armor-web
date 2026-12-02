@@ -21,7 +21,15 @@
     "close": "Close menu",
     "quote": "Request a quote",
     "quoteItems": "{count, plural, =0 {Your quote list is empty} one {# item in your quote list} other {# items in your quote list}}",
-    "call": "Call {phone}"
+    "call": "Call {phone}",
+    "links": {
+      "nij": "NIJ standards",
+      "about": "About",
+      "agencies": "For agencies",
+      "support": "Support",
+      "contact": "Contact"
+    },
+    "more": "More"
   },
   "Professions": {
     "patrol": "Patrol",
@@ -39,7 +47,12 @@
     "professions": "Products by profession",
     "quote": "Request a quote",
     "rights": "© {year} Onyx Armor. All rights reserved.",
-    "madeIn": "Designed and built in Miami, Florida."
+    "madeIn": "Designed and built in Miami, Florida.",
+    "company": "Company",
+    "legal": {
+      "privacy": "Privacy",
+      "accessibility": "Accessibility"
+    }
   },
   "A11y": {
     "skip": "Skip to content",
@@ -98,7 +111,8 @@
     "faqFitQ": "What if the fit is not right?",
     "faqFitA": "Onyx gives a {days}-day fit guarantee. Ballistic panels carry a {panels}-month warranty and carriers {carriers} months.",
     "faqSizesQ": "Can I ask for a quote before I know the sizes?",
-    "faqSizesA": "Yes. Add it to your quote without sizes and an advisor confirms sizes, colors and lead times with you."
+    "faqSizesA": "Yes. Add it to your quote without sizes and an advisor confirms sizes, colors and lead times with you.",
+    "zoom": "Zoom photo"
   },
   "Quote": {
     "add": "Add to quote",
@@ -115,7 +129,45 @@
     "email": "Work email",
     "submit": "Send request (demo)",
     "done": "Demo request ready",
-    "doneBody": "In the live site this request would go to the Onyx sales team. Nothing was sent."
+    "doneBody": "In the live site this request would go to the Onyx sales team. Nothing was sent.",
+    "eyebrow": "Quote · demo",
+    "lead": "Review the models, add sizes and colors if you know them, and tell us about your agency. A Miami advisor answers with sizes, colors and lead times.",
+    "itemsTitle": "01 / Your models",
+    "formTitle": "02 / Your agency",
+    "size": "Size",
+    "color": "Color",
+    "needSizing": "Need sizing help",
+    "anyColor": "Decide later",
+    "units": "{count, plural, one {# unit} other {# units}}",
+    "view": "View {name}",
+    "titleField": "Title or rank",
+    "state": "State or country",
+    "phone": "Phone",
+    "officers": "Officers to equip",
+    "deadline": "Needed by",
+    "route": "How will you purchase?",
+    "message": "Anything else (optional)",
+    "routes": {
+      "naspo": "NASPO ValuePoint contract",
+      "purchase-order": "Agency purchase order",
+      "other": "Other / not sure yet"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address.",
+      "phone": "Enter a valid phone number.",
+      "number": "Enter a whole number of at least 1.",
+      "date": "Choose a valid date."
+    },
+    "errorSummary": "{count, plural, one {Check # field} other {Check # fields}} before sending.",
+    "doneEyebrow": "Demo request ready",
+    "reference": "Reference",
+    "summaryItems": "Models",
+    "summaryHeading": "Onyx Armor — quote request (demo)",
+    "print": "Print or save as PDF",
+    "download": "Download summary",
+    "startOver": "Start a new request",
+    "nothingSent": "Design proposal: nothing was sent. In the live site this request goes to the Onyx sales team."
   },
   "Hero": {
     "eyebrow": "NIJ 0101.06 certified panels · Made in Miami",
@@ -225,5 +277,184 @@
     "guideIIIA": ".357 SIG FMJ FN and .44 Magnum SJHP",
     "guideLightest": "Lightest Onyx panel",
     "guideSource": "Test rounds: NIJ Standard-0101.06. Areal density: Onyx 2025 datasheets."
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Talk to Onyx in Miami.",
+    "lead": "Agencies, purchasing offices and officers: call, write or visit the factory.",
+    "call": "Call",
+    "write": "Email",
+    "visit": "Visit the factory",
+    "directions": "Open in maps",
+    "formTitle": "Send a message (demo)",
+    "topic": "Topic",
+    "topics": {
+      "quote": "Quote or purchasing",
+      "fit": "Sizing, fit or refit",
+      "warranty": "Warranty",
+      "other": "Something else"
+    },
+    "name": "Full name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send message (demo)",
+    "done": "Demo message ready. Nothing was sent.",
+    "required": "This field is required.",
+    "emailError": "Enter a valid email address."
+  },
+  "Nij": {
+    "eyebrow": "NIJ standards",
+    "title": "Check every claim yourself.",
+    "lead": "Onyx soft armor panels are listed on the NIJ Compliant Products List under Standard-0101.06. Here is what that means, how to check it and what changes with 0101.07.",
+    "stepsIndex": "01 / How to verify",
+    "steps": [
+      {
+        "title": "Open the official list",
+        "body": "The NIJ Compliant Products List (CPL) is published by CJTTEC for the National Institute of Justice."
+      },
+      {
+        "title": "Search the manufacturer or model",
+        "body": "Onyx panels are listed under Onyx Protective Group, Inc. Search a model such as {model}."
+      },
+      {
+        "title": "Match it with the label",
+        "body": "The model on the panel label must match the listing. Each panel on this site links to its listing."
+      }
+    ],
+    "openCpl": "Open the NIJ CPL",
+    "mapIndex": "02 / 0101.06 → 0101.07",
+    "mapTitle": "New level names, new tests.",
+    "mapBody": "NIJ Standard-0101.07 replaces the 0101.06 level names. The closest equivalents are below. A 0101.06 listing does not transfer: a panel must be tested again to be listed under 0101.07.",
+    "mapOld": "NIJ 0101.06",
+    "mapNew": "NIJ 0101.07 (closest level)",
+    "panelsIndex": "03 / Onyx panels on the list",
+    "scopeIndex": "04 / What soft armor covers",
+    "scopeBody": "Body armor designed to protect against handgun threats is not designed to protect against rifle threats; those require ballistic plates.",
+    "scopeSource": "Source: Onyx Armor limited warranty."
+  },
+  "About": {
+    "eyebrow": "About Onyx Armor",
+    "title": "Made in Miami, under one roof.",
+    "lead": "Onyx Protective Group, Inc. designs and manufactures body armor for law enforcement, fire and EMS in its own factory in Miami, Florida.",
+    "timelineIndex": "01 / Milestones",
+    "timeline": {
+      "founded": "Body armor under the Onyx brand",
+      "facility": "Own factory in Miami",
+      "iso": "ISO 9001:2015 quality system, certificate SC-CER673353"
+    },
+    "processIndex": "02 / The factory",
+    "processTitle": "Cut, sewn and checked here.",
+    "processBody": "Automated cutting tables, sewing and final checks happen in the same Miami building, so every carrier can be built to a department’s specification."
+  },
+  "Agencies": {
+    "eyebrow": "For agencies",
+    "title": "Equip a whole department.",
+    "lead": "From the first sizing session to the last refit, Onyx works with agencies and purchasing offices directly from Miami.",
+    "blocks": [
+      {
+        "title": "Buy through a contract",
+        "body": "Onyx is a NASPO ValuePoint cooperative contract holder. Tell us your purchasing route in the quote request."
+      },
+      {
+        "title": "Sizing with your officers",
+        "body": "Onyx sets up sizing dates with the agency. Officers are measured wearing their uniform pants and duty belt."
+      },
+      {
+        "title": "A fit guarantee in writing",
+        "body": "Custom-sized vests can be returned within {days} days of shipment for one alteration at no charge."
+      },
+      {
+        "title": "Verifiable protection",
+        "body": "Every panel links to its NIJ listing, so purchasing and command staff can check it before ordering."
+      }
+    ],
+    "cta": "Start a quote",
+    "contact": "Talk to sales"
+  },
+  "Support": {
+    "eyebrow": "Support",
+    "title": "Sizing, fit, warranty and care.",
+    "lead": "Everything an officer or a quartermaster needs after the order, from the Onyx sizing instructions and warranty.",
+    "nav": "On this page",
+    "sizingIndex": "01 / How officers are measured",
+    "sizingBody": "Officers wear their uniform pants and duty belt. Measurements are taken with a cloth tape.",
+    "measures": [
+      {
+        "title": "Height and weight",
+        "body": "Recorded on the sizing form."
+      },
+      {
+        "title": "Chest or bust",
+        "body": "Relaxed, arms to the side. Female officers also give the under-bust measurement and cup size."
+      },
+      {
+        "title": "Front, seated",
+        "body": "Collarbone to the top of the duty belt, in a straight line. About 2 in shorter than the back."
+      },
+      {
+        "title": "Back, standing",
+        "body": "Neck bone to the belt. About 2 in longer than the front."
+      },
+      {
+        "title": "Waist",
+        "body": "Widest part of the mid-section. The front panel always overlaps the back panel."
+      }
+    ],
+    "fitIndex": "02 / {days}-day fit guarantee",
+    "fitBody": "Custom-sized vests that need an alteration (bigger, smaller, longer, shorter) can be returned within {days} days of the original shipment for one alteration at no charge. The armor must arrive unused and in its original box. It does not apply to stock sizes.",
+    "warrantyIndex": "03 / Warranty",
+    "warrantyPanels": "Ballistic panels: {months} months from purchase, against defects in material and workmanship. Panels should not be worn after the warranty period.",
+    "warrantyCarriers": "Outer carriers: {months} months from purchase.",
+    "warrantyReturns": "Returns need proof of purchase, a description of the defect and a Return Authorization Number from Onyx.",
+    "careIndex": "04 / Storage and care",
+    "care": [
+      "Store the vest flat at room temperature, or on a cloth hanger. Never bent or standing on its own.",
+      "Never leave it in a vehicle trunk exposed to high temperatures; heat and humidity weaken fibers.",
+      "Wipe panels with a damp cloth and mild detergent. Never submerge, bleach, dry clean or machine wash them.",
+      "Remove the panels before washing a carrier on permanent press, at no more than 120 °F, and let it dry completely."
+    ],
+    "downloadsIndex": "05 / Downloads",
+    "docs": {
+      "warranty": "Limited warranty and care (PDF)",
+      "sizing": "Sizing instructions (PDF)",
+      "refit": "Refit alteration form (PDF)"
+    },
+    "datasheets": "Datasheets"
+  },
+  "Privacy": {
+    "eyebrow": "Privacy",
+    "title": "This proposal collects no personal data.",
+    "items": [
+      "This site is a design proposal, not the official Onyx Armor website.",
+      "Forms are demos: what you type is checked in your browser and never sent anywhere.",
+      "Your quote list (products, sizes, colors and quantities) is kept only in this browser’s local storage so it survives a reload. Clear it from the quote page or your browser settings.",
+      "There are no analytics, advertising or tracking cookies."
+    ]
+  },
+  "Accessibility": {
+    "eyebrow": "Accessibility",
+    "title": "Built for every officer and buyer.",
+    "items": [
+      "The target is WCAG 2.1 level AA. Every page is tested with axe and by keyboard on desktop and mobile.",
+      "Animations respect your system’s reduced-motion setting; add ?motion=reduce to any address to turn them off.",
+      "Text keeps a contrast ratio of at least 4.5:1, and every form field has a visible label and inline errors."
+    ],
+    "contact": "Found a barrier? Write to {email}."
+  },
+  "Search": {
+    "open": "Search",
+    "title": "Search",
+    "label": "Search the site",
+    "placeholder": "Models, NIJ levels, pages",
+    "hint": "Try IIIA, concealable or warranty.",
+    "empty": "No results for {query}.",
+    "results": "{count, plural, one {# result} other {# results}}",
+    "shortcut": "Ctrl K",
+    "kinds": {
+      "carrier": "Carrier",
+      "panel": "Ballistic panel",
+      "page": "Page",
+      "profession": "Profession"
+    }
   }
 }

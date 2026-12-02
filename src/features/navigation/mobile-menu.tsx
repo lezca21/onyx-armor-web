@@ -5,10 +5,13 @@ import { Menu, Phone } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { Dialog } from '@/components/ui/disclosure';
 import { Link } from '@/i18n/navigation';
-import type { NavProfession } from './nav-model';
+import { SITE_LINKS, type NavProfession } from './nav-model';
 import { QuoteButton } from './quote-button';
 
-/** Full-screen menu for small screens: numbered professions, phone and quote. */
+/**
+ * Full-screen menu (Vonder-style overlay, every screen size): numbered professions set huge, the
+ * information pages, phone and quote.
+ */
 export function MobileMenu({
   professions,
   phone,
@@ -51,6 +54,21 @@ export function MobileMenu({
             </li>
           ))}
         </ol>
+      </nav>
+      <nav aria-label={t('more')} className="border-ink-700 mt-10 border-t pt-6">
+        <ul className="grid gap-x-8 gap-y-1 sm:grid-cols-2">
+          {SITE_LINKS.map((link) => (
+            <li key={link.key}>
+              <Link
+                href={link.href}
+                onClick={close}
+                className="display inline-flex min-h-11 items-center text-2xl hover:underline"
+              >
+                {t(`links.${link.key}`)}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </nav>
       <div className="border-ink-700 mt-10 flex flex-col gap-4 border-t pt-6">
         <a href={phone.href} className="inline-flex min-h-11 items-center gap-2 text-lg">
